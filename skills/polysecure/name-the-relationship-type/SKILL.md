@@ -30,6 +30,12 @@ You catch yourself uncertain whether to feel hurt that a connection didn't show 
 
 Each significant relationship in your life has a type you and the other person could each name aloud. There are no surprised feelings of "wait, I thought we were..." because the conversations have already happened.
 
+## Probe before & after
+
+Before: ask "have I been rehearsing this conversation with everyone except the person it is about?" and "do we each actually have the time and availability to offer the level of involvement I'm imagining?" If the first answer is yes, bring it to them before anywhere else.
+
+After: ask "could we both name the type of this relationship aloud, in the same words?" and "does their behavior match the named type, or do the words and the lived relationship still diverge?" and "did the conversation leave room for them to want something different?" If yes, the implicit has become shared.
+
 ## Failure mode this prevents
 
 Without naming, one partner over-invests and gets hurt; the other coasts on what felt like a casual connection and is shocked by the other's expectations. Both feel betrayed by the other's behavior, when actually they were operating from different unspoken templates the whole time.

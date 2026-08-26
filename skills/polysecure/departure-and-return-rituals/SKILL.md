@@ -30,6 +30,12 @@ You're about to leave for a date with another partner and you can feel both you 
 
 Departures and returns feel like small reliable events, not minor crises. The partner staying home knows what to expect; the partner returning knows how to come back. Both of you can describe the rituals you use without effort.
 
+## Probe before & after
+
+Before: ask "what does each of us need at the goodbye — a hug, a specific phrase, a return time — and at the return?" and "are our comings and goings so unmarked that the nervous system gets no signal at all?" If neither of you can answer, that conversation comes before any ritual design.
+
+After: ask "did the departure and return land as small reliable events rather than jarring transitions?" and "did we reconnect — contact, eye contact, 'I missed you' — before logistics or any report of the date?" If yes, the ritual is doing its work.
+
 ## Failure mode this prevents
 
 Without departure and return rituals, every transition is a small unmarked rupture. The partner staying home reads the ambient absence as displacement; the partner returning doesn't fully arrive. Over time, the relationship accumulates a quiet wear from these unmarked transitions that no specific event can be blamed for.

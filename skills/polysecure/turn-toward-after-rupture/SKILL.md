@@ -1,6 +1,6 @@
 ---
 name: turn-toward-after-rupture
-description: A rupture happened — argument, missed cue, broken agreement, jealousy episode handled badly — and the urge is to either pretend it didn't happen or to relitigate it indefinitely. You want a third path: turning back toward each other and repairing.
+description: "A rupture happened — argument, missed cue, broken agreement, jealousy episode handled badly — and the urge is to either pretend it didn't happen or to relitigate it indefinitely. You want a third path: turning back toward each other and repairing."
 type: atomic
 book: polysecure
 sources:
@@ -32,6 +32,12 @@ A rupture has happened in the last hour, day, or week, and the silence is starti
 ## Signal it landed
 
 You and the partner can name what happened, what each of you contributed, and what you each need going forward. The rupture isn't erased; it's metabolized. The relationship feels more solid afterward, not less, because it now has evidence that ruptures can be repaired.
+
+## Probe before & after
+
+Before: ask "am I waiting for them to turn first, or keeping score on whose turn it is?" and "do I want repair more than I want to be right?" If the silence has started to set, the willingness to be the one who initiates is itself the move.
+
+After: ask "did I acknowledge impact before explaining intent, and own my part specifically rather than 'I'm sorry if you were upset'?" and "is the rupture metabolized — nameable by both of us, evidence that repair is possible — rather than buried or relitigated?" The repair does not need to be perfectly executed, only genuine.
 
 ## Failure mode this prevents
 

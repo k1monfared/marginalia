@@ -31,6 +31,12 @@ You're with your partner but your mind is somewhere else — work, another partn
 
 The other person can tell you're there. They share something they wouldn't have shared if you'd been half-present. The interaction has the quality of "we just spent meaningful time together" rather than "we were in the same room."
 
+## Probe before & after
+
+Before: ask "am I physically here but mentally elsewhere — work, another partner, the phone?" and "if I genuinely cannot be present right now, can I name what is tugging at my presence instead of pretending?" Honest absence lands better than performed presence.
+
+After: ask "did my partner get my full attention, devices away, for a real interval?" and "did they share something they would not have shared to half-presence?" If yes, the time counted as connection rather than co-existing.
+
 ## Failure mode this prevents
 
 Without active presence, time with each partner accumulates as low-grade hours that don't deepen the relationship. The partner reads the half-attention as "I'm not important enough for full presence" and either protests, withdraws, or starts to disinvest. Nonmonogamy can amplify this: when each partner gets less time, low-quality time doesn't compensate.

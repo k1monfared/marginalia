@@ -30,6 +30,12 @@ You catch yourself feeling responsible for a partner's mood, agreeing to plans y
 
 You can leave a conversation with someone difficult without carrying their state for hours afterward. You can decline a request without rehearsing the refusal for days first. People around you start handling more of their own state because you stopped doing it for them.
 
+## Probe before & after
+
+Before: ask "what did I just take on that wasn't mine to carry — their mood, their problem, their regulation?" and "am I absorbing on the input, or intruding on the output — unsought advice, unrequested management?" The membrane fails in both directions.
+
+After: ask "could I leave the conversation without carrying their state for hours afterward?" and "did my no fit in a sentence, without days of rehearsed justification?" If yes, the membrane between you and others is doing its job.
+
 ## Failure mode this prevents
 
 Without firmer boundaries, you become exhausted from carrying weight that wasn't yours. You also enable others to under-develop their own capacity because yours is always available. Relationships skew toward you absorbing everything and them under-functioning.

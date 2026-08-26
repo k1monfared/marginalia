@@ -32,6 +32,12 @@ You've recognized that your relationships keep running into the same patterns re
 
 You can sit with mild distress for ten minutes without outsourcing. The inner critic still speaks but no longer dominates; another voice (steadier, kinder) is reliably available. Your partners notice that you reach less for regulation and more for connection. You experience yourself as a place you can come back to, not just a state you have to escape.
 
+## Probe before & after
+
+Before: ask "do I know my starting point — my attachment style under stress, my giving-and-receiving pattern?" and "how comfortable am I actually being alone with myself, and what are the subtle ways I avoid it?" If you cannot answer the first, begin with the diagnosis before the practice.
+
+After: ask "can I sit with mild distress for ten minutes without outsourcing it?" and "when the inner critic fires, is a steadier, kinder voice reliably available to answer it?" and "am I experiencing myself as a place I can come back to, rather than a state I have to escape?" Track over months, not days.
+
 ## Failure mode this prevents
 
 Without self-security work, every external relationship carries weight that internal relationship should hold. You exhaust partners with regulation needs they can't meet; you exhaust yourself by trying to outrun your own internal punishment; you make every relationship vulnerable to your own unmet self-attachment.

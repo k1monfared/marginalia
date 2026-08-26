@@ -29,6 +29,12 @@ You realize it's been a while since you said anything specifically affectionate 
 
 Partners can recall recent specific things you said about what you love about them. They feel particular to you, not interchangeable with hypothetical other partners. The relationship has texture beyond functioning.
 
+## Probe before & after
+
+Before: ask "when did I last tell a partner something specific about who they are, rather than what they do for me?" and "is there a moment — before or after a date with another partner — when they most need to hear that they remain unique to me?" If nothing recent comes to mind, the delight has gone generic.
+
+After: ask "could each partner recall recent, specific things I have delighted in about them?" and "did the delight land as particular to this person — words, actions, even the beam gleam — rather than interchangeable wording?" If yes, it is doing its work.
+
 ## Failure mode this prevents
 
 Without explicit, particular delight, partners begin to feel like one of several functional connections. Nonmonogamy can accelerate this if delight becomes generic ("I love you" in identical wording to multiple partners). The remedy isn't restricting connection; it's particularizing the delight.

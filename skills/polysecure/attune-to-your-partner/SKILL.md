@@ -31,6 +31,12 @@ A partner finally tells you they've been struggling for weeks and you realize yo
 
 Your partner says some version of "I feel really seen by you" or "you got me." When something difficult happens, you noticed before they had to escalate to tell you. The relationship has a quality of being known.
 
+## Probe before & after
+
+Before: ask "when did I last follow up on something I know is going on for them — the event, the sick relative, the hard week?" and "am I about to listen to understand, or to confirm what I've already concluded?" If you cannot remember the last check-in, or your questions are searching for evidence, attunement has not started.
+
+After: ask "can I paraphrase what they are feeling and needing, in their words?" and "did they leave the conversation feeling seen and 'gotten' rather than managed or fixed?" If yes, the attunement landed.
+
 ## Failure mode this prevents
 
 Without attunement, partners have to escalate to be seen. Distress becomes shouting; quiet becomes withdrawal; subtle requests become explicit demands. The partner exhausts themselves managing both their actual state and their performance of that state strongly enough for you to notice.

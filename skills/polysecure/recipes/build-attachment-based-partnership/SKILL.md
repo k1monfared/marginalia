@@ -34,6 +34,12 @@ You want a relationship to become attachment-based (or to become more securely a
 
 The relationship has the felt sense of attachment without dependence — you can be apart without crisis and together without losing yourself. Both of you know specific moves you're working on; both of you can name what you're getting from each other; ruptures happen but repair too. The body recognizes this person as one of your people.
 
+## Probe before & after
+
+Before: ask "have we named the type of relationship we are building — out loud, with each other?" and "which HEART letter is most underdeveloped between us, and which is strongest?" If the naming has not happened, do that before working the letters.
+
+After: ask "can we be apart without crisis and together without losing ourselves — attachment without dependence?" and "when ruptures happen, do we repair rather than just survive them?" and "can we each name the specific moves we are working on?" If yes, the framework is running as a shared practice.
+
 ## Failure mode this prevents
 
 Without a structured practice, attachment-based partnership in nonmonogamy tends to drift toward either over-reliance (the partner becomes the regulator) or under-investment (the relationship coasts on logistics without depth). The HEARTS framework gives both partners specific, namable work to do.

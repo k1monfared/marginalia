@@ -30,6 +30,12 @@ You feel a wave of activation — hurt, anxiety, restlessness — and your hand 
 
 You can sit with mild-to-moderate activation for a few minutes without immediately discharging it through outside contact or substances. You start to notice the difference between "I want to share this" (clean reach) and "I need them to fix this" (auto-regulation request).
 
+## Probe before & after
+
+Before: ask "is my hand already reaching to outsource this — phone, fridge, bottle, partner?" and "is the trigger small relative to the strength of the impulse?" That size mismatch is the signal the work is internal.
+
+After: ask "did I stay with the feeling for a few minutes without discharging it outward — breath, body, witness?" and "if I reached out afterward, was it a share from a more regulated state rather than a fix request from full activation?" If yes, the capacity is building.
+
 ## Failure mode this prevents
 
 Without this capacity, your partner becomes a thermostat for your nervous system. They have to pick up calls, respond quickly to texts, be available for crises that aren't really crises. The partnership starts to bend around your regulation needs in a way that exhausts the partner and prevents you from ever discovering you could do this yourself.

@@ -31,6 +31,12 @@ A partner has come to you with something hard — fear, sadness, news of a hurt 
 
 After a hard conversation, the partner says some version of "I feel less alone with this" or simply seems more settled. They reach for you again the next time something is hard. The relationship has the felt quality of "I can come here when I need to."
 
+## Probe before & after
+
+Before: ask "if they turn towards me with this, will I be there — receiving it rather than attacking, criticizing, dismissing, or rushing to fix it?" and "do I actually know whether they want comfort, a witness, or help thinking it through?" If your impulse is already a solution or a defense, slow down before responding.
+
+After: ask "did they come away less alone with the difficulty — and likelier to bring the next hard thing to me?" and "when the difficulty was about me, did I hold it without flinching or collapsing into shame?" If yes, the safe haven function held.
+
 ## Failure mode this prevents
 
 Without safe-haven function, partners learn that bringing hard things to you costs them more energy than it gives. They start managing your reactions instead of bringing the actual difficulty. The relationship becomes a place you can't bring your full weight to.

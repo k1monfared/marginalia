@@ -34,6 +34,12 @@ You leave a relationship feeling drained without being able to say what specific
 
 You can name your dominant pattern in plain language. You can identify the belief underneath. You can describe specific situations where the pattern fires and what it costs you. You start catching the pattern in the moment instead of only noticing it in retrospect.
 
+## Probe before & after
+
+Before: ask "can I locate the imbalance in a direction — input or output — and an amount, over or under?" and "which of the four patterns (over-giving, under-giving, over-taking, under-receiving) is most active in my most important relationships?" If the answer is "this partner is just needy," you are treating a pattern as a one-off.
+
+After: ask "can I name my dominant pattern in plain language, and the belief underneath it that makes the pattern feel necessary?" and "did I run one small experiment against the pattern and notice whether the expected catastrophe actually arrived?" If yes, the through-line is visible.
+
 ## Failure mode this prevents
 
 Without naming the pattern, you treat each instance of imbalance as one-off (this particular partner is needy, this particular friend doesn't reciprocate). You miss the through-line: your behavior is shaped by a consistent pattern that produces the same kind of imbalance across many relationships.

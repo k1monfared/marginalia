@@ -34,6 +34,12 @@ You're confused about why a connection feels disappointing — they didn't show 
 
 You can describe each of your significant relationships in terms of its type. Your expectations are calibrated to the type each one actually is. You stop being disappointed by casual connections for not being attachment partnerships, and you stop being relieved that attachment partnerships are "low-maintenance" because that's not actually what was wanted.
 
+## Probe before & after
+
+Before: ask "am I applying attachment-level expectations — availability, responsiveness, emotional engagement — to a connection never configured to give them?" and "is this a secure connection with a comet or casual partner, or a securely attached relationship?" If you cannot say which, the sorting has not happened.
+
+After: ask "can I name the type of each significant relationship from both sides — mine and theirs?" and "are my expectations now calibrated to the contract each relationship actually has?" If the disappointment at a casual connection's casualness has dissolved, the distinction landed.
+
 ## Failure mode this prevents
 
 Without this distinction, two patterns recur: investing attachment-level energy in connections that aren't configured to receive it (and getting hurt when they don't reciprocate), and under-investing in actual attachment partnerships (because you're treating them like the casual ones).

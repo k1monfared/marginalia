@@ -30,6 +30,12 @@ You notice you've been calling a partner three times today not because anything 
 
 You can sit with low-grade activation for a few minutes without immediate contact. When you do reach out, you have a clearer sense of what for. Your partner experiences your reaching as connection rather than as nervous-system maintenance.
 
+## Probe before & after
+
+Before: ask "is this a clean reach ('I want to share this') or auto-regulation ('I need them to fix this')?" and "is the activation mild enough that I could try settling myself first?" If you cannot tell the difference, start by attuning to yourself.
+
+After: ask "after self-regulating, did I still want contact — and did the reach come from a more regulated state, with a clearer ask?" and "could I sit with the low-grade activation for a few minutes without it becoming a small crisis for a partner?" If yes, your reaching is becoming connection rather than nervous-system maintenance.
+
 ## Failure mode this prevents
 
 Without this distinction, your partner becomes responsible for managing your nervous system. They can't ever be unavailable without it being a small crisis; their bandwidth becomes shaped around your regulation. Over time, this depletes them and prevents you from developing the internal capacity that would actually solve the problem.

@@ -31,6 +31,12 @@ You catch yourself declining help that was sincere, deflecting affection, or ref
 
 You can let a partner help you when you're struggling without immediately deflecting. You share things you used to handle alone. People around you experience you as more reachable. The relationships have more two-way traffic.
 
+## Probe before & after
+
+Before: ask "am I blocking on the input — deflecting offers, love, feedback — or restraining on the output — withholding feelings, requests, affection?" and "is this a low-stakes enough situation to practice letting one thing in?" The wall did real work once; the question is what it is costing now.
+
+After: ask "did I receive what was offered — help, a compliment, care — without deflecting it?" and "did I stay with the discomfort of being seen instead of reading it as a signal to retreat?" If yes, a brick came down without the whole wall having to.
+
 ## Failure mode this prevents
 
 Without softening, partners experience you as opaque — they can be near you for years without ever feeling they really know what you're carrying. They eventually conclude either that you don't trust them or that there isn't much there to know. Both are wrong, but both feel true to them, and both produce distance.

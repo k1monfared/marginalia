@@ -30,6 +30,12 @@ You realize you and a partner haven't done anything specifically with each other
 
 Your partners can name two or three rituals that anchor the relationship. Hard weeks don't erode the relationship the way they used to because the rituals carry the felt sense of continuity even when energy is low. Transitions between partners feel less like ruptures.
 
+## Probe before & after
+
+Before: ask "what practices already function as unnamed rituals — the morning text, the Sunday coffee, the kiss at the door?" and "what would each of us need to reconnect after being apart?" If neither of you can name a current anchor, start there.
+
+After: ask "can we each name two or three rituals that hold the relationship?" and "did the rituals survive the last busy week — small enough to keep, visible enough to anticipate?" If a hard week still eroded the felt continuity, the rituals are too elaborate or too unnamed.
+
 ## Failure mode this prevents
 
 Without rituals, the relationship's felt continuity depends on each partner's capacity to actively generate connection in the moment. When capacity drops — sickness, work crunch, mental health periods — the relationship feels uncertain. Rituals let the relationship's structure carry weight that the people can't always carry themselves.

@@ -34,6 +34,12 @@ Jealousy fires — a partner mentions another partner, a date is happening, a co
 
 You can experience jealousy without immediately treating it as a relationship emergency. You can name what specifically the signal is pointing to (a need, a gap, an echo) and address that. The jealousy spike still happens, but it's data, not a verdict.
 
+## Probe before & after
+
+Before: ask "am I about to treat this spike as a verdict (the relationship is wrong) or a personal failure (I'm not evolved enough)?" and "am I suppressing it or acting on it — the two moves that both skip the read?" If either, pause before doing anything.
+
+After: ask "can I name what the signal points to: an attunement gap, a self-security gap, a history echo, or a real concern in the current situation?" and "did I address that underlying need instead of making their other relationship the target?" If yes, the protest did its work as information.
+
 ## Failure mode this prevents
 
 Without this read, jealousy spikes either get acted on (rules, restrictions, ultimatums that don't address the underlying need) or get suppressed (resentment that builds for months until something blows). Neither path resolves what the body is signaling.

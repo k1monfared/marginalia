@@ -30,6 +30,12 @@ You notice a recurring shape in your close relationships — you reliably escala
 
 You can describe your activation pattern in nervous-system terms ("I deactivate when she asks for more closeness" or "I escalate within ten minutes of him going quiet") rather than character terms ("I'm cold" or "I'm too needy"). When the pattern fires, you can name it as it happens, which by itself reduces its grip.
 
+## Probe before & after
+
+Before: ask "am I currently explaining this pattern as 'just how I am' or as 'their fault'?" and "what does my body actually do at moments of closeness, and at moments of distance?" If you are using character words instead of nervous-system words, the attachment lens is not on yet.
+
+After: ask "can I describe the activation as a strategy ('I deactivate when she asks for more closeness') rather than an identity ('I'm cold')?" and "am I holding the style as contextual — different per relationship — and as something to choose interventions with, not a label or an excuse?" If yes, the diagnosis is working.
+
 ## Failure mode this prevents
 
 Without this diagnosis, you spend years treating the pattern as either your partner's fault (they're triggering you) or your fixed personality (this is just how I am). Both framings prevent the work that would actually shift it: meeting the underlying nervous-system response with skill.

@@ -31,6 +31,12 @@ Your partner is talking about something they're growing toward — a new job, a 
 
 Your partner brings their growing edges to you because they expect to be supported, not curbed. They venture more, and they return to you with what they learned. The relationship has the quality of "you make me bigger, not smaller."
 
+## Probe before & after
+
+Before: ask "is my response to their venture encouragement, or a caveat driven by my own fear of change?" and "can I support the venturing even when it pulls them toward another partner or time apart?" If you notice the impulse to curb, name it to yourself before you speak.
+
+After: ask "did they venture more — and return to tell me what they learned?" and "did I keep any real costs to me for their own conversation, instead of spreading them over their ambition?" If yes, you are the platform, not the wall.
+
 ## Failure mode this prevents
 
 Without secure-base function, partners learn to hide their growth from you because each ambition gets met with fear, resistance, or competition. They stop telling you about new ideas; they pursue them in private; they grow apart not because of any specific event but because the relationship couldn't hold their becoming.

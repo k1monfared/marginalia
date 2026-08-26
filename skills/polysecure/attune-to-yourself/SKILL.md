@@ -31,6 +31,12 @@ You snapped at your partner over the dishes and realized later it wasn't about t
 
 You can name your inner state in present tense before acting on it. The phrase "I'm noticing I feel..." becomes available to you instead of just the reaction itself. Over time, the gap between feeling and reacting widens, and the reaction becomes a choice.
 
+## Probe before & after
+
+Before: ask "can I pause, even for five seconds, before the reaction leaves my body?" and "can I describe the sensation — throat, chest, stomach — without interpreting it yet?" If you are already narrating what it means, the read has not happened.
+
+After: ask "can I name my inner state in present tense — 'I'm noticing I feel...' — before acting on it?" and "did I find the bundle under the loudest emotion: the hurt under the anger, the fear under the shutdown?" If yes, the state was read rather than discharged sideways.
+
 ## Failure mode this prevents
 
 Without self-attunement, you treat your reactions as accurate reports about external reality. You're convinced your partner did something wrong because you feel hurt — when actually you feel hurt because of an unrelated trigger that the partner happened to brush. The relationship absorbs the cost of your unread inner state.

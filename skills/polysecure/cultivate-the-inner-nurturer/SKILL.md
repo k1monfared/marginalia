@@ -30,6 +30,12 @@ You make a mistake and immediately rehearse what's wrong with you. You feel sad 
 
 When you mess up, you can locate at least one part of yourself that responds with kindness instead of attack. The critic still shows up, but it's no longer the only voice in the room. You start to use phrases internally that you would use with someone you love.
 
+## Probe before & after
+
+Before: ask "what is my inner critic saying right now, and what is it trying to protect me from — looking bad, failing, losing acceptance?" and "what would I say to a specific friend I love about this same shortfall?" If the critic is the only voice in the room, the nurturer is not yet available.
+
+After: ask "when I fell short, did a steadier voice respond with care instead of attack — even alongside the critic?" and "did I speak for the hurt part rather than from it?" If yes, the inner relationship is revising.
+
 ## Failure mode this prevents
 
 Without an inner nurturer, every shortfall is an attachment rupture with yourself. You become exhausting to be around because you're constantly trying to outrun your own internal punishment. Your partners can never love you enough to compensate; the work has to be inside.
