@@ -1,0 +1,55 @@
+- Merge Map (candidates detected from explicit markers; adjudicated by the merge pass)
+- Policy: merge only when the member says 'Variation of X' / 'form of the game above' /
+  is a same-name pair; related-but-distinct games stay separate and become graph edges.
+
+    - SAME-NAME: 'Verbal Chase' -> verbal-chase, verbal-chase-2
+        - verbal-chase (compendium line 1450)
+        - verbal-chase-2 (compendium line 1460)
+    - SAME-NAME: 'Verse' -> verse, verse-2
+        - verse (compendium line 2463)
+        - verse-2 (compendium line 2474)
+    - MARKED: presents -> 'Giving' — "Variation: the 1979 receiver-defines form, equals round two of Giving Presents above, kept for the overaccepting coaching and gibberish variation" (line 1117)
+    - MARKED: one-word-at-a-time -> '(same family, see quote)' — "From: teambuilding.com list, relocated to head this family" (line 1251)
+    - MARKED: word-at-a-time-circle-story -> '(same family, see quote)' — "Variation: the 1979 circle form of the game above, adds elimination by blocking, eyes-shut huddle and all-speak finale" (line 1290)
+    - MARKED: word-at-a-time-letters -> '(same family, see quote)' — "Companion writing form of the circle game above, listed there as a variation, kept whole for its letter stages and coaching" (line 1299)
+    - MARKED: acted-word-at-a-time-stories -> '(same family, see quote)' — "Variation: the 1979 acted form of the game above, adds the no-adjectives and no-but prohibitions and the monster-escape rules" (line 1319)
+    - MARKED: verbal-chase-2 -> 'Verbal' — "Variation: the 1979 form of Verbal Chase above with the long box-and-spider chain and street version" (line 1466)
+    - MARKED: one-voice -> '(same family, see quote)' — "From: UCalgary Act Your Science workshop, reconstructed standard form relocated beside the book version" (line 1693)
+    - MARKED: one-voice -> 'Dubbing: One' — "Variation: simple unison form of Dubbing: One Voice above, no scene frame" (line 1701)
+    - MARKED: story-story-die -> '(same family, see quote)' — "From: improv.ca CIG library, relocated beside its direct ancestor" (line 1780)
+    - MARKED: story-story-die -> 'The' — "Variation of The Die Game above: modern performance line-up form, same pointing, error and die mechanics, adds the mid-syllable hand-off" (line 1790)
+    - MARKED: emotional-transfer -> '(same family, see quote)' — "From: improv.ca CIG library, relocated beside the original" (line 1805)
+    - MARKED: emotional-transfer -> 'Emotional' — "Variation: the two-player core of Emotional Goals above, swap emotions over the scene" (line 1812)
+    - MARKED: avoid-the-letter-s -> 'The' — "Variation: close twin of The No 'S' Game above, moved here from ch 4 Spontaneity, kept for the warm-up framing and the banned-e story, see also the word-length games in ch 8" (line 1870)
+    - MARKED: yes-but-and-yes-and -> 'Yes-But' — "Variation: the 1979 pair form of Yes-But above, same Spolin-derived game, adds the dog-selling example and the twin Yes-And game" (line 1913)
+    - MARKED: blocking-to-yes-and-drill -> '(same family, see quote)' — "From: UCalgary Act Your Science workshop (CSPC 2018), relocated beside the original drills" (line 1916)
+    - MARKED: blocking-to-yes-and-drill -> '(same family, see quote)' — "Variation: workshop adaptation of the two games above, three rounds on one conversation prompt" (line 1925)
+    - MARKED: blind-offers-gesture-form -> '(same family, see quote)' — "Variation: same name as Blind Offers above but the gesture form, physical poses instead of withheld definitions, see also Justify the Gesture below for the neutral-return protocol" (line 1948)
+    - MARKED: arms-experts -> '(same family, see quote)' — "From: improv.ca CIG library, relocated beside the book version" (line 2026)
+    - MARKED: arms-experts -> 'The' — "Variation: expert-interview form of The Arms above, rear player supplies arms, front player voice" (line 2035)
+    - MARKED: verse-2 -> 'Verse' — "Variation: the 1979 couplet-scene form of Verse above, adds the prompt system and verse-commands-the-action enforcement" (line 2479)
+    - MARKED: machines-modern-form -> '(same family, see quote)' — "From: improv.ca CIG library, relocated beside the book version" (line 2669)
+    - MARKED: machines-modern-form -> 'Machines' — "Variation of Machines above: same build, adds the freeze-and-identify payoff" (line 2677)
+    - MARKED: object-transformation -> '(same family, see quote)' — "From: improv.ca CIG library, relocated beside the book version" (line 2871)
+    - MARKED: object-transformation -> 'Changing' — "Variation: the circle-drill form of Changing The Object above, receive, use, slowly transform, pass on" (line 2880)
+
+- Applied 2026-08-25
+    - presents -> giving-presents: marked "equals round two of Giving Presents above", an explicit duplicate of the canonical's round two.
+    - word-at-a-time-circle-story -> word-at-a-time-in-a-circle: marked "the 1979 circle form of the game above".
+    - word-at-a-time-letters -> word-at-a-time-in-a-circle: marked "companion writing form of the circle game above, listed there as a variation".
+    - acted-word-at-a-time-stories -> performance-word-at-a-time: marked "the 1979 acted form of the game above".
+    - verbal-chase-2 -> verbal-chase: same-name pair, second entry marked "the 1979 form of Verbal Chase above"; clears the -2 slug.
+    - verse-2 -> verse: same-name pair, second entry marked "the 1979 couplet-scene form of Verse above"; clears the -2 slug.
+    - one-voice -> dubbing-one-voice: marked "simple unison form of Dubbing: One Voice above, no scene frame"; the relocated-beside From line alone would not have merged it, the explicit variation marker did.
+    - story-story-die -> the-die-game: marked "Variation of The Die Game above", same pointing, error and die mechanics.
+    - emotional-transfer -> emotional-goals: marked "the two-player core of Emotional Goals above".
+    - avoid-the-letter-s -> the-no-s-game: marked "close twin of The No 'S' Game above".
+    - yes-but-and-yes-and -> yes-but: marked "the 1979 pair form of Yes-But above, same Spolin-derived game".
+    - blocking-to-yes-and-drill -> yes-but: marked "workshop adaptation of the two games above"; the two games (Yes-But, Yes-And) live in yes-but after the previous merge.
+    - blind-offers-gesture-form -> blind-offers: marked "same name as Blind Offers above but the gesture form".
+    - arms-experts -> the-arms: marked "expert-interview form of The Arms above".
+    - machines-modern-form -> machines: marked "Variation of Machines above", adds the freeze-and-identify payoff.
+    - object-transformation -> changing-the-object: marked "the circle-drill form of Changing The Object above".
+
+- Applied, kept separate 2026-08-25
+    - one-word-at-a-time: NOT merged away, compendium says "relocated to head this family" (policy exception), stays as its own canonical node heading the word-at-a-time family.

@@ -33,6 +33,7 @@ for browsability. Each skill carries any number of tags from any facet.
 - `other` — the other person
 - `exchange` — the conversation, the feedback transaction
 - `relationship` — ongoing dynamic between people
+- `group` — the ensemble or group as a unit
 
 ### Topic — specific subject matter
 - `emotion` — feelings, emotional content
@@ -47,6 +48,11 @@ for browsability. Each skill carries any number of tags from any facet.
 - `blind-spot` — what you can't see in yourself
 - `boundaries` — limits, what you'll and won't accept
 - `accountability` — owning your part
+- `status` — dominance/submission transactions, high/low status behavior
+- `spontaneity` — first impulses, bypassing the internal censor
+- `group-mind` — ensemble attunement, acting as one organism
+- `mime` — object and physical illusion work
+- `audience` — relating to spectators, being seen
 
 ### Craft — story-craft elements (Saunders)
 - `structure` — story structure, plot, causality

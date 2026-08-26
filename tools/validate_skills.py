@@ -111,7 +111,8 @@ def validate_book_matches_parent(skill: Skill) -> None:
         )
 
 
-RELATED_VERBS = ("extends", "refines", "contrasts", "composed-of")
+RELATED_VERBS = ("extends", "refines", "contrasts", "composed-of",
+                 "requires", "variant-of", "mirrors")
 
 
 def validate_related_references(skill: Skill, all_skill_slugs: set[str]) -> None:
@@ -148,6 +149,7 @@ def validate_tree(skills_root: Path) -> list[str]:
 
     loaded: list[Skill] = []
     all_slugs: set[str] = set()
+    slug_owner: dict[str, Path] = {}
     for skill_path in skill_files:
         try:
             skill = load_skill(skill_path)
@@ -157,7 +159,15 @@ def validate_tree(skills_root: Path) -> list[str]:
         loaded.append(skill)
         name = skill.frontmatter.get("name")
         if isinstance(name, str):
-            all_slugs.add(name)
+            if name in all_slugs:
+                first = slug_owner[name]
+                errors.append(
+                    f"{skill_path}: duplicate skill name '{name}' "
+                    f"(already used by {first})"
+                )
+            else:
+                all_slugs.add(name)
+                slug_owner[name] = skill_path
 
     for skill in loaded:
         for check in (validate_frontmatter, validate_body, validate_book_matches_parent):
@@ -170,6 +180,55 @@ def validate_tree(skills_root: Path) -> list[str]:
         except SkillValidationError as exc:
             errors.append(str(exc))
 
+    errors.extend(validate_requires_acyclic(loaded))
+    return errors
+
+
+def validate_requires_acyclic(loaded: list[Skill]) -> list[str]:
+    """The union of 'requires' edges across the library must form a DAG."""
+    requires: dict[str, list[tuple[str, Path]]] = {}
+    for skill in loaded:
+        name = skill.frontmatter.get("name")
+        if not isinstance(name, str):
+            continue
+        for entry in skill.frontmatter.get("related", []) or []:
+            if not isinstance(entry, dict):
+                continue
+            targets = entry.get("requires", [])
+            targets = targets if isinstance(targets, list) else [targets]
+            for slug in targets:
+                requires.setdefault(name, []).append((slug, skill.path))
+
+    errors: list[str] = []
+    WHITE, GRAY, BLACK = 0, 1, 2
+    color: dict[str, int] = {}
+    stack: list[tuple[str, list[tuple[str, Path]], int]] = []
+
+    def visit(start: str) -> None:
+        color[start] = GRAY
+        stack.append((start, list(requires.get(start, [])), 0))
+        while stack:
+            node, edges, idx = stack[-1]
+            if idx >= len(edges):
+                color[node] = BLACK
+                stack.pop()
+                continue
+            stack[-1] = (node, edges, idx + 1)
+            nxt, src = edges[idx]
+            c = color.get(nxt, WHITE)
+            if c == GRAY:
+                path = [n for n, _, _ in stack]
+                cycle = (path[path.index(nxt):] if nxt in path else path) + [nxt]
+                errors.append(
+                    f"{src}: 'requires' cycle detected: {' -> '.join(cycle)}"
+                )
+            elif c == WHITE:
+                color[nxt] = GRAY
+                stack.append((nxt, list(requires.get(nxt, [])), 0))
+
+    for node in sorted(requires):
+        if color.get(node, WHITE) == WHITE:
+            visit(node)
     return errors
 
 

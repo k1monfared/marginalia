@@ -36,8 +36,8 @@
   const FACETS = [
     { name: 'Phase',  tags: ['preparation', 'in-the-moment', 'revision', 'closing'] },
     { name: 'Action', tags: ['diagnose', 'inquire', 'listen', 'reframe', 'assert', 'separate', 'sort', 'contain', 'experiment', 'cut', 'iterate'] },
-    { name: 'Focus',  tags: ['self', 'text', 'other', 'exchange', 'relationship'] },
-    { name: 'Topic',  tags: ['emotion', 'identity', 'intent-impact', 'contribution', 'triggers', 'purpose', 'distortion', 'coaching', 'evaluation', 'blind-spot', 'boundaries', 'accountability'] },
+    { name: 'Focus',  tags: ['self', 'text', 'other', 'exchange', 'relationship', 'group'] },
+    { name: 'Topic',  tags: ['emotion', 'identity', 'intent-impact', 'contribution', 'triggers', 'purpose', 'distortion', 'coaching', 'evaluation', 'blind-spot', 'boundaries', 'accountability', 'status', 'spontaneity', 'group-mind', 'mime', 'audience'] },
     { name: 'Craft',  tags: ['structure', 'voice', 'pacing', 'point-of-view', 'characterization', 'climax', 'endings'] },
     { name: 'Stance', tags: ['curiosity', 'growth'] },
   ];

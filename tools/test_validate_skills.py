@@ -183,6 +183,89 @@ def test_validate_related_references_rejects_missing_target():
         validate_related_references(skill, all_skill_slugs={"example-skill"})
 
 
+def test_validate_related_references_accepts_graph_verbs():
+    skill_path = (
+        FIXTURES
+        / "valid"
+        / "skills"
+        / "example"
+        / "example-skill"
+        / "SKILL.md"
+    )
+    skill = load_skill(skill_path)
+    skill.frontmatter["related"] = [
+        {"requires": "warm-up-skill"},
+        {"variant-of": "ancestor-skill"},
+        {"mirrors": ["other-book-skill", "third-skill"]},
+    ]
+    validate_related_references(
+        skill,
+        all_skill_slugs={"example-skill", "warm-up-skill", "ancestor-skill",
+                         "other-book-skill", "third-skill"},
+    )
+
+
+VALID_BODY = "\n".join(
+    f"## {section}" for section in (
+        "When to reach for this",
+        "The move",
+        "Signal it landed",
+        "Probe before & after",
+        "Failure mode this prevents",
+        "Source",
+        "Related skills",
+    )
+)
+
+
+def make_skill(tmp_path, book, name, related=None):
+    d = tmp_path / "skills" / book / name
+    d.mkdir(parents=True, exist_ok=True)
+    fm = {
+        "name": name,
+        "description": f"{name} description",
+        "type": "atomic",
+        "book": book,
+        "sources": [{"chapter": "Ch 1"}],
+        "tags": [],
+    }
+    if related:
+        fm["related"] = related
+    import yaml
+    text = "---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n" + VALID_BODY + "\n"
+    (d / "SKILL.md").write_text(text)
+    return d
+
+
+def test_validate_tree_rejects_duplicate_names(tmp_path):
+    make_skill(tmp_path, "example", "same-skill")
+    make_skill(tmp_path, "other", "same-skill")
+    errors = validate_tree(tmp_path / "skills")
+    assert any("duplicate skill name 'same-skill'" in e for e in errors)
+
+
+def test_validate_tree_detects_requires_cycle(tmp_path):
+    make_skill(tmp_path, "example", "skill-a",
+               related=[{"requires": "skill-b"}])
+    make_skill(tmp_path, "example", "skill-b",
+               related=[{"requires": "skill-c"}])
+    make_skill(tmp_path, "example", "skill-c",
+               related=[{"requires": "skill-a"}])
+    errors = validate_tree(tmp_path / "skills")
+    assert any("'requires' cycle detected" in e for e in errors)
+    assert any("skill-a -> skill-b -> skill-c -> skill-a" in e for e in errors)
+
+
+def test_validate_tree_accepts_acyclic_requires(tmp_path):
+    make_skill(tmp_path, "example", "skill-a",
+               related=[{"requires": "skill-b"}, {"variant-of": "skill-c"}])
+    make_skill(tmp_path, "example", "skill-b",
+               related=[{"requires": "skill-c"}])
+    make_skill(tmp_path, "example", "skill-c")
+    errors = validate_tree(tmp_path / "skills")
+    assert errors == []
+
+
 def test_validate_tree_returns_zero_for_empty_root(tmp_path):
     (tmp_path / "skills").mkdir()
     errors = validate_tree(tmp_path / "skills")

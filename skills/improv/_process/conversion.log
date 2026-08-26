@@ -1,0 +1,35 @@
+- Improv Import Conversion Trail #conversion
+    - Date: 2026-08-25
+    - Script: tools/improv_import.py (deterministic, re-runnable only on an empty skills/improv/)
+    - Source: /home/k1/public/improv/exercises.log (2948 lines, loglog format)
+    - Result: 261 exercise skeletons, all validator-green on import
+
+- Field Mapping
+    - Exercise name -> directory slug (slugified, globally unique across all books)
+    - Goal -> frontmatter description + "When to reach for this" rewrite prompt
+    - Players / Setup / Rules / Format / Variations / Progressions / Teaching stages / rules-variants -> "The move"
+    - Coaching / Notes / Key concept / Pitfalls / Watch for / Context / Background theory -> "Coaching notes (from source)" block at the end of The move, for redistribution into Signal it landed / Failure mode this prevents by the enrichment pass
+    - His examples / Example -> "Worked micro-example"
+    - Source / From fields + #source tags -> "Source" section + frontmatter sources
+    - See also lines -> "Related skills" raw evidence for the graph pass
+    - Nothing from the compendium is dropped; every field lands somewhere
+
+- Decisions
+    - Tag fields (#status, #listening, ...) preserved in _process/theme-index.log, NOT translated to canonical tags by the script; the enrichment pass assigns canonical tags
+    - "Probe before & after" synthesized by the enrichment pass (the compendium has no such field)
+    - Chapter names kept verbatim from the compendium section headers
+    - Same-name entries imported as slug and slug-2 (verbal-chase, verse) pending the merge pass
+    - Known skeleton markers: "TODO-A:" lines mark sections the enrichment pass must write
+
+- Merge Pass (separate)
+    - Candidates in _process/merge-map.log; policy: merge only explicit variation/duplicate markers
+    - Applied decisions recorded by appending to that file
+
+- Graph Pass (separate)
+    - Candidates in _process/graph-candidates.log (see-also lines + ordering/derivation phrases, verbatim)
+    - Typed edges: requires, variant-of, mirrors, contrasts, extends; every edge must carry verbatim evidence in Related skills
+
+- Enrichment Pass (separate)
+    - Rewrites When to reach for this, Signal it landed, Probe before & after, Failure mode this prevents, Worked micro-example, Reflection prompts
+    - Assigns canonical tags from skills/CANONICAL_TAGS.md
+    - Removes all TODO-A markers; The move keeps all source mechanics

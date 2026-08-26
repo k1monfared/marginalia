@@ -219,6 +219,60 @@ This catalog is updated during per-book finalization. New scenarios are added wh
 
 ---
 
+## Improvising and presence
+
+### I'm teaching improv to a brand new group
+
+- `improv/shoop` — start here for failure tolerance: a fast circle game where losing track is expected and laughed off, never punished.
+- `improv/status-a-b-walk` — introduce status through the body before defining it: half the room walks high, half walks low.
+- `improv/last-letter-chain` — mechanical listening: each response must begin with the last letter of the previous line.
+- `improv/three-word-story` — build-on-the-previous-offer under three-word constraints, coherence explicitly second.
+- `improv/giving-presents` — define and delight in what you receive rather than what you planned; the foundation of listening per Johnstone.
+- `improv/fail-gracefully-family` — the running theme behind all of the above: your reaction to a mistake teaches everyone how to feel about it.
+
+### I want my scenes to stop dying when I get an offer
+
+- `improv/yes-but` — feel how caution strangles spontaneity, then launch "Yes, but..." off a blank mind; includes the Yes-And twin and its workshop adaptation.
+- `improv/johnson-file` — any offer can be heightened: declare specifically why an invisible file is vital, then keep heightening past the obvious.
+- `improv/crisis-situation` — solve your partner's crisis instantly with your own mismatched object: impulse, acceptance, justification.
+- `improv/because` — repeat the previous offer and add its consequence so nothing gets shelved.
+- `improv/blind-offers` — withhold definitions and accept whatever your partner's offer implies, including its gesture-only form.
+
+### I need status work that goes beyond theory
+
+- `improv/status-a-b-walk` — feel status as physicality first.
+- `improv/card-status` — unknown cards on foreheads make behavior carry rank alone.
+- `improv/social-status` — separate social rank from behavioral status with secret numbers.
+- `improv/pecking-order` — calibrate deference and authority against five other people simultaneously.
+- `improv/royal-status-game` — practice status shifts in a court where favor moves constantly.
+- `improv/the-king-game` — maximum-gap transactions: masters kill on impulse, servants learn attention.
+- `improv/being-the-same-status` — minimize the gap moment by moment; probably the most important status game per the source.
+
+### My storytelling keeps stalling or cancelling itself
+
+- `improv/what-comes-next` — let the audience drive and diagnose every defensive story-killer by name.
+- `improv/routine-interruption-and-prearranged-surprise` — generate narrative automatically: interrupt an agreed routine stupidly and story appears.
+- `improv/link-the-items` — connect disconnected events into coherent narrative (play Non-Sequential Lists first).
+- `improv/free-associate-then-connect` — split storytelling into generating material and reincorporating it.
+- `improv/stakes-circle` — compound why the problem matters until the scene has weight.
+- `improv/5-element-game` — drill advancing between setting, characters, problem, raised stakes and solution inside one minute.
+
+### I freeze when I have to think on my feet
+
+- `improv/first-answer-drills` — expose and cure the rejection of first thoughts.
+- `improv/instant-emotion-justify-afterwards` — behavior first, reason arrives automatically; stop inventing motivation.
+- `improv/lists` — nonsequential lists at top speed defeat censorship.
+- `improv/censor-overload-tricks` — distract or overload the censor directly.
+- `improv/questions-only` — spontaneity under constraint: play a whole scene in questions only.
+
+### I'm building characters beyond my own habits
+
+- `improv/family-portraits` — silent group portraits that read at a glance, revealed beyond stereotype.
+- `improv/bus-stop` — hold a distinct character while absorbing your partner's.
+- `improv/fast-food-stanislawsky-purpose-lists` — purpose lists produce action without psychology.
+- `improv/fast-food-laban` — eight effort qualities transform how everything you do reads.
+- `improv/changing-the-body-image` — alter the body image until the self transforms.
+
 ## Cross-cutting
 
 ### I'm trying to understand someone else's account

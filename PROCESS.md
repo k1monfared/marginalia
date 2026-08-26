@@ -255,6 +255,9 @@ related:
   - extends: <slug-of-other-skill>      # optional
   - refines: <slug-of-other-skill>      # optional
   - contrasts: <slug-of-other-skill>    # optional
+  - requires: <slug-of-other-skill>     # optional, hard prerequisite
+  - variant-of: <slug-of-other-skill>   # optional, same game/skill family
+  - mirrors: <slug-of-other-skill>      # optional, same construct, independent lineage
 ---
 ```
 
@@ -263,6 +266,27 @@ linkifier resolves them within the current book; references to skills in
 other books can use `<other-book>/<skill-slug>` form (e.g.
 `feedback/take-responsibility-first-then-introduce-the-system`) and the
 viewer strips the prefix when matching.
+
+#### Graph edge semantics
+
+The `related:` verbs carry distinct semantics; do not interchange them:
+
+- `extends` — this skill builds on top of the target; both remain in use.
+- `refines` — this skill is a sharper version of the target within the same book.
+- `contrasts` — the target teaches the opposing move; useful pairs, not rivals.
+- `requires` — the target must be learned/practiced first (warm-up chains,
+  "play X first", "after the low version is mastered"). Across all books these
+  edges must form a DAG; the validator rejects cycles.
+- `variant-of` — same underlying game or skill in a different form or lineage
+  (book original vs workshop adaptation, 1979 vs 1999 form).
+- `mirrors` — the same construct arrived at independently (typically across
+  books); neither derives from the other.
+
+Evidence rule: every `related:` edge must have a matching bullet in the
+skill's "Related skills" body section quoting or citing the source passage
+that states the relationship. No quote, no edge. For the improv book, edge
+candidates with verbatim evidence were extracted to
+`skills/improv/_process/graph-candidates.log` during import.
 
 ### 4b. Body sections (in this order)
 

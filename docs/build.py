@@ -13,7 +13,7 @@ BASE_DIR = Path(__file__).parent.parent  # marginalia/
 DOCS_DATA = Path(__file__).parent / "data"
 DOCS_DATA.mkdir(parents=True, exist_ok=True)
 
-BOOKS = ["saunders", "feedback", "difficult", "polysecure"]
+BOOKS = ["saunders", "feedback", "difficult", "polysecure", "improv"]
 
 SECTION_KEYS = {
     "When to reach for this": "when",

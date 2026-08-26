@@ -45,7 +45,7 @@ Each book folder contains:
 
 ## Tag vocabulary
 
-Skills use a canonical tag vocabulary defined in `CANONICAL_TAGS.md`: 40 tags across 6 facets (Phase, Action, Focus, Topic, Craft, Stance). Don't invent per-book tags — extend the canonical vocabulary if you need new terms, and update both `CANONICAL_TAGS.md` and the FACETS list in `docs/shared/skills-viewer.js` together.
+Skills use a canonical tag vocabulary defined in `CANONICAL_TAGS.md`: 47 tags across 6 facets (Phase, Action, Focus, Topic, Craft, Stance). Don't invent per-book tags — extend the canonical vocabulary if you need new terms, and update both `CANONICAL_TAGS.md` and the FACETS list in `docs/shared/skills-viewer.js` together.
 
 After writing a batch of skills, run the normalizer:
 

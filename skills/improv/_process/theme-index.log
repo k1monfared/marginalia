@@ -1,0 +1,67 @@
+- Theme Index (from the compendium's own skill index; for tagging)
+
+    - Status: Status A/B Walk, Status Battle, Status Entrances, Card Status, Social Status, Status Party, Royal Status Game, Pecking Order, Queen Game, CEO vs Job Seeker, Fight for Your Number, Being the Same Status, Status Transitions, Two-Person Status Games
+    - Listening: Last-Letter Chain, Three Word Story, Story Story Die, Radio Dial
+    - Failure tolerance: Shoop, Hat Stealing, One Voice, Fail Gracefully family, Drop Dead Keith, Blame Me
+    - Acceptance: Yes And, Because, Blocking to Yes-And drill, Johnson File, Crisis Situation, Giving Presents, Yes Instead of No
+    - Narrative: Story Story Die, Radio Dial, Stakes Circle, 5 Element Game, Movie Pitch, One Word at a Time, Because, Avoiding the Wolf, What Comes Next?, Ordering Game
+    - Character: Family Portraits, Bus Stop, Dating Game, Press Conference, Emotional Transfer, Arms Experts, Party Quirks, Questions Only, Changing the Body Image, Obsessions, Mouse Police
+    - Physical and group mind: Mirrors, Following, Machines, The Room, Object Transformation, Transformation Game
+    - Scene craft: 30 Second Scene Starts, 5 Element Game, Stakes Circle, Excuses, Sell It To Me
+    - Gibberish: Gibberish Cards, A Class in Gibberish, Alternating Gibberish and English, Guess the Situation, Jokes in Gibberish
+    - Spontaneity: First Answer Drills, Instant Emotion Justify Afterwards, Censor Overload Tricks, Lists, Free Associate Then Connect, Was the Work Good?
+    - Presence and audience: Three-word Sentences, Grandmother's Footsteps, Beep-Beep, Addressing an Audience, Being Seen
+
+    - Exercise-level #theme tags (from compendium):
+        - status-a-b-walk: #cig, #status
+        - status-battle: #cig, #status
+        - status-entrances: #cig, #status
+        - card-status: #archive, #status
+        - social-status: #archive, #status
+        - status-party: #archive, #status
+        - pecking-order: #archive, #status
+        - royal-status-game: #archive, #status
+        - queen-game: #archive, #status
+        - last-letter-chain: #ucalgary, #listening
+        - ceo-vs-job-seeker: #ucalgary, #status
+        - shoop: #ucalgary, #failure
+        - three-word-story: #ucalgary, #listening, #narrative
+        - fail-gracefully-family: #ucalgary, #failure
+        - hat-stealing: #ucalgary, #failure, #character
+        - radio-dial: #cig, #narrative
+        - stakes-circle: #cig, #narrative
+        - 5-element-game: #cig, #narrative
+        - 30-second-scene-starts: #cig, #scene
+        - because: #cig, #narrative, #acceptance
+        - movie-pitch: #cig, #narrative
+        - questions-only: #teambuilding, #character
+        - rhymes: #teambuilding, #narrative
+        - alphabets: #teambuilding, #narrative
+        - sell-it-to-me: #teambuilding, #scene
+        - excuses: #teambuilding, #narrative
+        - johnson-file: #cig, #acceptance
+        - crisis-situation: #cig, #acceptance
+        - family-portraits: #cig, #character
+        - bus-stop: #cig, #character
+        - dating-game: #cig, #character
+        - press-conference: #cig, #character
+        - party-quirks: #teambuilding, #character
+        - two-truths-and-a-lie: #teambuilding, #character
+        - mirrors: #cig, #physical
+        - following: #cig, #physical
+        - the-room: #cig, #physical
+        - transformation-game: #cig, #physical
+        - earmuffs: #teambuilding, #physical
+        - tableau: #teambuilding, #physical
+        - party-hoppers: #teambuilding, #virtual
+        - scenes-from-a-chat: #teambuilding, #virtual
+        - your-screen-froze: #teambuilding, #virtual
+        - hostages: #teambuilding, #virtual
+        - one-word-at-a-time: #teambuilding, #narrative
+        - one-voice: #ucalgary, #groupmind
+        - story-story-die: #cig, #narrative
+        - emotional-transfer: #cig, #character
+        - blocking-to-yes-and-drill: #ucalgary, #acceptance
+        - arms-experts: #cig, #character
+        - machines-modern-form: #cig, #physical
+        - object-transformation: #cig, #physical
