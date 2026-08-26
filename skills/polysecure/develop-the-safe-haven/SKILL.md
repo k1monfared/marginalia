@@ -11,7 +11,8 @@ tags:
   - other
   - relationship
   - emotion
-related: []
+related:
+- mirrors: acknowledge-feelings-before-problem-solving
 ---
 
 ## When to reach for this
@@ -55,4 +56,4 @@ Chapter Seven: The Foundations of Being Polysecure. Fern lists the safe haven re
 ## Related skills
 
 - See also `develop-the-secure-base` — the other half of attachment function: the partner who supports your venturing out.
-- Cross-references `difficult/acknowledge-feelings-before-problem-solving` — the same move from a different book; acknowledgment as a precondition to anything else.
+- `mirrors: acknowledge-feelings-before-problem-solving` — cross-book, the same move from a different author: "the same move from a different book; acknowledgment as a precondition to anything else."

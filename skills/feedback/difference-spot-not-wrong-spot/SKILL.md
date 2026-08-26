@@ -12,6 +12,8 @@ tags:
 - reframe
 - triggers
 - intent-impact
+related:
+- extends: shift-from-certainty-to-curiosity
 ---
 
 ## When to reach for this
@@ -53,4 +55,4 @@ Chapter 3, "First Understand," lines 1420-1545 ("Shift From Wrong Spotting to Di
 
 ## Related skills
 
-(none yet)
+- extends: shift-from-certainty-to-curiosity — "What past experiences are shaping how they interpret the facts? What implicit rules are they operating from that differ from yours?" (difficult book)

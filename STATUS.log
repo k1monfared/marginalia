@@ -92,6 +92,7 @@
         - 2026-08-26: Remaining 201 improv skills enriched by 4 agent batches (Impro 1979 x58, Storytellers ch4-8 x53, ch9-10a x36, ch10b-14 x54). Zero TODO markers remain; every skill carries canonical tags and full sections.
         - 2026-08-26: Improv graph pass complete: 19 typed edges with verbatim evidence in Related skills (8 requires, 9 variant-of, 1 contrasts, 1 extends), requires-DAG acyclic, all targets resolve. Library now 357 skills across 5 books, fully validated.
         - 2026-08-26: Making Faces hub node added (skills/improv/making-faces/): the five configured forms carry variant-of edges to it, grandmother-s-footsteps carries the requires warm-up edge, stealing carries the spin-off variant-of. Improv graph now 26 edges; library 358 skills, validator green.
+        - 2026-08-26: Cross-book graph pass: tools/cross_book_candidates.py blocks 608 candidate pairs on shared content tags; strong tier adjudicated with the evidence rule yielded 4 extends edges (feedback skills extending their difficult bases) and 4 mirrors edges from polysecure's own cross-references (different author lineage). Graph totals 105 edges, 8 cross-book. Improv cross-book edges deferred to a probe/postcondition alignment pass (no >=3 content-tag pairs exist between improv and the prose books).
 
 - Notes
     - Use loglog format for all documentation

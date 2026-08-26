@@ -10,7 +10,8 @@ tags:
   - relationship
   - other
   - exchange
-related: []
+related:
+- mirrors: ['begin-from-the-third-story', 'take-responsibility-first-then-introduce-the-system']
 ---
 
 ## When to reach for this
@@ -59,4 +60,4 @@ Chapter Eight: The HEARTS of Being Polysecure. Fern presents the framework with 
 
 - Composed of: `name-the-relationship-type`, `distinguish-attachment-relationships`, `develop-the-safe-haven`, `develop-the-secure-base`, `be-here-with-each-partner`, `express-particular-delight`, `attune-to-your-partner`, `build-relationship-rituals`, `departure-and-return-rituals`, `turn-toward-after-rupture`, `read-jealousy-as-information`.
 - Companion to `become-polysecure-with-self` — the self-facing work that makes the partner-facing work possible.
-- Cross-references `difficult/begin-from-the-third-story` and `feedback/take-responsibility-first-then-introduce-the-system` — turning-toward and rupture-repair share moves with those books.
+- `mirrors: [begin-from-the-third-story, take-responsibility-first-then-introduce-the-system]` — cross-book, shared moves from different authors: "turning-toward and rupture-repair share moves with those books."

@@ -12,6 +12,8 @@ tags:
 - triggers
 - preparation
 - self
+related:
+- extends: regain-balance-during-the-conversation
 ---
 
 ## When to reach for this
@@ -56,3 +58,4 @@ Chapter 8, "Dismantle Distortions," lines 3645-3665 (know your footprint: exampl
 
 - `feedback/understand-your-wiring-profile` — the biological explanation of why the footprint exists; wiring profile and feedback footprint are complementary, with one describing physiology and the other describing learned behavioral patterns
 - `feedback/notice-the-distortion-type` — the diagnostic of which distortion is running once the footprint has activated
+- extends: regain-balance-during-the-conversation — "You have already \"met\" these responses in your imagination, which makes them less shocking in reality." (difficult book)

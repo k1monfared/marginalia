@@ -219,7 +219,11 @@
       "relationship",
       "emotion"
     ],
-    "related": [],
+    "related": [
+      {
+        "mirrors": "acknowledge-feelings-before-problem-solving"
+      }
+    ],
     "sources": [
       {
         "chapter": "Chapter Seven",
@@ -234,7 +238,7 @@
       "failure": "<p>Without safe-haven function, partners learn that bringing hard things to you costs them more energy than it gives. They start managing your reactions instead of bringing the actual difficulty. The relationship becomes a place you can't bring your full weight to.</p>",
       "reflection_prompts": "<ul>\n<li>How does each partner already act as a safe haven for you?</li>\n<li>In what ways do they show up for you that feel supportive and comforting?</li>\n<li>How could a partner help you feel even more safe with them, in general or in specific situations?</li>\n<li>In what ways can you show up more as a safe haven for each partner?</li>\n</ul>",
       "source": "<p>Chapter Seven: The Foundations of Being Polysecure. Fern lists the safe haven reflection questions and frames the safe haven as one half of attachment-based partnership.</p>",
-      "related_skills": "<ul>\n<li>See also <code>develop-the-secure-base</code> — the other half of attachment function: the partner who supports your venturing out.</li>\n<li>Cross-references <code>difficult/acknowledge-feelings-before-problem-solving</code> — the same move from a different book; acknowledgment as a precondition to anything else.</li>\n</ul>"
+      "related_skills": "<ul>\n<li>See also <code>develop-the-secure-base</code> — the other half of attachment function: the partner who supports your venturing out.</li>\n<li><code>mirrors: acknowledge-feelings-before-problem-solving</code> — cross-book, the same move from a different author: \"the same move from a different book; acknowledgment as a precondition to anything else.\"</li>\n</ul>"
     },
     "is_recipe": false
   },
@@ -427,7 +431,14 @@
       "other",
       "exchange"
     ],
-    "related": [],
+    "related": [
+      {
+        "mirrors": [
+          "begin-from-the-third-story",
+          "take-responsibility-first-then-introduce-the-system"
+        ]
+      }
+    ],
     "sources": [
       {
         "chapter": "Chapter Eight",
@@ -442,7 +453,7 @@
       "failure": "<p>Without a structured practice, attachment-based partnership in nonmonogamy tends to drift toward either over-reliance (the partner becomes the regulator) or under-investment (the relationship coasts on logistics without depth). The HEARTS framework gives both partners specific, namable work to do.</p>",
       "reflection_prompts": "<ul>\n<li>For each partner you want this with, which HEARTS letter is currently most underdeveloped?</li>\n<li>Which letter is currently strongest? What is it about this relationship that makes that letter work?</li>\n<li>What does success in this relationship look like over six months? Over two years?</li>\n<li>What conversations do you and your partner need to have that you've been avoiding?</li>\n</ul>",
       "source": "<p>Chapter Eight: The HEARTS of Being Polysecure. Fern presents the framework with chapter-by-chapter reflection prompts, designed to be used as ongoing practice.</p>",
-      "related_skills": "<ul>\n<li>Composed of: <code>name-the-relationship-type</code>, <code>distinguish-attachment-relationships</code>, <code>develop-the-safe-haven</code>, <code>develop-the-secure-base</code>, <code>be-here-with-each-partner</code>, <code>express-particular-delight</code>, <code>attune-to-your-partner</code>, <code>build-relationship-rituals</code>, <code>departure-and-return-rituals</code>, <code>turn-toward-after-rupture</code>, <code>read-jealousy-as-information</code>.</li>\n<li>Companion to <code>become-polysecure-with-self</code> — the self-facing work that makes the partner-facing work possible.</li>\n<li>Cross-references <code>difficult/begin-from-the-third-story</code> and <code>feedback/take-responsibility-first-then-introduce-the-system</code> — turning-toward and rupture-repair share moves with those books.</li>\n</ul>"
+      "related_skills": "<ul>\n<li>Composed of: <code>name-the-relationship-type</code>, <code>distinguish-attachment-relationships</code>, <code>develop-the-safe-haven</code>, <code>develop-the-secure-base</code>, <code>be-here-with-each-partner</code>, <code>express-particular-delight</code>, <code>attune-to-your-partner</code>, <code>build-relationship-rituals</code>, <code>departure-and-return-rituals</code>, <code>turn-toward-after-rupture</code>, <code>read-jealousy-as-information</code>.</li>\n<li>Companion to <code>become-polysecure-with-self</code> — the self-facing work that makes the partner-facing work possible.</li>\n<li><code>mirrors: [begin-from-the-third-story, take-responsibility-first-then-introduce-the-system]</code> — cross-book, shared moves from different authors: \"turning-toward and rupture-repair share moves with those books.\"</li>\n</ul>"
     },
     "is_recipe": true
   },
@@ -608,7 +619,11 @@
       "relationship",
       "in-the-moment"
     ],
-    "related": [],
+    "related": [
+      {
+        "mirrors": "take-responsibility-first-then-introduce-the-system"
+      }
+    ],
     "sources": [
       {
         "chapter": "Chapter Eight",
@@ -624,7 +639,7 @@
       "example": "<p>Mar and Jess have a sharp argument about scheduling — Mar feels deprioritized; Jess feels micromanaged. They sleep on it badly. The next morning Mar opens: \"Last night went badly. I want to come back to it. I think I escalated when you said you couldn't move the date, and I see now that I was actually upset about something earlier in the week, not really about the calendar. Can we talk about the earlier thing?\" The repair takes the conversation back to the actual rupture instead of relitigating the calendar fight.</p>",
       "reflection_prompts": "<ul>\n<li>Are there themes to the ruptures you have with your partners? Recurring shapes?</li>\n<li>When there's been a rupture, do you and your partners already repair well? How?</li>\n<li>How are you at offering repair? What comes easily? What feels difficult?</li>\n<li>How are you with receiving a repair from your partners?</li>\n<li>What could you do differently to repair better next time?</li>\n</ul>",
       "source": "<p>Chapter Eight: The HEARTS of Being Polysecure. The \"Turning Toward After Conflict\" letter, with reflection on the offer-and-receive sides of repair.</p>",
-      "related_skills": "<ul>\n<li>Cross-references <code>feedback/take-responsibility-first-then-introduce-the-system</code> — the same shape applies: own your part before raising the system question.</li>\n<li>See also <code>attune-to-your-partner</code> — repair is easier when you accurately read what the rupture cost them.</li>\n</ul>"
+      "related_skills": "<ul>\n<li><code>mirrors: take-responsibility-first-then-introduce-the-system</code> — cross-book, same shape from a different author: \"the same shape applies: own your part before raising the system question.\"</li>\n<li>See also <code>attune-to-your-partner</code> — repair is easier when you accurately read what the rupture cost them.</li>\n</ul>"
     },
     "is_recipe": false
   }

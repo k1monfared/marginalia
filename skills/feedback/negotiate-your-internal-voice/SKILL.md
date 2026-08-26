@@ -12,6 +12,8 @@ tags:
 - identity
 - triggers
 - voice
+related:
+- extends: listen-from-the-inside-out
 ---
 
 ## When to reach for this
@@ -71,3 +73,4 @@ Chapter 11, "Navigate the Conversation," lines 5110-5165 (listening's challenges
 ## Related skills
 
 - `feedback/catch-the-wrong-spotting` — the equivalent move applied to your own thinking (not the conversation); this skill targets the conversational listening dynamic
+- extends: listen-from-the-inside-out — "give it attention — it quiets when heard, not when suppressed. Then negotiate: \"What might be right about what they're saying?\"" (difficult book)

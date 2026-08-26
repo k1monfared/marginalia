@@ -12,7 +12,8 @@ tags:
   - exchange
   - relationship
   - in-the-moment
-related: []
+related:
+- mirrors: take-responsibility-first-then-introduce-the-system
 ---
 
 ## When to reach for this
@@ -61,5 +62,5 @@ Chapter Eight: The HEARTS of Being Polysecure. The "Turning Toward After Conflic
 
 ## Related skills
 
-- Cross-references `feedback/take-responsibility-first-then-introduce-the-system` — the same shape applies: own your part before raising the system question.
+- `mirrors: take-responsibility-first-then-introduce-the-system` — cross-book, same shape from a different author: "the same shape applies: own your part before raising the system question."
 - See also `attune-to-your-partner` — repair is easier when you accurately read what the rupture cost them.

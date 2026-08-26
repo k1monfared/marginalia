@@ -14,6 +14,8 @@ tags:
 - intent-impact
 - blind-spot
 - separate
+related:
+- extends: disentangle-impact-from-intent
 ---
 
 ## When to reach for this
@@ -56,4 +58,4 @@ Chapter 4, "See Your Blind Spots," lines 1814-1880 (Behavioral Blind Spots, with
 
 ## Related skills
 
-(none yet)
+- extends: disentangle-impact-from-intent — "they are actually communicating two separate messages: (1) \"I believe you meant to hurt me\" (the intention claim) and (2) \"I was hurt\" (the impact)" (difficult book)
