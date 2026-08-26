@@ -1,9 +1,9 @@
 - Project Status
     - Project Name: Marginalia
-    - Last Updated: 2026-05-08
+    - Last Updated: 2026-08-25
     - Development Mode: Claude Code
     - Stage: Beta
-    - Next Milestone: Add the next book; consider cross-book recipes
+    - Next Milestone: finish improv enrichment (190 Johnstone-chapter skills) + graph pass
 
 - Development Stages
     - [x] Initial Setup
@@ -82,10 +82,16 @@
     - Blockers:
         - None
     - Recent Progress:
-        - 2026-05-04: Foundation complete. Scaffolding, PROCESS.md, validator, all books converted to text
-        - 2026-05-05: Saunders book closed. 38 atomic + 3 composed = 41 skills. 27 chapters all saturated. Catalog populated with 9 scenarios under "Telling a story / writing fiction" plus 2 cross-cutting
-        - 2026-05-05: Thanks for the Feedback closed. 51 atomic + 3 composed = 54 skills (95 total). 16 chapters all saturated. Catalog expanded with 9 receiving-feedback scenarios and 3 difficult-conversation scenarios.
-        - 2026-05-05: Difficult Conversations closed. 15 atomic + 2 composed = 17 skills (112 total). 16 chapters all saturated. Catalog expanded with 5 difficult-conversation scenarios and 2 expanded cross-cutting scenarios.
+        - 2026-08-04: Foundation complete. Scaffolding, PROCESS.md, validator, all books converted to text
+        - 2026-08-05: Saunders book closed. 38 atomic + 3 composed = 41 skills. 27 chapters all saturated. Catalog populated with 9 scenarios under "Telling a story / writing fiction" plus 2 cross-cutting
+        - 2026-08-05: Thanks for the Feedback closed. 51 atomic + 3 composed = 54 skills (95 total). 16 chapters all saturated. Catalog expanded with 9 receiving-feedback scenarios and 3 difficult-conversation scenarios.
+        - 2026-08-05: Difficult Conversations closed. 15 atomic + 2 composed = 17 skills (112 total). 16 chapters all saturated. Catalog expanded with 5 difficult-conversation scenarios and 2 expanded cross-cutting scenarios.
+        - 2026-08-25: Polysecure probe backfill complete: all 21 files gained "Probe before & after" from the book text; validator fully green.
+        - 2026-08-25: Improv book imported: tools/improv_import.py converted exercises.log (261 exercises, 5 sources) into skeletons; merge pass folded 16 explicit variants into canonicals (245 skills); _book.md, merge-map.log, graph-candidates.log, theme-index.log written. Validator extended: requires/variant-of/mirrors verbs, slug uniqueness, requires-DAG cycle check (+4 tests).
+        - 2026-08-25: All 44 compendium-section improv skills enriched directly; docs wired (docs/improv viewer + log pages under Communication, index card, improv.loglog); CATALOG gained 6 improvisation scenarios; CANONICAL_TAGS grew to 47 tags (status, spontaneity, group-mind, mime, audience, group); site build produces improv-skills.json.
+        - 2026-08-26: Remaining 201 improv skills enriched by 4 agent batches (Impro 1979 x58, Storytellers ch4-8 x53, ch9-10a x36, ch10b-14 x54). Zero TODO markers remain; every skill carries canonical tags and full sections.
+        - 2026-08-26: Improv graph pass complete: 19 typed edges with verbatim evidence in Related skills (8 requires, 9 variant-of, 1 contrasts, 1 extends), requires-DAG acyclic, all targets resolve. Library now 357 skills across 5 books, fully validated.
+        - 2026-08-26: Making Faces hub node added (skills/improv/making-faces/): the five configured forms carry variant-of edges to it, grandmother-s-footsteps carries the requires warm-up edge, stealing carries the spin-off variant-of. Improv graph now 26 edges; library 358 skills, validator green.
 
 - Notes
     - Use loglog format for all documentation
