@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players talk when they should touch: stuck scenes dissolve into negotiation instead of objects and action. Restrict each spoken line to one word and hand the trainer the job of supplying activities, open a cupboard, take something out of your pocket and show it to him. Most improvisers default to verbal solutions, so coach patiently until they cotton on and the mime starts carrying the meaning.
+==Your players talk when they should touch: stuck scenes dissolve into negotiation instead of objects and action.== ==Restrict each spoken line to one word and hand the trainer the job of supplying activities, open a cupboard, take something out of your pocket and show it to him.== Most improvisers default to verbal solutions, so coach patiently until they cotton on and the mime starts carrying the meaning.
 
 ## The move
 
@@ -31,23 +31,23 @@ Your players talk when they should touch: stuck scenes dissolve into negotiation
 
 ## Signal it landed
 
-Mimed objects acquire weight, temperature, and history: brandies get poured, a pistol gets sighted along and sniffed, Fired? Recently. The resistance to speech makes players read as emotional rather than blocked, which is exactly the transformation the source promises.
+Mimed objects acquire weight, temperature, and history: brandies get poured, a pistol gets sighted along and sniffed, Fired? Recently. ==The resistance to speech makes players read as emotional rather than blocked, which is exactly the transformation the source promises.==
 
 ## Probe before & after
 
-Before: ask "when your scene gets stuck, do you speak or handle something?"
+==Before: ask "when your scene gets stuck, do you speak or handle something?"==
 
-After: ask "how much of the scene survived without words?" Coach until players cotton on, since the first minutes always fight the restriction.
+==After: ask "how much of the scene survived without words?"== Coach until players cotton on, ==since the first minutes always fight the restriction.==
 
 ## Failure mode this prevents
 
-Defaulting to verbal solutions: solving every beat with talk instead of objects, and losing the emotional charge that enforced brevity produces.
+Defaulting to verbal solutions: solving every beat with talk instead of objects, ==and losing the emotional charge that enforced brevity produces.==
 
 ## Reflection prompts
 
-- What did your hands know that your mouth didn't?
-- Which one-word line carried the most?
-- Where else do words rescue you from presence?
+- ==What did your hands know that your mouth didn't?==
+- ==Which one-word line carried the most?==
+- ==Where else do words rescue you from presence?==
 
 ## Source
 

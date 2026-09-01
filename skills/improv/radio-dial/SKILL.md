@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your group can keep a shared story alive but only in one voice. Assign each improviser a storytelling style, then run the Story Story Die pointing mechanics: the story must survive every hand-off into a new register.
+==Your group can keep a shared story alive but only in one voice.== Assign each improviser a storytelling style, then run the Story Story Die pointing mechanics: the story must survive every hand-off into a new register.
 
 ## The move
 
@@ -33,19 +33,19 @@ A complete story gets told together despite the style jumps, and players stay in
 
 ## Probe before & after
 
-Before: know your style well enough to start narrating in it mid-sentence.
+Before: ==know your style well enough to start narrating in it mid-sentence.==
 
-After: when the point landed on you, did you pick up exactly where the last speaker left off, in your own register?
+After: ==when the point landed on you, did you pick up exactly where the last speaker left off, in your own register?==
 
 ## Failure mode this prevents
 
-Playing your style instead of the story: gags about the assignment that stop the narrative. The source's coaching is plain: concentrate on the story, listen, keep it simple.
+==Playing your style instead of the story: gags about the assignment that stop the narrative.== The source's coaching is plain: concentrate on the story, listen, keep it simple.
 
 ## Reflection prompts
 
-- Which style hand-off broke the story, and why?
-- How did listening change when the next speaker's voice was already fixed?
-- What did keeping it simple protect?
+- ==Which style hand-off broke the story, and why?==
+- ==How did listening change when the next speaker's voice was already fixed?==
+- ==What did keeping it simple protect?==
 
 ## Source
 

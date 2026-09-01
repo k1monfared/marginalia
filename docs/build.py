@@ -46,6 +46,10 @@ def md_to_html(text):
         """Convert inline markdown (bold, italic, code, backtick) within a string."""
         # Escape HTML special chars first
         s = escape(s)
+        # Provenance marker: ==text== marks content that is ours (invented or
+        # inferred), not from the source book. Reframed source content stays
+        # unmarked. Rendered with a subtle tint via .inferred in the viewer CSS.
+        s = re.sub(r"==(.+?)==", r'<span class="inferred">\1</span>', s)
         # Bold: **text**
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
         # Italic: *text* (not already processed by bold)

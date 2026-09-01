@@ -45,13 +45,13 @@ After: could you hold the neutral beat? Did the moment-by-moment attention earn 
 
 ## Failure mode this prevents
 
-Playing it as a wheeze: skipping the drill, rushing past the train platform, lifting hands without rewind. The exercise exists to catch players who perform comedy instead of attending to the moment.
+Playing it as a wheeze: skipping the drill, rushing past the train platform, lifting hands without rewind. ==The exercise exists to catch players who perform comedy instead of attending to the moment.==
 
 ## Reflection prompts
 
-- What did you suppress that you wanted to explode into?
-- When did the silence become stronger than any line?
-- What did playing normal cost the victim?
+- ==What did you suppress that you wanted to explode into?==
+- ==When did the silence become stronger than any line?==
+- ==What did playing normal cost the victim?==
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your ensemble shares control badly: someone always grabs the wheel or someone always surrenders it entirely. Moving Bodies splits each character between a voice that invents dialogue and operators who move the body, forcing shared control, exact isolation of body parts, and justification of whatever happens. Warn the operators early: no yanking, no painful positions, and only the part being moved moves.
+==Your ensemble shares control badly: someone always grabs the wheel or someone always surrenders it entirely.== Moving Bodies splits each character between a voice that invents dialogue and operators who move the body, forcing shared control, exact isolation of body parts, and justification of whatever happens. Warn the operators early: no yanking, no painful positions, and only the part being moved moves.
 
 ## The move
 
@@ -34,23 +34,23 @@ Your ensemble shares control badly: someone always grabs the wheel or someone al
 
 ## Signal it landed
 
-Puppets isolate cleanly ("Just the arm," "Not the neck!") and justify everything: a pointed finger becomes "Look at this ladybird on my finger!", toppling becomes "Quick! My heart medication!". Puppeteers persist with the movements they want rather than yielding to the puppet's habits, accidents such as forgotten arms and twisted heads are enjoyed unless pain threatens, and neither side seizes or surrenders control wholesale.
+Puppets isolate cleanly ("Just the arm," "Not the neck!") and justify everything: a pointed finger becomes "Look at this ladybird on my finger!", toppling becomes "Quick! My heart medication!". Puppeteers persist with the movements they want rather than yielding to the puppet's habits, accidents such as forgotten arms and twisted heads are enjoyed unless pain threatens, ==and neither side seizes or surrenders control wholesale==.
 
 ## Probe before & after
 
-Before: ask "can I move only the part I am given and refuse to help my puppeteer?" Helping is the puppet's version of blocking.
+Before: ask "can I move only the part I am given and refuse to help my puppeteer?" ==Helping is the puppet's version of blocking.==
 
-After: ask "was every imposed movement voiced and justified, and did the operators persist rather than give up?" An unjustified lurch or a foot-tap abandoned halfway leaves the shared machine idling.
+After: ask "was every imposed movement voiced and justified, and did the operators persist rather than give up?" ==An unjustified lurch or a foot-tap abandoned halfway leaves the shared machine idling.==
 
 ## Failure mode this prevents
 
-Helping: the puppet smoothing over, anticipating, or taking over movements meant to be imposed, matched by puppeteers who are stupid deliberately instead of letting real accidents be funny. Both break the shared-control contract the game exists to build.
+Helping: the puppet smoothing over, anticipating, or taking over movements meant to be imposed, matched by puppeteers who are stupid deliberately instead of letting real accidents be funny. ==Both break the shared-control contract the game exists to build.==
 
 ## Reflection prompts
 
-- What did it feel like to speak words for a body you did not command?
-- Which justification saved an accident you would once have corrected?
-- Where do you help people who are supposed to be operating you?
+- ==What did it feel like to speak words for a body you did not command?==
+- ==Which justification saved an accident you would once have corrected?==
+- ==Where do you help people who are supposed to be operating you?==
 
 ## Source
 

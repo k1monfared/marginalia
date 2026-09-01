@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your group fears the obvious, dressing simple lines in originality until nobody can play off anyone. Pack groups along opposite walls, each group one character, everyone speaking simultaneously, contributing half a syllable then waiting to see where the sentence wants to go. Push from drawn-out gooood mooorning through teenage family rows until leaders vanish entirely and conversational speed arrives. At Svenborg each character had 250 people and worked flawlessly.
+
+==Your group fears the obvious, dressing simple lines in originality until nobody can play off anyone.== ==Pack groups along opposite walls, each group one character, everyone speaking simultaneously, contributing half a syllable then waiting to see where the sentence wants to go.== ==Push from drawn-out gooood mooorning through teenage family rows until leaders vanish entirely and conversational speed arrives.== At Svenborg each character had 250 people and worked flawlessly.
+
 
 ## The move
 
@@ -35,23 +37,31 @@ Whole group in a circle or line speaks aloud in unison. Start with counting or r
 
 ## Signal it landed
 
-Lines land as jokes although nothing clever was said, unintelligible collapses delight the audience rather than embarrassing anyone, and loud dominant speakers get stopped so cooperation replaces obedience. Undefended players look beautiful, which is the observable change in the room.
+
+==Lines land as jokes although nothing clever was said, unintelligible collapses delight the audience rather than embarrassing anyone, and loud dominant speakers get stopped so cooperation replaces obedience.== ==Undefended players look beautiful, which is the observable change in the room.==
+
 
 ## Probe before & after
 
-Before: ask "will you contribute half a syllable and then wait?" Don't lead.
 
-After: ask "who tried to steer, and what happened to their sentence?"
+==Before: ask "will you contribute half a syllable and then wait?" Don't lead.==
+
+==After: ask "who tried to steer, and what happened to their sentence?"==
+
 
 ## Failure mode this prevents
 
-Leading and cleverness: dominant speakers turning cooperation into obedience, and originality-seekers drowning the group mind their line depended on.
+
+==Leading and cleverness: dominant speakers turning cooperation into obedience, and originality-seekers drowning the group mind their line depended on.==
+
 
 ## Reflection prompts
 
-- What did waiting for the group feel like in your mouth?
-- Which obvious line drew the biggest laugh?
-- When did you stop being able to tell your voice from ours?
+
+- ==What did waiting for the group feel like in your mouth?==
+- ==Which obvious line drew the biggest laugh?==
+- ==When did you stop being able to tell your voice from ours?==
+
 
 ## Source
 

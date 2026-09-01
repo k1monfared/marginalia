@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Scene players wander because nothing tells them their guesses miss. Give a volunteer (who casts the players as his own family) a bell and a buzzer: BELL means the playing is on the right track toward his felt truth, BUZZER means revise course and try again. Prefer the anti-blocking use over the thwarting one: 'I won't get in the car', BZZZT, 'I'll get in the car', RING.
+==Scene players wander because nothing tells them their guesses miss.== Give a volunteer (who casts the players as his own family) a bell and a buzzer: BELL means the playing is on the right track toward his felt truth, BUZZER means revise course and try again. Prefer the anti-blocking use over the thwarting one: 'I won't get in the car', BZZZT, 'I'll get in the car', RING.
 
 ## The move
 
@@ -30,23 +30,23 @@ Scene players wander because nothing tells them their guesses miss. Give a volun
 
 ## Signal it landed
 
-Revisions converge: each buzzer produces a different tack rather than a restated guess, bells cluster as players close on the volunteer's truth, and blocking dies off because it gets buzzed every time.
+==Revisions converge: each buzzer produces a different tack rather than a restated guess, bells cluster as players close on the volunteer's truth, and blocking dies off because it gets buzzed every time.==
 
 ## Probe before & after
 
-Before: brief the volunteer to ring on feeling rather than logic, since the instrument is his truth and not correctness.
+Before: ==brief the volunteer to ring on feeling rather than logic, since the instrument is his truth and not correctness.==
 
-After: track one player: how many buzzers before the first bell, and what changed on each revision?
+After: ==track one player: how many buzzers before the first bell, and what changed on each revision?==
 
 ## Failure mode this prevents
 
-The thwarting use, buzzing arbitrary choices just to mess with actors ('I'll get in the car', BZZZT): funny once, useless as training, and it teaches players that offers get punished at random.
+The thwarting use, buzzing arbitrary choices just to mess with actors ('I'll get in the car', BZZZT): ==funny once, useless as training, and it teaches players that offers get punished at random.==
 
 ## Reflection prompts
 
-- What did the first bell confirm that you'd only suspected?
-- How did it feel to be wrong in front of the volunteer?
-- Which blocked offer earned its buzzer?
+- ==What did the first bell confirm that you'd only suspected?==
+- ==How did it feel to be wrong in front of the volunteer?==
+- ==Which blocked offer earned its buzzer?==
 
 ## Source
 

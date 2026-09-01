@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your storytellers steer toward private plans instead of receiving what came before. Three words per turn binds you to the previous offer: coherence comes second to listening, and the story still travels.
+==Your storytellers steer toward private plans instead of receiving what came before.== Three words per turn binds you to the previous offer: coherence comes second to listening, ==and the story still travels.==
 
 ## The move
 
@@ -28,23 +28,23 @@ Your storytellers steer toward private plans instead of receiving what came befo
 
 ## Signal it landed
 
-The story lurches and keeps going anyway; nobody gets thrown under the bus because each player treats the last three words as an offer to carry, which is the source's stated point about partners having your back.
+==The story lurches and keeps going anyway; nobody gets thrown under the bus because each player treats the last three words as an offer to carry, which is the source's stated point about partners having your back.==
 
 ## Probe before & after
 
 Before: accept that the story does not need to make sense yet.
 
-After: did your three words pick up what the person immediately before you actually laid down?
+After: ==did your three words pick up what the person immediately before you actually laid down?==
 
 ## Failure mode this prevents
 
-Ignoring the immediately preceding offer to drag the story back to your own idea, the miniature version of blocking.
+==Ignoring the immediately preceding offer to drag the story back to your own idea, the miniature version of blocking.==
 
 ## Reflection prompts
 
-- Whose three words surprised you most, and what did you do with them?
-- When the story stopped making sense, what replaced coherence?
-- How is this way of building different from plotting ahead?
+- ==Whose three words surprised you most, and what did you do with them?==
+- ==When the story stopped making sense, what replaced coherence?==
+- ==How is this way of building different from plotting ahead?==
 
 ## Source
 

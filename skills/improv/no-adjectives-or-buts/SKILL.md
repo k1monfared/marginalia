@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your fluent Word-at-a-Time group has found a soft escape: piling adjectives onto a noun, long, big, grey, enormous, vibrating, picturesque, instead of choosing one, or bridging every turn with a but. Impose the ban only once fluency exists, because the point is to expose the dodge rather than crush a struggling group. Watch the stall appear the moment decoration stops being legal.
+==Your fluent Word-at-a-Time group has found a soft escape:== piling adjectives onto a noun, long, big, grey, enormous, vibrating, picturesque, instead of choosing one, or bridging every turn with a but. ==Impose the ban only once fluency exists, because the point is to expose the dodge rather than crush a struggling group.== ==Watch the stall appear the moment decoration stops being legal.==
 
 ## The move
 
@@ -30,13 +30,13 @@ Your fluent Word-at-a-Time group has found a soft escape: piling adjectives onto
 
 ## Signal it landed
 
-Players commit to nouns instantly, cliches like finding treasure get caught by the group itself, and the stories acquire events instead of decorations. When the ban drops, everyone notices how often the old habit wants to return.
+==Players commit to nouns instantly, cliches like finding treasure get caught by the group itself, and the stories acquire events instead of decorations.== ==When the ban drops, everyone notices how often the old habit wants to return.==
 
 ## Probe before & after
 
-Before: ask "is this group fluent enough to lose its crutch without panicking?" Only impose the ban when the answer is yes.
+==Before: ask "is this group fluent enough to lose its crutch without panicking?"== Only impose the ban when the answer is yes.
 
-After: ask "where did you reach for an adjective or a but, and what were you avoiding?"
+==After: ask "where did you reach for an adjective or a but, and what were you avoiding?"==
 
 ## Failure mode this prevents
 
@@ -44,9 +44,9 @@ Wimping: postponing commitment with modifiers and hedges instead of landing the 
 
 ## Reflection prompts
 
-- What were you decorating instead of deciding?
-- What did banning buts do to your bridges?
-- When does a qualifier become a refusal?
+- ==What were you decorating instead of deciding?==
+- ==What did banning buts do to your bridges?==
+- ==When does a qualifier become a refusal?==
 
 ## Source
 

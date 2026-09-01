@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You are about to teach status to a group that has never heard the word. Rather than define it, send half the room out with high-status physicality and half with low, and let them feel rank transmitted eye contact, blink rate, stride, and occupied space before anyone offers a definition.
+==You are about to teach status to a group that has never heard the word. Rather than define it, send half the room out with high-status physicality and half with low, and let them feel rank transmitted eye contact, blink rate, stride, and occupied space before anyone offers a definition.==
 
 ## The move
 
@@ -34,23 +34,23 @@ You are about to teach status to a group that has never heard the word. Rather t
 
 ## Signal it landed
 
-The room splits into two readable populations without a word of instruction: people start deferring to or brushing past each other on sight, and in the debrief players report feeling powerful or feeble before they can explain why. The compendium notes that most students already play status before the concept is introduced.
+==The room splits into two readable populations without a word of instruction: people start deferring to or brushing past each other on sight, and in the debrief players report feeling powerful or feeble before they can explain why.== The compendium notes that most students already play status before the concept is introduced.
 
 ## Probe before & after
 
-Before: ask whether your instructions name observable behaviors (eye contact, blinking, stride, space taken) rather than attitudes; if you cannot demonstrate them silently, tighten them first.
+==Before: ask whether your instructions name observable behaviors (eye contact, blinking, stride, space taken) rather than attitudes; if you cannot demonstrate them silently, tighten them first.==
 
-After: ask whether the party scene produced readable rank differences without anyone talking their way into status; if the play went verbal, rerun it non-verbal, which the source prefers over chatty play.
+After: ==ask whether the party scene produced readable rank differences without anyone talking their way into status; if the play went verbal, rerun it non-verbal, which the source prefers over chatty play.==
 
 ## Failure mode this prevents
 
-Teaching status as theory produces students who discuss status fluently and keep playing their habitual one. Chatty play hides exactly the physical signals this exercise exists to expose, so the drill insists on body-first indicators.
+==Teaching status as theory produces students who discuss status fluently and keep playing their habitual one. Chatty play hides exactly the physical signals this exercise exists to expose, so the drill insists on body-first indicators.==
 
 ## Reflection prompts
 
-- Which group felt more comfortable to walk in, and what does that say about your default?
-- What was the first moment you read someone's assigned status, and which signal did it?
-- What changed when you switched groups?
+- ==Which group felt more comfortable to walk in, and what does that say about your default?==
+- ==What was the first moment you read someone's assigned status, and which signal did it?==
+- ==What changed when you switched groups?==
 
 ## Source
 

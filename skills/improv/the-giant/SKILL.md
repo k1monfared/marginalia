@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your production needs a presence taller than any cast member. The Giant mounts A's upper body astride B's bench-lying legs, hides the seams in cloth bags and costume, and produces an eight-foot figure that leans one way while its feet point another. Give it business, touching its own toes by swinging its feet up to meet its hands, bullying servants, gloating over others' misfortunes, and keep it loud throughout.
+
+==Your production needs a presence taller than any cast member.== ==The Giant mounts A's upper body astride B's bench-lying legs, hides the seams in cloth bags and costume, and produces an eight-foot figure that leans one way while its feet point another.== ==Give it business, touching its own toes by swinging its feet up to meet its hands, bullying servants, gloating over others' misfortunes, and keep it loud throughout.==
+
 
 ## The move
 
@@ -31,23 +33,31 @@ Your production needs a presence taller than any cast member. The Giant mounts A
 
 ## Signal it landed
 
-The giant reads as one huge, inherently unstable body: lean and legs disagree, arms wave for balance while feet lift into the air, and the audience accepts the arithmetic without hunting for the join. Volume carries the illusion, the giant stays loud and exuberant, so a quiet giant collapses back into two visible men on a bench.
+
+==The giant reads as one huge, inherently unstable body: lean and legs disagree, arms wave for balance while feet lift into the air, and the audience accepts the arithmetic without hunting for the join.== ==Volume carries the illusion, the giant stays loud and exuberant, so a quiet giant collapses back into two visible men on a bench.==
+
 
 ## Probe before & after
 
-Before: ask "are bench, bags, and costume rigged, and is the giant's voice sized to eight feet?" Whispering giants shed height by the syllable.
 
-After: ask "did the instability look designed rather than accidental, and did the volume hold?" The disagreement between lean and legs must read as the giant's own precarious majesty.
+==Before: ask "are bench, bags, and costume rigged, and is the giant's voice sized to eight feet?" Whispering giants shed height by the syllable.==
+
+==After: ask "did the instability look designed rather than accidental, and did the volume hold?" The disagreement between lean and legs must read as the giant's own precarious majesty.==
+
 
 ## Failure mode this prevents
 
-Under-playing the construction: a giant performed at ordinary size and volume, which unmasks the rig and shrinks the character to its parts.
+
+==Under-playing the construction: a giant performed at ordinary size and volume, which unmasks the rig and shrinks the character to its parts.==
+
 
 ## Reflection prompts
 
-- What did the instability add that stability would have lost?
-- How did the giant's size change the way it bullied?
-- Where does your own stage presence shrink for fear of too much?
+
+- ==What did the instability add that stability would have lost?==
+- ==How did the giant's size change the way it bullied?==
+- ==Where does your own stage presence shrink for fear of too much?==
+
 
 ## Source
 

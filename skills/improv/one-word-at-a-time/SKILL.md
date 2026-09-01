@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Your group plans ahead: each contributor arrives with a private storyline and waits to steer the group toward it. One Word at a Time makes steering impossible, since you own exactly one word, so the story can only be built by accepting whatever lands. Reach for it to introduce shared narrative control to any size group, chat window included.
+==Your group plans ahead: each contributor arrives with a private storyline and waits to steer the group toward it.== One Word at a Time makes steering impossible, since you own exactly one word, so the story can only be built by accepting whatever lands. ==Reach for it to introduce shared narrative control to any size group, chat window included.==
 
 ## The move
 
@@ -29,23 +29,23 @@ Your group plans ahead: each contributor arrives with a private storyline and wa
 
 ## Signal it landed
 
-Sentences arrive grammatical and sensible without anyone pausing to plan, players offer the obvious next word rather than a clever one, and the story reaches a natural finish announced by whoever spoke the first word. Simultaneous words get settled by a vote and play resumes instead of stalling.
+Sentences arrive grammatical and sensible without anyone pausing to plan, ==players offer the obvious next word rather than a clever one,== and the story reaches a natural finish announced by whoever spoke the first word. Simultaneous words get settled by a vote and play resumes instead of stalling.
 
 ## Probe before & after
 
-Before: ask "can you give a word you haven't already planned a future for?"
+==Before: ask "can you give a word you haven't already planned a future for?"==
 
-After: ask "did you get your story or the group's?" If anyone sat waiting to spring a plot, run it again and watch the plot die sooner.
+==After: ask "did you get your story or the group's?"== ==If anyone sat waiting to spring a plot, run it again and watch the plot die sooner.==
 
 ## Failure mode this prevents
 
-Planning ahead: hoarding a private storyline that the shared story keeps wiping out, then suffering the death of each plan instead of adding the next word.
+Planning ahead: hoarding a private storyline that the shared story keeps wiping out, ==then suffering the death of each plan instead of adding the next word.==
 
 ## Reflection prompts
 
-- Which of your words were truly offered, and which protected a plan?
-- What did it feel like when someone's word erased your idea?
-- Where did the group know the ending before anyone said it?
+- ==Which of your words were truly offered, and which protected a plan?==
+- ==What did it feel like when someone's word erased your idea?==
+- ==Where did the group know the ending before anyone said it?==
 
 ## Source
 

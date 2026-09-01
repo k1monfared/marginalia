@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players can act or scheme but not both, and scenes flatten when nothing personal is at stake. Two hatted players play a scene, each secretly hunting the other's hat: knock it into the air and you lose, retreat and you lose ground, mention the hat and you have broken the spell. Planners die, grandma subtracts 163 from her birth year and her hat is wafted gently away.
+
+==Your players can act or scheme but not both, and scenes flatten when nothing personal is at stake.== ==Two hatted players play a scene, each secretly hunting the other's hat: knock it into the air and you lose, retreat and you lose ground, mention the hat and you have broken the spell.== Planners die, grandma subtracts 163 from her birth year and her hat is wafted gently away.
+
 
 ## The move
 
@@ -40,23 +42,31 @@ Your players can act or scheme but not both, and scenes flatten when nothing per
 
 ## Signal it landed
 
-Grabs come quick and light rather than heavy and strong, losers react with astonishment and self-mockery instead of indifference, and onlookers laugh when hats are taken, since if they don't, something is wrong. Scenes turn so witty Gaskill thought he had found the secret of clowning.
+
+==Grabs come quick and light rather than heavy and strong, losers react with astonishment and self-mockery instead of indifference, and onlookers laugh when hats are taken, since if they don't, something is wrong.== ==Scenes turn so witty Gaskill thought he had found the secret of clowning.==
+
 
 ## Probe before & after
 
-Before: ask "can you lose without going indifferent?" Losers must look astonished, confused, or laugh at themselves.
 
-After: ask "at what point did you stop watching the scene and start plotting?" That point is where your hat went.
+==Before: ask "can you lose without going indifferent?" Losers must look astonished, confused, or laugh at themselves.==
+
+==After: ask "at what point did you stop watching the scene and start plotting?" That point is where your hat went.==
+
 
 ## Failure mode this prevents
 
-Planning under split attention: retreating inward to calculate while the opponent moves, plus ego attachment to winning, it's not even your hat, take risks!
+
+==Planning under split attention: retreating inward to calculate while the opponent moves, plus ego attachment to winning, it's not even your hat, take risks!==
+
 
 ## Reflection prompts
 
-- When were you watching, and when were you calculating?
-- What did losing your hat do to your face?
-- Why might a Zen monk call this mindfulness training?
+
+- ==When were you watching, and when were you calculating?==
+- ==What did losing your hat do to your face?==
+- ==Why might a Zen monk call this mindfulness training?==
+
 
 ## Source
 

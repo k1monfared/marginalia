@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your masters flail, showering follow-on blows like a man beating a carpet, suitable only for ending a Benny Hill sketch. Restraint rebuilds each hit as drama: one blow per build, the balloon enraged while the master wrestles it down, the strike arriving like a sneeze that could no longer be contained, then apology and amends before the cycle climbs again. Grab arms if you must: 'That's enough! One hit only. Now beg your servant's forgiveness!'
+==Your masters flail==, showering follow-on blows like a man beating a carpet, suitable only for ending a Benny Hill sketch. ==Restraint rebuilds each hit as drama:== one blow per build, the balloon enraged while the master wrestles it down, the strike arriving like a sneeze that could no longer be contained, then apology and amends before the cycle climbs again. Grab arms if you must: 'That's enough! One hit only. Now beg your servant's forgiveness!'
 
 ## The move
 
@@ -36,19 +36,19 @@ Hits separate cleanly, each preceded by a visible build and followed by remorse,
 
 ## Probe before & after
 
-Before: ask "can I struggle not to hit, rather than struggling to land more hits?" If your balloon stays quiet while you rage, you are acting angry instead of restraining something alive.
+Before: ask "can I struggle not to hit, rather than struggling to land more hits?" If your balloon stays quiet while you rage, you are acting angry ==instead of restraining something alive==.
 
-After: ask "did each hit have its own build, and did amends restart the cycle?" Metronomic striking or missing remorse means the carpet-beater is still in residence.
+After: ask "did each hit have its own build, and did amends restart the cycle?" ==Metronomic striking or missing remorse means the carpet-beater is still in residence.==
 
 ## Failure mode this prevents
 
-Beating the carpet: continuous unbuilt blows with no remorse between them. The subtler error is manufacturing rage directly, masters love negative emotions, and finding the balloon quite dead, because the tension lives in the struggle rather than in the anger itself.
+Beating the carpet: continuous unbuilt blows with no remorse between them. The subtler error is manufacturing rage directly, masters love negative emotions, and finding the balloon quite dead, ==because the tension lives in the struggle rather than in the anger itself==.
 
 ## Reflection prompts
 
-- What did the struggle not to hit do that hitting could not?
-- How did your servant play against each build?
-- Where does your own anger arrive without a build, and what does that cost?
+- ==What did the struggle not to hit do that hitting could not?==
+- ==How did your servant play against each build?==
+- ==Where does your own anger arrive without a build, and what does that cost?==
 
 ## Source
 

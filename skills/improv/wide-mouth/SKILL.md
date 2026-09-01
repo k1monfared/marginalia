@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your characters' aggression has nowhere to live and your meekness has no dial. Wide Mouth maps the territory: project very loudly through a narrowed mouth and students turn extremely bossy, widen a quarter-inch with lips slightly parted and boldness rises until some people feel they could eat the world. Then play teeth, bottom teeth exposed for high status, top teeth for low, both sets plus audible breathing for thugs and executioners.
+
+==Your characters' aggression has nowhere to live and your meekness has no dial.== ==Wide Mouth maps the territory: project very loudly through a narrowed mouth and students turn extremely bossy, widen a quarter-inch with lips slightly parted and boldness rises until some people feel they could eat the world.== ==Then play teeth, bottom teeth exposed for high status, top teeth for low, both sets plus audible breathing for thugs and executioners.==
+
 
 ## The move
 
@@ -30,23 +32,31 @@ Your characters' aggression has nowhere to live and your meekness has no dial. W
 
 ## Signal it landed
 
-Behaviour shifts with millimetres: narrowed mouths issue commands that get laughed at and obeyed, widened ones soften fear of the audience and open appetite, and teeth reversals flip status visibly, bottom teeth high even when friendly, top teeth low with the neck shortening. The both-teeth-and-breath configuration tilts the whole body, elbows out, torso rotating, side space suddenly mattering, ready-made for thugs and executioners.
+
+==Behaviour shifts with millimetres: narrowed mouths issue commands that get laughed at and obeyed, widened ones soften fear of the audience and open appetite, and teeth reversals flip status visibly, bottom teeth high even when friendly, top teeth low with the neck shortening.== ==The both-teeth-and-breath configuration tilts the whole body, elbows out, torso rotating, side space suddenly mattering, ready-made for thugs and executioners.==
+
 
 ## Probe before & after
 
-Before: ask "am I widening by intention rather than manufacturing a grin?" About a quarter of an inch with lips parted, it is the intention to widen that creates the effect.
 
-After: ask "did the mouth change the behaviour or just the face?" Bossiness, boldness, the restrained urge to smash things, if only the face altered, the state never arrived.
+==Before: ask "am I widening by intention rather than manufacturing a grin?" About a quarter of an inch with lips parted, it is the intention to widen that creates the effect.==
+
+==After: ask "did the mouth change the behaviour or just the face?" Bossiness, boldness, the restrained urge to smash things, if only the face altered, the state never arrived.==
+
 
 ## Failure mode this prevents
 
-The sealed default: everyday mouths contracted so far that one wonders what they are refusing, with the low-status top-teeth smile deployed unconsciously. Players miss that the instrument exists, then wonder why their bold characters play timid.
+
+The sealed default: everyday mouths contracted so far that one wonders what they are refusing, with the low-status top-teeth smile deployed unconsciously. ==Players miss that the instrument exists, then wonder why their bold characters play timid.==
+
 
 ## Reflection prompts
 
-- What did your jaw refuse before you noticed it clenching?
-- Which tooth-display is your default, and who taught it to you?
-- Where does boldness want a quarter-inch more room in you?
+
+- ==What did your jaw refuse before you noticed it clenching?==
+- ==Which tooth-display is your default, and who taught it to you?==
+- ==Where does boldness want a quarter-inch more room in you?==
+
 
 ## Source
 

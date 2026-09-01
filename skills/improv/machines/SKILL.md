@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Shy players need a low-risk way into group play and a team needs shared rhythm. Build a machine component by component, each new player joining with a different gesture and sound synchronized into the whole until it wheezes, hisses and chugs. Johnstone rates it useless as spectacle: its value is what building it does to the builders.
+Shy players need a low-risk way into group play and a team needs shared rhythm. Build a machine component by component, each new player joining with a different gesture and sound synchronized into the whole until it wheezes, hisses and chugs. Johnstone rates it useless as spectacle: ==its value is what building it does to the builders.==
 
 ## The move
 
@@ -35,13 +35,13 @@ Shy players need a low-risk way into group play and a team needs shared rhythm. 
 
 ## Signal it landed
 
-Later players synchronize into the established rhythm rather than performing alongside it, and the finished machine runs as one organism no single member controls. Shy players join because a loop is small and safe to offer.
+Later players synchronize into the established rhythm rather than performing alongside it, ==and the finished machine runs as one organism no single member controls.== ==Shy players join because a loop is small and safe to offer.==
 
 ## Probe before & after
 
-Before: let player one establish a solid loop before anyone joins, since every later component synchronizes relative to it.
+Before: ==let player one establish a solid loop before anyone joins==, since every later component synchronizes relative to it.
 
-After: did the machine breathe as one? Could a newcomer operate it Chaplin-style, or answer through it one word at a time?
+After: ==did the machine breathe as one?== Could a newcomer operate it Chaplin-style, or answer through it one word at a time?
 
 ## Failure mode this prevents
 
@@ -49,9 +49,9 @@ Staging machines for show: built merely as an effect the form is cowardly becaus
 
 ## Reflection prompts
 
-- When did your loop stop being yours alone?
-- What did joining cost the shyest player?
-- What could this ensemble build if the machine were a rehearsal for it?
+- ==When did your loop stop being yours alone?==
+- ==What did joining cost the shyest player?==
+- ==What could this ensemble build if the machine were a rehearsal for it?==
 
 ## Source
 

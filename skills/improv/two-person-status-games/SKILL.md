@@ -15,7 +15,7 @@ related:
 
 ## When to reach for this
 
-Your pairs drift into the same comfortable configuration whatever the casting demands. Drill each configuration deliberately before a watching class (both-low hedging, high-low servility, both-high dueling), then practise gradual reversal inside a single scene, like the visitor smearing the painted clouds until power crosses the room.
+==Your pairs drift into the same comfortable configuration whatever the casting demands.== Drill each configuration deliberately before a watching class (both-low hedging, high-low servility, both-high dueling), then practise gradual reversal inside a single scene, like the visitor smearing the painted clouds until power crosses the room.
 
 ## The move
 
@@ -31,13 +31,13 @@ Your pairs drift into the same comfortable configuration whatever the casting de
 
 ## Signal it landed
 
-Each configuration is distinct and held: both-low players hedge like Waugh's editor ('Up to a point, Lord Cooper'), both-high players duel over deer parks, and the reversal creeps through justified beats rather than flipping at the cut.
+Each configuration is distinct and held: both-low players hedge like Waugh's editor ('Up to a point, Lord Cooper'), both-high players duel over deer parks, ==and the reversal creeps through justified beats rather than flipping at the cut.==
 
 ## Probe before & after
 
-Before: assign the configuration explicitly and let the watching class call drift the moment it appears.
+Before: assign the configuration explicitly and ==let the watching class call drift the moment it appears.==
 
-After: in the reversal scene, locate the pivot line. Did the transfer arrive gradually through events rather than declaration?
+After: ==in the reversal scene, locate the pivot line.== Did the transfer arrive gradually ==through events rather than declaration?==
 
 ## Failure mode this prevents
 
@@ -45,9 +45,9 @@ Milking status for its own sake: crawling onstage or pretending to pick noses fo
 
 ## Reflection prompts
 
-- Which configuration felt least natural to hold?
-- Where was the pivot in your reversal, exactly?
-- What would permeating every scene with status change first?
+- ==Which configuration felt least natural to hold?==
+- ==Where was the pivot in your reversal, exactly?==
+- ==What would permeating every scene with status change first?==
 
 ## Source
 

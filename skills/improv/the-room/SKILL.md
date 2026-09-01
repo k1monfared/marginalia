@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Scenes keep walking through tables because nobody built the room. Players enter one at a time: the first mimetically creates one defining object, everyone after uses what exists before adding exactly one new object.
+
+==Scenes keep walking through tables because nobody built the room.== ==Players enter one at a time: the first mimetically creates one defining object, everyone after uses what exists before adding exactly one new object.==
+
 
 ## The move
 
@@ -31,23 +33,33 @@ Scenes keep walking through tables because nobody built the room. Players enter 
 
 ## Signal it landed
 
-The space becomes detailed and shared, objects persist because later players use them, and clarity is achieved without mime mastery because the goal is a shared environment, not laughs.
+
+==The space becomes detailed and shared, objects persist because later players use them, and clarity is achieved without mime mastery because the goal is a shared environment, not laughs.==
+
 
 ## Probe before & after
 
-Before: decide what one object best defines your idea of the location.
 
-After: did every object you created get used by someone after you? That reuse is the environment becoming real.
+==Before: decide what one object best defines your idea of the location.==
+
+==After: did every object you created get used by someone after you?==
+
+==That reuse is the environment becoming real.==
+
 
 ## Failure mode this prevents
 
-Showing off: destroying objects or combining uses in improbable ways for laughs, which tears the shared reality the exercise exists to weave.
+
+==Showing off: destroying objects or combining uses in improbable ways for laughs, which tears the shared reality the exercise exists to weave.==
+
 
 ## Reflection prompts
 
-- Whose object changed how you understood the room?
-- What was it like to enter a space three people had already defined?
-- Where else does using-before-adding apply?
+
+- ==Whose object changed how you understood the room?==
+- ==What was it like to enter a space three people had already defined?==
+- ==Where else does using-before-adding apply?==
+
 
 ## Source
 

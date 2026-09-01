@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want actors to feel how hierarchy shapes every transaction before anyone writes an office scene. Assign numbers instantly, keep interaction mainly between adjacent ranks, and let blame travel downward while excuses travel upward. Numbering extras also fixes the phoney spacing of most crowd work.
+
+==You want actors to feel how hierarchy shapes every transaction before anyone writes an office scene.== ==Assign numbers instantly, keep interaction mainly between adjacent ranks, and let blame travel downward while excuses travel upward.== Numbering extras also fixes the phoney spacing of most crowd work.
+
 
 ## The move
 
@@ -32,23 +34,33 @@ You want actors to feel how hierarchy shapes every transaction before anyone wri
 
 ## Signal it landed
 
-The hierarchy runs itself without narration: One suppresses irritants, middle ranks absorb and pass on pressure, Four invents problems to hand up the line. Audiences recognise every permutation because they have worked there.
+
+==The hierarchy runs itself without narration: One suppresses irritants, middle ranks absorb and pass on pressure, Four invents problems to hand up the line.== ==Audiences recognise every permutation because they have worked there.==
+
 
 ## Probe before & after
 
-Before: ask whether each player knows which direction orders and excuses travel, since confusing the directions dissolves the whole structure.
 
-After: ask the bottom rank what he passed upward today and whether it was true. Watch the faces game for who gets informed on, and use the crowd-scene variation wherever staged groups look evenly spaced and fake.
+==Before: ask whether each player knows which direction orders and excuses travel, since confusing the directions dissolves the whole structure.==
+
+==After: ask the bottom rank what he passed upward today and whether it was true.==
+
+==Watch the faces game for who gets informed on, and use the crowd-scene variation wherever staged groups look evenly spaced and fake.==
+
 
 ## Failure mode this prevents
 
-Flat crowds and undifferentiated authority: scenes where rank exists in dialogue but not behaviour. The numbering makes organisational position physical and instantly playable by anyone.
+
+==Flat crowds and undifferentiated authority: scenes where rank exists in dialogue but not behaviour.== ==The numbering makes organisational position physical and instantly playable by anyone.==
+
 
 ## Reflection prompts
 
-- What did your number make you do that your personality would not?
-- How did it feel to pass a blow or a problem down the line?
-- Where have you been a Number Four this month?
+
+- ==What did your number make you do that your personality would not?==
+- ==How did it feel to pass a blow or a problem down the line?==
+- ==Where have you been a Number Four this month?==
+
 
 ## Source
 

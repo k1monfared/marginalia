@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-Your master-servant pairs failed because masters refused to look away, so move to threes: a master bossing two zoo-keepers or detectives while the servants make faces only when unobserved and freeze mid-face when caught. The layout forces masters to drag ideas from their servants with What-about prompts and discipline freely before face-hunting begins, and it trains seeing what is actually there instead of planning what to do next. Half a dozen volunteers rush to replace any servant fired.
+
+==Your master-servant pairs failed because masters refused to look away, so move to threes: a master bossing two zoo-keepers or detectives while the servants make faces only when unobserved and freeze mid-face when caught.== ==The layout forces masters to drag ideas from their servants with What-about prompts and discipline freely before face-hunting begins, and it trains seeing what is actually there instead of planning what to do next.== Half a dozen volunteers rush to replace any servant fired.
+
 
 ## The move
 
@@ -37,23 +39,31 @@ Your master-servant pairs failed because masters refused to look away, so move t
 
 ## Signal it landed
 
-Servants survive on a hair's breadth for many minutes, masters turn heads mid-phrase and share the scene with both keepers, and caught servants protest innocence without breaking rank, I'm trying to look intelligent, madam, well, it's not working! Even missed faces get respectful behaviour enforced.
+
+Servants survive on a hair's breadth for many minutes, masters turn heads mid-phrase and share the scene with both keepers, and caught servants protest innocence without breaking rank, I'm trying to look intelligent, madam, well, it's not working! ==Even missed faces get respectful behaviour enforced.==
+
 
 ## Probe before & after
 
-Before: ask "can the master interact with both servants without sending either away?"
 
-After: ask "did anyone compete for ugliest face instead of surviving longest?" Stop before laughter exhausts itself and let everyone try master.
+==Before: ask "can the master interact with both servants without sending either away?"
+
+After: ask "did anyone compete for ugliest face instead of surviving longest?" Stop before laughter exhausts itself and let everyone try master.==
+
 
 ## Failure mode this prevents
 
-Performing for the audience instead of playing the scene: servants showing off face-making skill get caught at once, and masters who watch peripherally kill the transgression the game needs by never giving it room.
+
+==Performing for the audience instead of playing the scene: servants showing off face-making skill get caught at once, and masters who watch peripherally kill the transgression the game needs by never giving it room.==
+
 
 ## Reflection prompts
 
-- How long did your best survival run last?
-- What did suspicion dawning feel like from the master's chair?
-- Who broke the no-competing rule, and what did it cost them?
+
+- ==How long did your best survival run last?==
+- ==What did suspicion dawning feel like from the master's chair?==
+- ==Who broke the no-competing rule, and what did it cost them?==
+
 
 ## Source
 

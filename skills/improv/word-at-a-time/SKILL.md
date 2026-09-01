@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your storytellers outrun the room, planning three sentences ahead while the current one collapses under them. Sit volunteers beside you and build a story a word at a time, Sally was going mad because her father wanted to put his horse into her stable, stirring things up yourself whenever it settles. Anyone who opens with Henry planning Henry was late for school watches the plan vanish forever by their next turn.
+==Your storytellers outrun the room, planning three sentences ahead while the current one collapses under them.== ==Sit volunteers beside you and build a story a word at a time, Sally was going mad because her father wanted to put his horse into her stable, stirring things up yourself whenever it settles.== Anyone who opens with Henry planning Henry was late for school watches the plan vanish forever by their next turn.
 
 ## The move
 
@@ -36,19 +36,19 @@ Grammatical, meaningful sentences emerge without pause or visible planning, play
 
 ## Probe before & after
 
-Before: ask "can you offer a word whose purpose you will abandon?"
+==Before: ask "can you offer a word whose purpose you will abandon?"==
 
-After: ask "whose story got told, yours or the group's?"
+==After: ask "whose story got told, yours or the group's?"==
 
 ## Failure mode this prevents
 
-Thinking past the next word: private plots the shared story keeps erasing, producing frustration instead of contribution.
+Thinking past the next word: private plots the shared story keeps erasing, ==producing frustration instead of contribution.==
 
 ## Reflection prompts
 
-- When did you first feel the story thinking for itself?
-- Which planned sentence died, and how did you mourn it?
-- What kept the grammar holding without a planner?
+- ==When did you first feel the story thinking for itself?==
+- ==Which planned sentence died, and how did you mourn it?==
+- ==What kept the grammar holding without a planner?==
 
 ## Source
 

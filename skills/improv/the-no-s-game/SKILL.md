@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players talk on automatic, stock phrases running while their attention shops elsewhere. Ban a letter, 'S' is traditional but never vowels for beginners or rarely used letters at all, and suddenly 'Please, sir...' costs them the scene. The game forces attendance to every word you say, and its crueler gift is discovering that failure entertains: spectators are longing for you to screw up so they can laugh and feel superior.
+
+==Your players talk on automatic, stock phrases running while their attention shops elsewhere.== ==Ban a letter, 'S' is traditional but never vowels for beginners or rarely used letters at all, and suddenly 'Please, sir...' costs them the scene.== ==The game forces attendance to every word you say, and its crueler gift is discovering that failure entertains: spectators are longing for you to screw up so they can laugh and feel superior.==
+
 
 ## The move
 
@@ -34,23 +36,31 @@ Low-difficulty warm-up over any conversation: the first player to use any word c
 
 ## Signal it landed
 
-Errors come fast and public: the player whose mouth opens on automatic ('Please, sir...') loses to delighted jeers, and speeding up is ordered precisely so that someone will. The audience listens hard for one forbidden letter, enjoys each superiority, and players discover that losing here is the point rather than the disgrace.
+
+==Errors come fast and public: the player whose mouth opens on automatic ('Please, sir...') loses to delighted jeers, and speeding up is ordered precisely so that someone will.== ==The audience listens hard for one forbidden letter, enjoys each superiority, and players discover that losing here is the point rather than the disgrace.==
+
 
 ## Probe before & after
 
-Before: ask "which letter shall we ban, and does it ambush habitual phrases?" Avoid rare letters and beginner-selected vowels, which make the game either trivial or impossible.
 
-After: ask "were we attending to our words or performing fluency?" If nobody lost, the game ran too slow, since there is no point playing unless someone loses.
+==Before: ask "which letter shall we ban, and does it ambush habitual phrases?" Avoid rare letters and beginner-selected vowels, which make the game either trivial or impossible.==
+
+==After: ask "were we attending to our words or performing fluency?" If nobody lost, the game ran too slow, since there is no point playing unless someone loses.==
+
 
 ## Failure mode this prevents
 
-Automatic speech: phrases produced by the mouth while the mind is elsewhere. The variant sin is complexity for its own sake, one forbidden letter per player ruins a simple game the spectators can barely track.
+
+==Automatic speech: phrases produced by the mouth while the mind is elsewhere.== ==The variant sin is complexity for its own sake, one forbidden letter per player ruins a simple game the spectators can barely track.==
+
 
 ## Reflection prompts
 
-- Which automatic phrase betrayed you first?
-- What did monitoring every word do to your scene's life?
-- What did it feel like to fail entertainingly in public?
+
+- ==Which automatic phrase betrayed you first?==
+- ==What did monitoring every word do to your scene's life?==
+- ==What did it feel like to fail entertainingly in public?==
+
 
 ## Source
 

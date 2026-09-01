@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-A student is failing publicly and the room's tension climbs with each attempt. Meet it deadpan: you're not very good at this game, it'll take you twice as long to learn it. Escalate cheerfully if the failing continues, excellent, we've found something that's really difficult for you, or run the interrogation proving nobody expects competence on a first attempt. The precise mastery prediction is unverifiable because you move to another game, but it implies total confidence they will succeed.
+A student is failing publicly and the room's tension climbs with each attempt. ==Meet it deadpan: you're not very good at this game, it'll take you twice as long to learn it.== ==Escalate cheerfully if the failing continues, excellent, we've found something that's really difficult for you, or run the interrogation proving nobody expects competence on a first attempt.== The precise mastery prediction is unverifiable because you move to another game, but it implies total confidence they will succeed.
 
 ## The move
 
@@ -31,23 +31,23 @@ A student is failing publicly and the room's tension climbs with each attempt. M
 
 ## Signal it landed
 
-The failing student's shoulders drop, laughter replaces cringe, and the class registers that visible struggle costs nothing here. Play resumes quickly instead of everyone circling the wreck.
+==The failing student's shoulders drop, laughter replaces cringe, and the class registers that visible struggle costs nothing here.== ==Play resumes quickly instead of everyone circling the wreck.==
 
 ## Probe before & after
 
-Before: ask "does my reaction to failure raise or lower the cost of the next failure?"
+==Before: ask "does my reaction to failure raise or lower the cost of the next failure?"==
 
-After: ask "did the student come back to volunteer, or did the failure stick to them?"
+==After: ask "did the student come back to volunteer, or did the failure stick to them?"==
 
 ## Failure mode this prevents
 
-Compounding tension: treating each public stumble as an emergency until students learn to hide rather than attempt, and failure framed as verdict instead of information.
+Compounding tension: ==treating each public stumble as an emergency until students learn to hide rather than attempt, and failure framed as verdict instead of information.==
 
 ## Reflection prompts
 
-- What did your face do the last time a student bombed?
-- How fast did the room recover, and who set that pace?
-- Which recent failure could you have framed as ordinary?
+- ==What did your face do the last time a student bombed?==
+- ==How fast did the room recover, and who set that pace?==
+- ==Which recent failure could you have framed as ordinary?==
 
 ## Source
 

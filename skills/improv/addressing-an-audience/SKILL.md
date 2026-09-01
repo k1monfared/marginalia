@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You are about to address a full house and the layout works against you: dazzling lights mean you only see the first few rows, and the dress-circle and upper-circle might as well not exist. Your gaze settles into a frozen middle distance, the far sections drift off, and you can feel the room cooling. You want the whole audience to experience themselves as being seen, so they warm to you and feel in safe hands.
+==You are about to address a full house and the layout works against you:== dazzling lights mean you only see the first few rows, and the dress-circle and upper-circle ==might as well not exist==. ==Your gaze settles into a frozen middle distance, the far sections drift off, and you can feel the room cooling.== You want the whole audience to experience themselves as being seen, so they warm to you and feel in safe hands.
 
 ## The move
 
@@ -31,23 +31,23 @@ You are about to address a full house and the layout works against you: dazzling
 
 ## Signal it landed
 
-Each section you turn to responds as if personally addressed: faces lift, noise drops, laughter arrives from corners of the house you cannot even see. No one can guess which part of the house you will address next, so the whole audience stays in a state of alert attention. By the end of the sequence the room is warm and feels in safe hands.
+==Each section you turn to responds as if personally addressed: faces lift, noise drops, laughter arrives from corners of the house you cannot even see.== No one can guess which part of the house you will address next, ==so the whole audience stays in a state of alert attention.== By the end of the sequence the room is warm and feels in safe hands.
 
 ## Probe before & after
 
-Before: ask "can I map this house into sections, front stalls to upper circle, and am I willing to address any of them without warning?" If you can only describe the first few rows, the rest of the audience is already sliding past you.
+Before: ask "can I map this house into sections, front stalls to upper circle, and am I willing to address any of them without warning?" ==If you can only describe the first few rows, the rest of the audience is already sliding past you.==
 
-After: ask "is there any section that would be surprised if I looked at it next?" If some part of the house would be surprised, the switching has gone predictable and needs re-randomizing.
+After: ask "is there any section that would be surprised if I looked at it next?" ==If some part of the house would be surprised, the switching has gone predictable and needs re-randomizing.==
 
 ## Failure mode this prevents
 
-The eye-slide at the scale of a full house: a gaze frozen on the middle distance, or locked onto the friendly faces in the first rows, while the rest of the house experiences the speech as a broadcast aimed at a blur. No section ever experiences being seen, so the audience never warms and never settles into safe hands.
+==The eye-slide at the scale of a full house: a gaze frozen on the middle distance, or locked onto the friendly faces in the first rows, while the rest of the house experiences the speech as a broadcast aimed at a blur.== No section ever experiences being seen, so the audience never warms and never settles into safe hands.
 
 ## Reflection prompts
 
-- Which sections of the house did you avoid, and what happened when you finally addressed them?
-- What changed in the room's noise and posture as the switching became unpredictable?
-- What recognition signal do you actually deliver in the moment your attention lands on a section?
+- ==Which sections of the house did you avoid, and what happened when you finally addressed them?==
+- ==What changed in the room's noise and posture as the switching became unpredictable?==
+- ==What recognition signal do you actually deliver in the moment your attention lands on a section?==
 
 ## Source
 

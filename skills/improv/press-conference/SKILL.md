@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-One player needs sustained character work and the group needs to learn supportive heightening. The hot-seat player announces themselves and their project; the press corps asks questions that echo or contrast the trait instead of stumping them.
+
+==One player needs sustained character work and the group needs to learn supportive heightening.== The hot-seat player announces themselves and their project; the press corps asks questions that echo or contrast the trait instead of stumping them.
+
 
 ## The move
 
@@ -34,23 +36,31 @@ One player needs sustained character work and the group needs to learn supportiv
 
 ## Signal it landed
 
-The character deepens with every answer and stays in character throughout; a nervous trait draws questions from the Relaxed Gazette and the Paranoid Press, which elevate rather than trap.
+
+==The character deepens with every answer and stays in character throughout; a nervous trait draws questions from the Relaxed Gazette and the Paranoid Press, which elevate rather than trap.==
+
 
 ## Probe before & after
 
-Before: as press, decide whether your publication echoes or contrasts the trait, and commit to helping.
 
-After: did the hot-seat player finish more certain of their character than when they started, and did every answer stay in character?
+==Before: as press, decide whether your publication echoes or contrasts the trait, and commit to helping.==
+
+==After: did the hot-seat player finish more certain of their character than when they started, and did every answer stay in character?==
+
 
 ## Failure mode this prevents
 
-Stump questions that mock the player instead of building the trait. The source is explicit: support the player in the hot seat, ask questions that elevate not stump.
+
+==Stump questions that mock the player instead of building the trait.== The source is explicit: support the player in the hot seat, ask questions that elevate not stump.
+
 
 ## Reflection prompts
 
-- Which question gave your character its most unexpected dimension?
-- As press, what did echoing versus contrasting do to the interview?
-- How did sustained answering differ from short-form scenes?
+
+- ==Which question gave your character its most unexpected dimension?==
+- ==As press, what did echoing versus contrasting do to the interview?==
+- ==How did sustained answering differ from short-form scenes?==
+
 
 ## Source
 

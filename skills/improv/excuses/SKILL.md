@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Justification muscles are weak: handed a mundane accusation ('Why are you late?'), players stall. One player invents on the spot, the others corroborate and embellish until the excuse stands up as shared history.
+==Justification muscles are weak: handed a mundane accusation ('Why are you late?'), players stall.== One player invents on the spot, the others corroborate and embellish ==until the excuse stands up as shared history.==
 
 ## The move
 
@@ -30,23 +30,23 @@ Justification muscles are weak: handed a mundane accusation ('Why are you late?'
 
 ## Signal it landed
 
-The excuse grows extraordinary but stays playable: the source calibrates the target as extraordinary yet not too outrageous, and the corroboration round is where commitment shows.
+==The excuse grows extraordinary but stays playable: the source calibrates the target as extraordinary yet not too outrageous, and the corroboration round is where commitment shows.==
 
 ## Probe before & after
 
-Before: open with a mundane accusation; the smaller the offence, the bigger the room for elaboration.
+Before: open with a mundane accusation; ==the smaller the offence, the bigger the room for elaboration.==
 
-After: did everyone corroborate the SAME story, adding detail rather than replacing it?
+After: ==did everyone corroborate the SAME story, adding detail rather than replacing it?==
 
 ## Failure mode this prevents
 
-One-upping with contradictions instead of corroborating: each embellishment must accept everything already claimed, which is acceptance practice disguised as comedy.
+==One-upping with contradictions instead of corroborating: each embellishment must accept everything already claimed, which is acceptance practice disguised as comedy.==
 
 ## Reflection prompts
 
-- What did it take to add to someone's tiger fight rather than top it?
-- How outrageous could the story get before it stopped being playable?
-- What does corroboration feel like from inside versus contradiction?
+- ==What did it take to add to someone's tiger fight rather than top it?==
+- ==How outrageous could the story get before it stopped being playable?==
+- ==What does corroboration feel like from inside versus contradiction?==
 
 ## Source
 

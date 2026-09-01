@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-You are working with someone whose writing dies of self-consciousness, every line rejected before it reaches paper. Give the censor two jobs at once: compose while counting backwards aloud from a hundred, or draw with both hands simultaneously and never decide the subject. Attention occupied elsewhere, material slips past the guard that usually kills it.
+
+==You are working with someone whose writing dies of self-consciousness, every line rejected before it reaches paper.== Give the censor two jobs at once: compose while counting backwards aloud from a hundred, or draw with both hands simultaneously and never decide the subject. ==Attention occupied elsewhere, material slips past the guard that usually kills it.==
+
 
 ## The move
 
@@ -28,23 +30,33 @@ You are working with someone whose writing dies of self-consciousness, every lin
 
 ## Signal it landed
 
+
 The output surprises its maker: sentences nobody would have chosen arrive anyway ("Nurse Grimshaw fell further"), and both hands produce drawings of equal competence. Students report it feels like writing after concussion, dazed and unfiltered.
+
 
 ## Probe before & after
 
-Before: ask whether you can keep attention genuinely divided rather than switching hand to hand, and agree that you will not reread, correct, or decide the subject in advance while the drill runs.
 
-After: ask what appeared that your normal standards would have blocked, and whether any of it is worth keeping. If the paragraph reads like careful work, you counted too slowly and the censor got back in.
+==Before: ask whether you can keep attention genuinely divided rather than switching hand to hand, and agree that you will not reread, correct, or decide the subject in advance while the drill runs.==
+
+==After: ask what appeared that your normal standards would have blocked, and whether any of it is worth keeping.==
+
+==If the paragraph reads like careful work, you counted too slowly and the censor got back in.==
+
 
 ## Failure mode this prevents
 
-Premature censorship: rejecting material before it exists on paper. You cannot vet a sentence while reciting primes backwards, so the drill disables the habit rather than arguing with it.
+
+==Premature censorship: rejecting material before it exists on paper.== ==You cannot vet a sentence while reciting primes backwards, so the drill disables the habit rather than arguing with it.==
+
 
 ## Reflection prompts
 
-- Which lines surprised you when you reread them?
-- Did the counting feel like interference or like permission?
-- What did drawing with two hands reveal about how much you normally supervise?
+
+- ==Which lines surprised you when you reread them?==
+- ==Did the counting feel like interference or like permission?==
+- ==What did drawing with two hands reveal about how much you normally supervise?==
+
 
 ## Source
 

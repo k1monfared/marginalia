@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your duos fight over who controls a scene, each pushing their own channel of words or body. Split the channels: the master speaks both voices, the servant supplies pure physical response with desynchronized lips, and blind offers from the body force fresh dialogue out of the speaker. Control begins entirely with the master and must end shared, never swamped, which is the listening this game trains.
+
+==Your duos fight over who controls a scene, each pushing their own channel of words or body.== ==Split the channels: the master speaks both voices, the servant supplies pure physical response with desynchronized lips, and blind offers from the body force fresh dialogue out of the speaker.== ==Control begins entirely with the master and must end shared, never swamped, which is the listening this game trains.==
+
 
 ## The move
 
@@ -34,23 +36,31 @@ Your duos fight over who controls a scene, each pushing their own channel of wor
 
 ## Signal it landed
 
-Lips and voice trade the lead unpredictably instead of one always driving, servants overdo mouth movement rather than hiding errors, and scenes develop more easily than when both players speak, the source's own benchmark for the form.
+
+==Lips and voice trade the lead unpredictably instead of one always driving, servants overdo mouth movement rather than hiding errors, and scenes develop more easily than when both players speak, the source's own benchmark for the form.==
+
 
 ## Probe before & after
 
-Before: ask "who usually wins when you and your partner disagree about leads?"
 
-After: ask "did the voice always lead the lips, or did they trade?" If either channel always leads, correct it: control must be shared.
+==Before: ask "who usually wins when you and your partner disagree about leads?"
+
+After: ask "did the voice always lead the lips, or did they trade?" If either channel always leads, correct it: control must be shared.==
+
 
 ## Failure mode this prevents
 
-Monopolized control: the voice dragging the body or the body dragging the voice, instead of the shared control that makes scenes develop easily.
+
+==Monopolized control: the voice dragging the body or the body dragging the voice, instead of the shared control that makes scenes develop easily.==
+
 
 ## Reflection prompts
 
-- When did your channel take the lead without permission?
-- What did being spoken for feel like from inside?
-- Which blind offer produced the best line?
+
+- ==When did your channel take the lead without permission?==
+- ==What did being spoken for feel like from inside?==
+- ==Which blind offer produced the best line?==
+
 
 ## Source
 

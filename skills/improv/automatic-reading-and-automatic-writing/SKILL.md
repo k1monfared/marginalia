@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-You are facing a student convinced there is nothing inside him to write with. The mime gives him somewhere else to look: the poem is already printed on the page he pulls from the imaginary shelf, his job is only to see it and report faithfully. Once he has experienced seeing rather than inventing, the argument about having no talent collapses.
+
+==You are facing a student convinced there is nothing inside him to write with.== ==The mime gives him somewhere else to look: the poem is already printed on the page he pulls from the imaginary shelf, his job is only to see it and report faithfully.== ==Once he has experienced seeing rather than inventing, the argument about having no talent collapses.==
+
 
 ## The move
 
@@ -27,23 +29,35 @@ You are facing a student convinced there is nothing inside him to write with. Th
 
 ## Signal it landed
 
-The student reports colours, publishers, and lines as seen rather than invented ("Seeing it or inventing it?" "Seeing it."), and verse emerges that he would swear he could not compose. Resistance arrives as excuses about language and print size, and dissolves when the leader refuses to accept them.
+
+The student reports colours, publishers, and lines as seen rather than invented ("Seeing it or inventing it?" "Seeing it."), and verse emerges that he would swear he could not compose. ==Resistance arrives as excuses about language and print size, and dissolves when the leader refuses to accept them.==
+
 
 ## Probe before & after
 
-Before: ask whether the student will report whatever appears instead of composing something acceptable, and agree that either of you may stop if it turns frightening. Johnstone halted after two verses at a public lecture.
 
-After: ask whether each answer was seen or thought up, and set the produced lines beside anything the student writes deliberately. Push past the point where you feel impelled to stop, filling exercise books: the gap between what you would choose and what emerges is the lesson.
+==Before: ask whether the student will report whatever appears instead of composing something acceptable, and agree that either of you may stop if it turns frightening.==
+
+==Johnstone halted after two verses at a public lecture.==
+
+==After: ask whether each answer was seen or thought up, and set the produced lines beside anything the student writes deliberately.==
+
+==Push past the point where you feel impelled to stop, filling exercise books: the gap between what you would choose and what emerges is the lesson.==
+
 
 ## Failure mode this prevents
 
-Self-censorship dressed up as incapacity: "I have nothing inside me." One session of reading out what was allegedly never written disproves the claim more efficiently than any reassurance.
+
+==Self-censorship dressed up as incapacity: "I have nothing inside me." One session of reading out what was allegedly never written disproves the claim more efficiently than any reassurance.==
+
 
 ## Reflection prompts
 
-- At what point did the words start arriving rather than being sought?
-- Was any line better than what you would have composed on purpose?
-- What form did your resistance take, and what broke it?
+
+- ==At what point did the words start arriving rather than being sought?==
+- ==Was any line better than what you would have composed on purpose?==
+- ==What form did your resistance take, and what broke it?==
+
 
 ## Source
 

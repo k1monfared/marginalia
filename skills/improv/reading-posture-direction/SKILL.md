@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students believe status lives in big gestures and cannot yet see it in geometry. Demonstrate on a neutral bench how a crossed leg, a resting arm, or a turned head sends the space visibly to one side. The class is amazed every time: the difference seems trivial yet the effect is strong.
+==Your students believe status lives in big gestures and cannot yet see it in geometry.== Demonstrate on a neutral bench how a crossed leg, a resting arm, or a turned head sends the space visibly to one side. The class is amazed every time: the difference seems trivial yet the effect is strong.
 
 ## The move
 
@@ -36,19 +36,19 @@ The class guesses direction correctly from across the room before any explanatio
 
 ## Probe before & after
 
-Before: ask whether the demonstrator can begin from genuine neutrality, since a tilted starting position invalidates everything the class then sees.
+Before: ==ask whether the demonstrator can begin from genuine neutrality, since a tilted starting position invalidates everything the class then sees.==
 
-After: ask the class to call direction live for each adjustment, then have them try the crossings themselves and watch partners read them. Anyone who doubts should sit in the beam of a turned head.
+After: ==ask the class to call direction live for each adjustment, then have them try the crossings themselves and watch partners read them. Anyone who doubts should sit in the beam of a turned head.==
 
 ## Failure mode this prevents
 
-Searching for status in volume and gesture while missing spatial geometry. One demonstration proves that ownership of the room can be redirected by a wrist.
+==Searching for status in volume and gesture while missing spatial geometry. One demonstration proves that ownership of the room can be redirected by a wrist.==
 
 ## Reflection prompts
 
-- Which adjustment surprised you most with its effect?
-- What did it feel like to sit inside someone else's beam?
-- Where do you already point your space without knowing it?
+- ==Which adjustment surprised you most with its effect?==
+- ==What did it feel like to sit inside someone else's beam?==
+- ==Where do you already point your space without knowing it?==
 
 ## Source
 

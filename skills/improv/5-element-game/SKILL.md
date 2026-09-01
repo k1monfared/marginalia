@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your pairs can start scenes but wander instead of advancing. Under a one-minute limit with an observer naming elements, the five beats of basic scene structure (Setting, Characters, Problem, Raised Stakes, Solution) become instinct rather than checklist.
+==Your pairs can start scenes but wander instead of advancing.== Under a one-minute limit with an observer naming elements, the five beats of basic scene structure (Setting, Characters, Problem, Raised Stakes, Solution) become instinct rather than checklist.
 
 ## The move
 
@@ -44,17 +44,17 @@ Scenes complete inside the minute with all five elements named by the observer, 
 
 Before: brief the observer to call each element the moment it lands, and warn the players that Raising the Stakes is the beat most often skipped.
 
-After: were all five called? If stakes were never raised, be strict and rerun: that is the forgotten element.
+After: ==were all five called? If stakes were never raised, be strict and rerun: that is the forgotten element.==
 
 ## Failure mode this prevents
 
-Skipping from Characters straight to Solution, which produces scenes where nothing was ever at risk. The time limit trades physicalization for pace, and that trade is acceptable here.
+==Skipping from Characters straight to Solution, which produces scenes where nothing was ever at risk.== The time limit trades physicalization for pace, and that trade is acceptable here.
 
 ## Reflection prompts
 
-- Which element did your observer have to wait longest for?
-- What did raising the stakes change about what counted as a solution?
-- How did the minute limit change your decision speed?
+- ==Which element did your observer have to wait longest for?==
+- ==What did raising the stakes change about what counted as a solution?==
+- ==How did the minute limit change your decision speed?==
 
 ## Source
 

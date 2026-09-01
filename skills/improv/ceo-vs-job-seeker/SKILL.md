@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-You want status literacy aimed at professional life: committee meetings, interviews, first impressions. Assign the roles, a CEO and a nervous job applicant, and let gesture, posture, and word choice carry everything.
+==You want status literacy aimed at professional life:== committee meetings, interviews, first impressions. Assign the roles, a CEO and a nervous job applicant, and let gesture, posture, and word choice carry everything.
 
 ## The move
 
@@ -34,19 +34,19 @@ Observers identify who is who before anything is stated, and partners adjust the
 
 ## Probe before & after
 
-Before: decide how your role sits, breathes, pauses, and picks words before you start playing it.
+Before: ==decide how your role sits, breathes, pauses, and picks words before you start playing it.==
 
-After: could observers call both roles from behavior alone, and did you adjust when you read your partner?
+After: ==could observers call both roles from behavior alone, and did you adjust when you read your partner?==
 
 ## Failure mode this prevents
 
-Announcing the role instead of playing it: saying 'As the CEO, I...' skips the nonverbal channel the exercise exists to train.
+==Announcing the role instead of playing it: saying 'As the CEO, I...' skips the nonverbal channel the exercise exists to train.==
 
 ## Reflection prompts
 
-- Which single behavior did most of the work for your role?
-- Where do you sit between these two roles in real meetings?
-- What happened the moment your partner's status behavior changed?
+- ==Which single behavior did most of the work for your role?==
+- ==Where do you sit between these two roles in real meetings?==
+- ==What happened the moment your partner's status behavior changed?==
 
 ## Source
 

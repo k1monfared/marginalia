@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes all run at one speed, usually everyone's shared anxious hurry. Tempo separates dramatic speed from physical speed, a marathon runner can be dramatically slow, a sentry at attention approached by a dog that cocks its leg dramatically fast, and rations thoughts by the clock: one player gets a new thought every thirty seconds, another every five. Beginners huddle into shared tempos for security, so independence has to be built deliberately.
+Your scenes all run at one speed, ==usually everyone's shared anxious hurry==. Tempo separates dramatic speed from physical speed, a marathon runner can be dramatically slow, a sentry at attention approached by a dog that cocks its leg dramatically fast, and rations thoughts by the clock: one player gets a new thought every thirty seconds, another every five. Beginners huddle into shared tempos for security, ==so independence has to be built deliberately==.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your scenes all run at one speed, usually everyone's shared anxious hurry. Tempo
 
 ## Signal it landed
 
-Tempos diverge and stay diverged: the drifter murmurs about window seats while the panicker tears through ticket, razor, passport, alarm-clock, shampoo, and each reads as dramatically slow or fast regardless of physical movement. Groups accelerate together when asked, the picnic quickening as one animal, and threesomes cross, B slowing as C speeds, passing midway and leaving just before exploding.
+==Tempos diverge and stay diverged:== the drifter murmurs about window seats while the panicker tears through ticket, razor, passport, alarm-clock, shampoo, and each reads as dramatically slow or fast regardless of physical movement. Groups accelerate together when asked, ==the picnic quickening as one animal==, and threesomes cross, B slowing as C speeds, passing midway and leaving just before exploding.
 
 ## Probe before & after
 
-Before: ask "how many thoughts per minute am I actually having, and is that number mine or borrowed?" Joining the fastest person in the room is the beginner default.
+Before: ask =="how many thoughts per minute am I actually having, and is that number mine or borrowed?"== ==Joining the fastest person in the room is the beginner default.==
 
-After: ask "did each player hold an independent rate, and were pace changes justified?" A slow picnic accelerating into a fast one needs a reason, otherwise the tempo is leaking rather than building.
+After: ask "did each player hold an independent rate, and were pace changes justified?" A slow picnic accelerating into a fast one needs a reason, ==otherwise the tempo is leaking rather than building==.
 
 ## Failure mode this prevents
 
-Tempo contagion: adopting your partner's speed for security until the scene has one pulse and no contrast. The subtler failure is confusing physical busyness with dramatic speed, plenty of scurrying, nothing changing.
+==Tempo contagion: adopting your partner's speed for security until the scene has one pulse and no contrast.== ==The subtler failure is confusing physical busyness with dramatic speed, plenty of scurrying, nothing changing.==
 
 ## Reflection prompts
 
-- Whose tempo were you running on, and when did you notice?
-- What did the thirty-second player notice that the five-second player could not?
-- Where does borrowed urgency set your clock?
+- ==Whose tempo were you running on, and when did you notice?==
+- ==What did the thirty-second player notice that the five-second player could not?==
+- ==Where does borrowed urgency set your clock?==
 
 ## Source
 

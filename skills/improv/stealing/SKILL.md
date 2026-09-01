@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-You tour to audiences with no English, or need pure visual comedy that plays anywhere. The consultation supplies plausible look-aways (fetching the file, consulting a book), each one palms another item into the enormous coat, and every visible bulge MUST be protested and retrieved while Pat apologizes sincerely and steals yet more.
+
+==You tour to audiences with no English, or need pure visual comedy that plays anywhere.== ==The consultation supplies plausible look-aways (fetching the file, consulting a book), each one palms another item into the enormous coat, and every visible bulge MUST be protested and retrieved while Pat apologizes sincerely and steals yet more.==
+
 
 ## The move
 
@@ -35,23 +37,33 @@ You tour to audiences with no English, or need pure visual comedy that plays any
 
 ## Signal it landed
 
-Sincere apology combines seamlessly with continued theft: goods vanish up to the elbows, the umbrella juts, the flag pokes, re-emerging items get shoved back, and the room roars at each protest-and-retrieve cycle without a word being needed.
+
+==Sincere apology combines seamlessly with continued theft: goods vanish up to the elbows, the umbrella juts, the flag pokes, re-emerging items get shoved back, and the room roars at each protest-and-retrieve cycle without a word being needed.==
+
 
 ## Probe before & after
 
-Before: sew the pockets, pile the table high with junk, check nothing breakable, since one casualty ends the tour.
 
-After: did every bulge earn its protest? Did the apology keep perfect pace with the theft?
+==Before: sew the pockets, pile the table high with junk, check nothing breakable, since one casualty ends the tour.==
+
+==After: did every bulge earn its protest?==
+
+==Did the apology keep perfect pace with the theft?==
+
 
 ## Failure mode this prevents
 
-Theft without apology, skipped protests, breakable props: the pleasure of the piece lives entirely in sincere contrition combined with continued stealing under the authority's nose.
+
+==Theft without apology, skipped protests, breakable props: the pleasure of the piece lives entirely in sincere contrition combined with continued stealing under the authority's nose.==
+
 
 ## Reflection prompts
 
-- What did sincerity cost you mid-theft?
-- Which palmed item got the biggest laugh, and why?
-- How did playing to an audience with no shared language change your timing?
+
+- ==What did sincerity cost you mid-theft?==
+- ==Which palmed item got the biggest laugh, and why?==
+- ==How did playing to an audience with no shared language change your timing?==
+
 
 ## Source
 

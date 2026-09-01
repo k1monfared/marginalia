@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players sit on offers waiting for a better, more original one, and nobody ever leaves before a scene ends. Seat three side by side, declare a reason aloud, it's hot here, and all exit for heat, then strip the dialogue and let the shared reason emerge from watched and amplified movements. Take any idea: ideas are an ocean to splash about in, don't be selective, and repeat until it seems nothing special.
+
+==Your players sit on offers waiting for a better, more original one, and nobody ever leaves before a scene ends.== ==Seat three side by side, declare a reason aloud, it's hot here, and all exit for heat, then strip the dialogue and let the shared reason emerge from watched and amplified movements.== Take any idea: ideas are an ocean to splash about in, don't be selective, and repeat until it seems nothing special.
+
 
 ## The move
 
@@ -32,17 +34,23 @@ Your players sit on offers waiting for a better, more original one, and nobody e
 
 ## Signal it landed
 
-Tiny seeds scale into shared exits: nose-wrinkling becomes investigating a delicious smell, blinking becomes gas masks and poisoned air, a giant fish drags all three offstage. Repetition earns admiration rather than contempt, no one said you have to be original, if you leave for the same reason every time we'll admire your good nature.
+
+==Tiny seeds scale into shared exits: nose-wrinkling becomes investigating a delicious smell, blinking becomes gas masks and poisoned air, a giant fish drags all three offstage.== Repetition earns admiration rather than contempt, no one said you have to be original, if you leave for the same reason every time we'll admire your good nature.
+
 
 ## Probe before & after
 
-Before: ask "can you copy the first small movement you see without improving it?"
 
-After: ask "whose idea did you follow, and what did you add?" Staring straight ahead means you missed everything.
+==Before: ask "can you copy the first small movement you see without improving it?"
+
+After: ask "whose idea did you follow, and what did you add?" Staring straight ahead means you missed everything.==
+
 
 ## Failure mode this prevents
 
-Originality-hunting: rejecting available offers while waiting to be special, and missing what the others are doing entirely.
+
+==Originality-hunting: rejecting available offers while waiting to be special, and missing what the others are doing entirely.==
+
 
 ## Worked micro-example
 
@@ -50,9 +58,11 @@ Failure state: one extends a hand (rain), one scratches (fleas), one applauds (s
 
 ## Reflection prompts
 
-- Which borrowed movement grew into the best exit?
-- What did resisting your own cleverness feel like?
-- When did three people become one animal?
+
+- ==Which borrowed movement grew into the best exit?==
+- ==What did resisting your own cleverness feel like?==
+- ==When did three people become one animal?==
+
 
 ## Source
 

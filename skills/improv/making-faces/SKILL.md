@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want to train "seeing" instead of "planning": sustained attention to what is actually happening rather than to what you intend next. The Making Faces family hides that training inside secret contortion, face only when unobserved, instant normality when watched, and scales it from a whole-group party to master-servant scene work.
+
+You want to train "seeing" instead of "planning": sustained attention to what is actually happening rather than to what you intend next. ==The Making Faces family hides that training inside secret contortion, face only when unobserved, instant normality when watched, and scales it from a whole-group party to master-servant scene work.==
+
 
 ## The move
 
@@ -36,21 +38,31 @@ Configurations in this library:
 
 ## Signal it landed
 
-Faces appear only in the gaps of attention and vanish the instant eyes arrive; players hold absurd contortions mid-freeze without breaking, and catches produce laughter instead of argument. In the threes form the classic tell is the caught servant explaining, with the face still frozen, that he is trying to look intelligent.
+
+==Faces appear only in the gaps of attention and vanish the instant eyes arrive; players hold absurd contortions mid-freeze without breaking, and catches produce laughter instead of argument.== ==In the threes form the classic tell is the caught servant explaining, with the face still frozen, that he is trying to look intelligent.==
+
 
 ## Probe before & after
 
-Before: ask whether you can hold a contortion and release it instantly, and whether your frame gives people natural reasons to look away. After: ask whether you caught anyone cleanly, whether you were caught, and whether you stayed inside the fiction instead of mugging at spectators.
+
+==Before: ask whether you can hold a contortion and release it instantly, and whether your frame gives people natural reasons to look away.==
+
+==After: ask whether you caught anyone cleanly, whether you were caught, and whether you stayed inside the fiction instead of mugging at spectators.==
+
 
 ## Failure mode this prevents
 
-Playing to the audience instead of the other players, which destroys the hidden-action contract the game runs on. The same failure killed the original pair form: masters refused to look away because they thought watching won, which is why the configurations force look-aways structurally.
+
+==Playing to the audience instead of the other players, which destroys the hidden-action contract the game runs on.== ==The same failure killed the original pair form: masters refused to look away because they thought watching won, which is why the configurations force look-aways structurally.==
+
 
 ## Reflection prompts
 
-- When were you caught, and what exactly had pulled your attention?
-- What did sustained watching feel like compared with waiting for your turn to act?
-- Where else would seeing-instead-of-planning change what you are able to do?
+
+- ==When were you caught, and what exactly had pulled your attention?==
+- ==What did sustained watching feel like compared with waiting for your turn to act?==
+- ==Where else would seeing-instead-of-planning change what you are able to do?==
+
 
 ## Source
 

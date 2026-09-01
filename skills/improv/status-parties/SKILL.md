@@ -15,7 +15,7 @@ related:
 
 ## When to reach for this
 
-Players told to "act high status" produce general-purpose mush. Assign one specific signal per pole (blinking, sentence length, still heads, tempo, voice and feet) and watch the rest of the behavior organize itself automatically around it. Everyone tries both poles, so the mechanics of high and low become personal knowledge rather than theory.
+==Players told to "act high status" produce general-purpose mush.== Assign one specific signal per pole (blinking, sentence length, still heads, tempo, voice and feet) and watch the rest of the behavior organize itself automatically around it. Everyone tries both poles, ==so the mechanics of high and low become personal knowledge rather than theory.==
 
 ## The move
 
@@ -41,13 +41,13 @@ After: which involuntary signals appeared that nobody prescribed? Which pole did
 
 ## Failure mode this prevents
 
-Playing the assignment as a label ("I am high status") instead of executing the named technique: the lock-on effect only demonstrates when the one prescribed signal is actually sustained.
+==Playing the assignment as a label ("I am high status") instead of executing the named technique: the lock-on effect only demonstrates when the one prescribed signal is actually sustained.==
 
 ## Reflection prompts
 
-- Which single signal produced the biggest cascade?
-- How did your assigned pole feel against your preferred status?
-- What did you catch yourself doing that no one asked for?
+- ==Which single signal produced the biggest cascade?==
+- ==How did your assigned pole feel against your preferred status?==
+- ==What did you catch yourself doing that no one asked for?==
 
 ## Source
 

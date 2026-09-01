@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your staged fall reads as a gymnastic trick, or a real impact lands horrifying instead of funny, as when a volunteer crashes. Add confusion after the hit: scramble up looking in the wrong direction, double-take at the space. The comedy lives in the changed attitude to the space, which matters enormously whenever actual bodies take actual knocks.
+==Your staged fall reads as a gymnastic trick, or a real impact lands horrifying instead of funny, as when a volunteer crashes.== Add confusion after the hit: scramble up looking in the wrong direction, double-take at the space. The comedy lives in the changed attitude to the space, ==which matters enormously whenever actual bodies take actual knocks.==
 
 ## The move
 
@@ -34,9 +34,9 @@ The room laughs at the scramble rather than gasping at the crash: the thrown ser
 
 ## Probe before & after
 
-Before: ask where your eyes will go when you come up, since the direction of the mistake is the whole joke.
+Before: ask where your eyes will go when you come up, ==since the direction of the mistake is the whole joke.==
 
-After: did they laugh at your confusion or flinch at the violence? If anyone winced, the bafflement wasn't played long enough.
+After: did they laugh at your confusion or flinch at the violence? ==If anyone winced, the bafflement wasn't played long enough.==
 
 ## Failure mode this prevents
 
@@ -44,9 +44,9 @@ Clean athletic recovery: the third trampoline clown copied every fall but never 
 
 ## Reflection prompts
 
-- What did the room feel like from inside the confusion?
-- How long could you stay lost before finding your bearings?
-- Which came first for the audience, alarm or laughter?
+- ==What did the room feel like from inside the confusion?==
+- ==How long could you stay lost before finding your bearings?==
+- ==Which came first for the audience, alarm or laughter?==
 
 ## Source
 

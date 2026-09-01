@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-You are building the master-servant form and your players know their ranks but not their geometry. Establish the defining rule first, that all the space belongs to the master, then let servants find their preferred positions at its edges. Mime dressing each other gives the clearest feedback on correct space before any scene structure begins.
+==You are building the master-servant form and your players know their ranks but not their geometry.== Establish the defining rule first, that all the space belongs to the master, then let servants find their preferred positions at its edges. Mime dressing each other gives the clearest feedback on correct space before any scene structure begins.
 
 ## The move
 
@@ -31,23 +31,23 @@ You are building the master-servant form and your players know their ranks but n
 
 ## Signal it landed
 
-The audience delights in the contrast between status played between characters and status played to the space. Trained servants can throttle the master while remaining visibly the servant, because the space never stops belonging to him.
+The audience delights in the contrast between status played between characters and status played to the space. Trained servants can throttle the master while remaining visibly the servant, ==because the space never stops belonging to him.==
 
 ## Probe before & after
 
-Before: ask whether both players accept that the law binds the master too, who may not apologise for occupying his own space.
+Before: ==ask whether both players accept that the law binds the master too, who may not apologise for occupying his own space.==
 
-After: ask where the servant stood when the scene peaked, and whether he kept his door in reach. If the pair drift into ordinary quarrelling, re-run the dressing mime until the space reads correctly again.
+After: ==ask where the servant stood when the scene peaked, and whether he kept his door in reach. If the pair drift into ordinary quarrelling, re-run the dressing mime until the space reads correctly again.==
 
 ## Failure mode this prevents
 
-Playing rank through tone alone while both bodies treat space as shared property. The spatial law makes hierarchy physical, legible from the back row, and impossible to fake.
+==Playing rank through tone alone while both bodies treat space as shared property. The spatial law makes hierarchy physical, legible from the back row, and impossible to fake.==
 
 ## Reflection prompts
 
-- Where did your body want to stand, and where did the law put it?
-- What did it change to own no space at all?
-- How did the audience read the duel between households?
+- ==Where did your body want to stand, and where did the law put it?==
+- ==What did it change to own no space at all?==
+- ==How did the audience read the duel between households?==
 
 ## Source
 

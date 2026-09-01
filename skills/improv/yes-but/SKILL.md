@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your answers arrive pre-screened: players compose replies before the question finishes and wonder why nobody laughs. Yes-But sets the comparison up as a game, questions engineered for 'yes', answers beginning 'Yes, but...', first demonstrated the safe way with everything thought up, then the brave way, shouting 'Yes! But!' vigorously with no idea what will follow. Cautious players see precisely how cautious they normally are.
+
+==Your answers arrive pre-screened: players compose replies before the question finishes and wonder why nobody laughs.== ==Yes-But sets the comparison up as a game, questions engineered for 'yes', answers beginning 'Yes, but...', first demonstrated the safe way with everything thought up, then the brave way, shouting 'Yes!== But!' vigorously with no idea what will follow. Cautious players see precisely how cautious they normally are.
+
 
 ## The move
 
@@ -39,23 +41,31 @@ Pairs, three rounds on the same conversation prompt such as grabbing a coffee. R
 
 ## Signal it landed
 
-The second round pops: 'Yes! But I feel like ninety-eight!', answers nobody chose landing funnier than anything planned, scenes ending naturally when both players go yes-but against yes-but. The 1979 pair form makes the contrast explicit, logical unfunny exchanges against launched-off-the-top ones, and the three-round drill lets players feel each round's ceiling on how far the conversation travels.
+
+==The second round pops: 'Yes!== ==But I feel like ninety-eight!', answers nobody chose landing funnier than anything planned, scenes ending naturally when both players go yes-but against yes-but.== ==The 1979 pair form makes the contrast explicit, logical unfunny exchanges against launched-off-the-top ones, and the three-round drill lets players feel each round's ceiling on how far the conversation travels.==
+
 
 ## Probe before & after
 
-Before: ask "am I willing to open my mouth with a blank mind and trust what arrives?" Deciding first produces planned answers, which is exactly what the two-round demonstration exists to expose.
 
-After: ask "which of my answers did I choose, and could anyone tell?" Tidy yes-buts mean you were still playing the safe first demonstration.
+==Before: ask "am I willing to open my mouth with a blank mind and trust what arrives?" Deciding first produces planned answers, which is exactly what the two-round demonstration exists to expose.==
+
+==After: ask "which of my answers did I choose, and could anyone tell?" Tidy yes-buts mean you were still playing the safe first demonstration.==
+
 
 ## Failure mode this prevents
 
-Pre-decided speech: composing answers before the question lands, the habit that makes cautious people cautious onstage. Its product is the logical, unfunny exchange nobody enjoys, and its cure is volume plus immediacy, shouting the formula before thought can intervene.
+
+==Pre-decided speech: composing answers before the question lands, the habit that makes cautious people cautious onstage.== ==Its product is the logical, unfunny exchange nobody enjoys, and its cure is volume plus immediacy, shouting the formula before thought can intervene.==
+
 
 ## Reflection prompts
 
-- How much of your reply already exists before the question ends?
-- What did the unchosen answers know that the chosen ones did not?
-- Where else would shouting the first word buy you freedom?
+
+- ==How much of your reply already exists before the question ends?==
+- ==What did the unchosen answers know that the chosen ones did not?==
+- ==Where else would shouting the first word buy you freedom?==
+
 
 ## Source
 

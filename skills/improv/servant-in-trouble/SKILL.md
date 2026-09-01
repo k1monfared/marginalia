@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your servant players wait passively for the master to generate everything, playing low as absence rather than activity. Teach the servant to volunteer disasters unprompted, each confession lowering him further and handing the scene fresh material. Audiences laugh a lot at the over-confession pattern whatever its literary value.
+
+==Your servant players wait passively for the master to generate everything, playing low as absence rather than activity.== ==Teach the servant to volunteer disasters unprompted, each confession lowering him further and handing the scene fresh material.== Audiences laugh a lot at the over-confession pattern whatever its literary value.
+
 
 ## The move
 
@@ -29,23 +31,33 @@ Your servant players wait passively for the master to generate everything, playi
 
 ## Signal it landed
 
-The servant's confessions arrive ahead of suspicion: asked about the rhubarb patch, he has already confessed the goat. Each volunteered disaster tops the last, and the audience laughs steadily at a scene where one player only ever lowers himself.
+
+==The servant's confessions arrive ahead of suspicion: asked about the rhubarb patch, he has already confessed the goat.== ==Each volunteered disaster tops the last, and the audience laughs steadily at a scene where one player only ever lowers himself.==
+
 
 ## Probe before & after
 
-Before: ask whether the servant will treat every master question as an invitation to confess more rather than less, and whether the master can simply keep receiving.
 
-After: ask whether the confessions escalated and who invented most of the scene. If the servant only answered what was asked, he is still waiting instead of generating.
+==Before: ask whether the servant will treat every master question as an invitation to confess more rather than less, and whether the master can simply keep receiving.==
+
+==After: ask whether the confessions escalated and who invented most of the scene.==
+
+==If the servant only answered what was asked, he is still waiting instead of generating.==
+
 
 ## Failure mode this prevents
 
-Passive low status: playing weak by contributing nothing. Volunteered disaster proves that the lowest player can be the most generous engine of the scene.
+
+==Passive low status: playing weak by contributing nothing.== ==Volunteered disaster proves that the lowest player can be the most generous engine of the scene.==
+
 
 ## Reflection prompts
 
-- Which crime did you confess before anyone suspected it?
-- What did it feel like to dig your own grave enthusiastically?
-- How far ahead of the accusation did you get?
+
+- ==Which crime did you confess before anyone suspected it?==
+- ==What did it feel like to dig your own grave enthusiastically?==
+- ==How far ahead of the accusation did you get?==
+
 
 ## Source
 

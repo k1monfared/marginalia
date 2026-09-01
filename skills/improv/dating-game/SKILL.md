@@ -15,7 +15,7 @@ related:
 
 ## When to reach for this
 
-You want endowment practice inside a game show frame everyone understands instantly. The bachelor leaves, the audience assigns each contestant an endowment (nervous doctor, arrogant astronaut), and answers must serve both the character and the guessing game.
+==You want endowment practice inside a game show frame everyone understands instantly.== The bachelor leaves, the audience assigns each contestant an endowment (nervous doctor, arrogant astronaut), and answers must serve both the character and the guessing game.
 
 ## The move
 
@@ -33,7 +33,7 @@ You want endowment practice inside a game show frame everyone understands instan
 
 ## Signal it landed
 
-Contestants answer in character so consistently that the bachelor guesses all three endowments, and playing it game-show style keeps pace even when a contestant dries.
+Contestants answer in character so consistently that the bachelor guesses all three endowments, and playing it game-show style keeps pace ==even when a contestant dries.==
 
 ## Probe before & after
 

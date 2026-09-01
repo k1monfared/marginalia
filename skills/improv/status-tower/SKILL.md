@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want a pecking order to assemble itself visibly rather than be announced. Let someone begin with some low-status activity and require each new entrant to claim one step higher, or run the tower downward from a summit. More naturalistic than the clown versions, it makes a good bridge to scripted work.
+
+==You want a pecking order to assemble itself visibly rather than be announced.== ==Let someone begin with some low-status activity and require each new entrant to claim one step higher, or run the tower downward from a summit.== More naturalistic than the clown versions, it makes a good bridge to scripted work.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ You want a pecking order to assemble itself visibly rather than be announced. Le
 
 ## Signal it landed
 
-A legible hierarchy exists by the third or fourth entrance without a word about rank: the audience can order the cast from their behaviour alone. Entrants find their step by reading whoever is already onstage.
+
+==A legible hierarchy exists by the third or fourth entrance without a word about rank: the audience can order the cast from their behaviour alone.== ==Entrants find their step by reading whoever is already onstage.==
+
 
 ## Probe before & after
 
-Before: ask whether each player will read the room before choosing a step, since towers collapse when two people claim the same rung.
 
-After: ask the audience to call the final ordering and see whether it matches intent. Run both directions (ascending and descending) so players feel how entering above differs from entering below.
+==Before: ask whether each player will read the room before choosing a step, since towers collapse when two people claim the same rung.==
+
+==After: ask the audience to call the final ordering and see whether it matches intent.==
+
+==Run both directions (ascending and descending) so players feel how entering above differs from entering below.==
+
 
 ## Failure mode this prevents
 
-Crowd scenes where everyone plays the same level and no relationships form. The stepping rule forces each entrant to place himself relative to the others within seconds of arriving.
+
+==Crowd scenes where everyone plays the same level and no relationships form.== ==The stepping rule forces each entrant to place himself relative to the others within seconds of arriving.==
+
 
 ## Reflection prompts
 
-- How did you know which step was yours?
-- What did it feel like to enter above everyone?
-- Who moved during the scene, and why?
+
+- ==How did you know which step was yours?==
+- ==What did it feel like to enter above everyone?==
+- ==Who moved during the scene, and why?==
+
 
 ## Source
 

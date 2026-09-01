@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You are teaching transitions and your student's entrances look like illustrations of feelings rather than feelings. Send him out of the room and have him come back through the real door acting entering the wrong room. Rejecting the phoney versions until only real behaviour remains is the whole lesson: you prepare a status for one situation and must alter it when confronted by the unexpected one.
+==You are teaching transitions and your student's entrances look like illustrations of feelings rather than feelings.== Send him out of the room and have him come back through the real door acting entering the wrong room. ==Rejecting the phoney versions until only real behaviour remains is the whole lesson:== you prepare a status for one situation and must alter it when confronted by the unexpected one.
 
 ## The move
 
@@ -32,23 +32,23 @@ You are teaching transitions and your student's entrances look like illustration
 
 ## Signal it landed
 
-The entrance stops looking like theatre: eyes flick across the room scanning faces and dangers before anything is decided. Once the radar behaviour is real, the student can predetermine which way the status change runs instead of hoping it happens.
+The entrance stops looking like theatre: eyes flick across the room scanning faces and dangers before anything is decided. Once the radar behaviour is real, the student can predetermine which way the status change runs ==instead of hoping it happens.==
 
 ## Probe before & after
 
-Before: ask whether you are prepared to reject phony solutions flatly and repeatedly, and whether the door and room are real enough for the scanning to have something genuine to find.
+Before: ==ask whether you are prepared to reject phony solutions flatly and repeatedly, and whether the door and room are real enough for the scanning to have something genuine to find.==
 
-After: ask whether the class recognized the behaviour as something they do in life, and whether the student could then choose the direction of the change in advance. If the entrance still reads as an indication, videotape the attempt and watch together.
+After: ==ask whether the class recognized the behaviour as something they do in life, and whether the student could then choose the direction of the change in advance. If the entrance still reads as an indication, videotape the attempt and watch together.==
 
 ## Failure mode this prevents
 
-Indicated emotion: performing a picture of surprise while the body transmits nothing real. Refusing every phoney version forces the search for what a startled person actually does with his eyes and weight.
+==Indicated emotion: performing a picture of surprise while the body transmits nothing real. Refusing every phoney version forces the search for what a startled person actually does with his eyes and weight.==
 
 ## Reflection prompts
 
-- What did your body do before you decided anything?
-- Which rejected phoney solution were you closest to?
-- What told the room that your status had changed?
+- ==What did your body do before you decided anything?==
+- ==Which rejected phoney solution were you closest to?==
+- ==What told the room that your status had changed?==
 
 ## Source
 

@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-A student insists the problem is lack of imagination. Shout disconnected nouns as loudly and quickly as possible, Cabbage! Match-box! Shoe-lace! Electron! Lithium!, and watch the stall arrive near the fifth word when one feels too inexplicable to say. The jam proves the ideas exist and something censors them, which reframes the whole session: the imagination is a huge animal with a will of its own, be interested in it, but accept no responsibility, you're not its keeper.
+==A student insists the problem is lack of imagination.== ==Shout disconnected nouns as loudly and quickly as possible, Cabbage! Match-box! Shoe-lace! Electron! Lithium!, and watch the stall arrive near the fifth word when one feels too inexplicable to say.== The jam proves the ideas exist and something censors them, which reframes the whole session: the imagination is a huge animal with a will of its own, be interested in it, but accept no responsibility, you're not its keeper.
 
 ## The move
 
@@ -31,23 +31,23 @@ A student insists the problem is lack of imagination. Shout disconnected nouns a
 
 ## Signal it landed
 
-The speaker stalls, flushes, or giggles around the fifth word and can describe the sensation afterwards, the sudden conviction that a word is too inexplicable. Repeat with reassurance and laughter and the run extends, showing the censor loosening under goodwill rather than vanishing under pressure.
+The speaker stalls, flushes, or giggles around the fifth word and can describe the sensation afterwards, the sudden conviction that a word is too inexplicable. Repeat with reassurance and laughter and the run extends, ==showing the censor loosening under goodwill rather than vanishing under pressure.==
 
 ## Probe before & after
 
-Before: ask "do you believe you have no imagination, or that something stops you using it?"
+==Before: ask "do you believe you have no imagination, or that something stops you using it?"==
 
-After: ask "where exactly did the jam happen, and what did it feel like in the body?" The discussion afterwards is half the exercise.
+==After: ask "where exactly did the jam happen, and what did it feel like in the body?"== ==The discussion afterwards is half the exercise.==
 
 ## Failure mode this prevents
 
-Self-censorship by the social self, misread as an empty imagination: the demo makes the policing visible so it can be worked on instead of lamented.
+Self-censorship by the social self, ==misread as an empty imagination: the demo makes the policing visible so it can be worked on instead of lamented.==
 
 ## Reflection prompts
 
-- What did the stalled word feel like, physically and socially?
-- Who were you afraid of looking foolish in front of?
-- What changes if the imagination is not yours to guard?
+- ==What did the stalled word feel like, physically and socially?==
+- ==Who were you afraid of looking foolish in front of?==
+- ==What changes if the imagination is not yours to guard?==
 
 ## Source
 

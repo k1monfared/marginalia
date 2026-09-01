@@ -17,7 +17,7 @@ related:
 
 ## When to reach for this
 
-Your group can produce disconnected images but treats each new one as replacing the last. Pair up: one player states unrelated events, missing Bibles, elves on strike beside a two-headed whale, and the other welds them into a single causal chain where each item causes or explains the next. Model the connection aloud yourself before expecting it of students.
+==Your group can produce disconnected images but treats each new one as replacing the last.== ==Pair up: one player states unrelated events, missing Bibles, elves on strike beside a two-headed whale, and the other welds them into a single causal chain where each item causes or explains the next.== Model the connection aloud yourself before expecting it of students.
 
 ## The move
 
@@ -33,23 +33,23 @@ Your group can produce disconnected images but treats each new one as replacing 
 
 ## Signal it landed
 
-Listeners hear consequences instead of juxtapositions: each linked pair lands as one story rather than two fragments, and students start volunteering links without being asked.
+==Listeners hear consequences instead of juxtapositions: each linked pair lands as one story rather than two fragments, and students start volunteering links without being asked.==
 
 ## Probe before & after
 
-Before: ask "can you connect two random objects aloud right now?" Demonstrate one yourself first either way.
+==Before: ask "can you connect two random objects aloud right now?"== Demonstrate one yourself first either way.
 
-After: ask "did you use both items fully, or quietly swap one out for something easier?" Substituting cancels rather than connects.
+==After: ask "did you use both items fully, or quietly swap one out for something easier?"== ==Substituting cancels rather than connects.==
 
 ## Failure mode this prevents
 
-Treating offers as replaceable: quietly dropping an item and substituting a preferred one, which produces coherence of a sort while cancelling the original material.
+==Treating offers as replaceable: quietly dropping an item and substituting a preferred one, which produces coherence of a sort while cancelling the original material.==
 
 ## Reflection prompts
 
-- What did you have to invent to make the link feel inevitable?
-- Which item resisted connection, and what tamed it?
-- Where does your storytelling cancel instead of connect?
+- ==What did you have to invent to make the link feel inevitable?==
+- ==Which item resisted connection, and what tamed it?==
+- ==Where does your storytelling cancel instead of connect?==
 
 ## Source
 

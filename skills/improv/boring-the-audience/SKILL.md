@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You have players whose 'best effort' has gone dreary and tense. Take them aside, whisper that they should bore the audience without being bored themselves, and replay their admired scene. Almost certainly it improves, sometimes the actors seem wonderfully talented, revealing a truth and absorption never seen in them before, and their disbelief at hearing the instruction is part of the lesson.
+==You have players whose 'best effort' has gone dreary and tense.== Take them aside, whisper that they should bore the audience without being bored themselves, and replay their admired scene. Almost certainly it improves, sometimes the actors seem wonderfully talented, revealing a truth and absorption never seen in them before, ==and their disbelief at hearing the instruction is part of the lesson==.
 
 ## The move
 
@@ -34,21 +34,21 @@ The second presentation is noticeably improved, often wonderfully so, with truth
 
 ## Probe before & after
 
-Before: ask "can I genuinely try to be boring rather than secretly trying to be brilliant in disguise?" Half-obeying turns the game into one more performance.
+Before: ask =="can I genuinely try to be boring rather than secretly trying to be brilliant in disguise?"== ==Half-obeying turns the game into one more performance.==
 
-After: ask "what improved in the second pass, and can I admit the improvement arrived when I stopped trying?" If nothing changed, the instruction was never really followed.
+After: ask =="what improved in the second pass, and can I admit the improvement arrived when I stopped trying?"== ==If nothing changed, the instruction was never really followed.==
 
 ## Failure mode this prevents
 
-Doing your best: the self-conscious effort that produces dreariness because the social personality takes over and polices every choice. Most students were dreary when they did their best but became fascinating when content to be just average, hence Johnstone's old shouted instruction 'Be more boring!' at the Studio.
+Doing your best: the self-conscious effort that produces dreariness because the social personality takes over and ==polices every choice==. Most students were dreary when they did their best but became fascinating when content to be just average, hence Johnstone's old shouted instruction 'Be more boring!' at the Studio.
 
 **Coaching:** William Wyler stopped Olivier from emoting by reading the newspaper while making him do the same shot as many as fifty times, and Olivier was grateful, but telling him to "bore the camera" might have wasted less film.
 
 ## Reflection prompts
 
-- What did you abandon when the task became boredom?
-- Which onlooker guess came closest, and why was it still wrong?
-- Where in your work does doing your best make things worse?
+- ==What did you abandon when the task became boredom?==
+- ==Which onlooker guess came closest, and why was it still wrong?==
+- ==Where in your work does doing your best make things worse?==
 
 ## Source
 

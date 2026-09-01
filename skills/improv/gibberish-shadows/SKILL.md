@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-A beginner wants to play but freezes at the prospect of sustaining a whole scene in sounds they must invent. Give each beginner an experienced shadow who stays close and feeds gibberish sentences throughout, so the beginner lives a full scene while owning none of the language. Once the body has been inside a gibberish scene, wean it.
+==A beginner wants to play but freezes at the prospect of sustaining a whole scene in sounds they must invent.== Give each beginner an experienced shadow who stays close and feeds gibberish sentences throughout, so the beginner lives a full scene while owning none of the language. ==Once the body has been inside a gibberish scene, wean it.==
 
 ## The move
 
@@ -28,23 +28,23 @@ A beginner wants to play but freezes at the prospect of sustaining a whole scene
 
 ## Signal it landed
 
-Beginners stop waiting for supply and play at full commitment while shadows whisper continuously: the seam between fed line and lived reaction disappears, and the scene reads as two people in trouble, not two people being prompted.
+==Beginners stop waiting for supply and play at full commitment while shadows whisper continuously: the seam between fed line and lived reaction disappears, and the scene reads as two people in trouble, not two people being prompted.==
 
 ## Probe before & after
 
-Before: ask shadows to stay close enough to feed without interrupting, and beginners to keep playing whatever arrives.
+Before: ==ask shadows to stay close enough to feed without interrupting, and beginners to keep playing whatever arrives.==
 
-After: ask the beginner how much of the scene they remember as situation rather than sound. Absorption in the event means the crutch worked as a bridge.
+After: ==ask the beginner how much of the scene they remember as situation rather than sound. Absorption in the event means the crutch worked as a bridge.==
 
 ## Failure mode this prevents
 
-Waiting for the next fed line instead of playing, which turns the beginner into a puppet and the shadow into the performer. The point is a full scene inhabited, not recited.
+==Waiting for the next fed line instead of playing, which turns the beginner into a puppet and the shadow into the performer.== ==The point is a full scene inhabited, not recited.==
 
 ## Reflection prompts
 
-- When did you forget the lines were coming from outside?
-- What did your body do during the fed sentences?
-- Which sentence would you have failed to invent yourself?
+- ==When did you forget the lines were coming from outside?==
+- ==What did your body do during the fed sentences?==
+- ==Which sentence would you have failed to invent yourself?==
 
 ## Source
 

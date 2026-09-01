@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students keep wrecking stories without knowing they are doing it. Run this parody version in which suggesters feed the hero one labelled disaster at a time, instant trouble, cancelling, sidetracking, gags, joining, so the class watches the machinery of destruction up close. Once each mode has a name, accidental sabotage gets caught in ordinary play.
+==Your students keep wrecking stories without knowing they are doing it.== ==Run this parody version in which suggesters feed the hero one labelled disaster at a time, instant trouble, cancelling, sidetracking, gags, joining, so the class watches the machinery of destruction up close.== ==Once each mode has a name, accidental sabotage gets caught in ordinary play.==
 
 ## The move
 
@@ -29,23 +29,23 @@ Your students keep wrecking stories without knowing they are doing it. Run this 
 
 ## Signal it landed
 
-The class names the failure mode aloud as each suggestion lands, and laughs at cancellations they would previously have accepted in silence. In later games someone shouts "that's a cancel!" and the group restarts instead of grinding on with a corpse of a story.
+==The class names the failure mode aloud as each suggestion lands, and laughs at cancellations they would previously have accepted in silence.== ==In later games someone shouts "that's a cancel!" and the group restarts instead of grinding on with a corpse of a story.==
 
 ## Probe before & after
 
-Before: ask "can anyone in this group name a single story-killing move yet?" If not, the labels will be new.
+==Before: ask "can anyone in this group name a single story-killing move yet?"== ==If not, the labels will be new.==
 
-After: ask "which mode fooled you most when it appeared unlabelled?"
+==After: ask "which mode fooled you most when it appeared unlabelled?"==
 
 ## Failure mode this prevents
 
-Unrecognized cancellation, sidetracking, gagging, and joining: stories destroyed by moves nobody can name, so nobody can stop them.
+Unrecognized cancellation, sidetracking, gagging, and joining: ==stories destroyed by moves nobody can name, so nobody can stop them.==
 
 ## Reflection prompts
 
-- Which labelled failure mode felt most normal before you saw it isolated?
-- Where does your own storytelling cancel rather than advance?
-- What would it take to catch your own cancel in real time?
+- ==Which labelled failure mode felt most normal before you saw it isolated?==
+- ==Where does your own storytelling cancel rather than advance?==
+- ==What would it take to catch your own cancel in real time?==
 
 ## Source
 

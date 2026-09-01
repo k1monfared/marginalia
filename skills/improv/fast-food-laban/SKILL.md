@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your characters differ only in what they say, never in how their bodies move. Pin up the chart (WEIGHT, SPACE, TIME), agree one effort action per family ('You are the Punch family, everything you do or say has to be punchy'), then oppose qualities in twos and let audiences guess privately chosen ones. Transformation arrives from body use, not psychology.
+==Your characters differ only in what they say, never in how their bodies move.== Pin up the chart (WEIGHT, SPACE, TIME), agree one effort action per family ('You are the Punch family, everything you do or say has to be punchy'), then oppose qualities in twos and let audiences guess privately chosen ones. ==Transformation arrives from body use, not psychology.==
 
 ## The move
 
@@ -37,7 +37,7 @@ A whole household behaves punchy (father rips the newspaper opening it, Mum slam
 
 ## Probe before & after
 
-Before: drill the eight combinations physically before layering any scene on top of them.
+Before: ==drill the eight combinations physically before layering any scene on top of them.==
 
 After: was the transformation legible even if wrongly named? A wrong guess tells you what to eliminate.
 
@@ -47,9 +47,9 @@ Playing only your natural way of moving: naturally light players must practise h
 
 ## Reflection prompts
 
-- Which of the eight qualities is furthest from your default?
-- What did playing your opposite reveal about your habit?
-- How much did words contribute once the body had decided?
+- ==Which of the eight qualities is furthest from your default?==
+- ==What did playing your opposite reveal about your habit?==
+- ==How much did words contribute once the body had decided?==
 
 ## Source
 

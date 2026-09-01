@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your players can hold a status choice but drift to a safe middle. Set a battle: both improvisers compete to be the lowest or the highest status character in the scene, endowing themselves and each other with extreme traits, in a location that argues with their pole.
+==Your players can hold a status choice but drift to a safe middle. Set a battle:== both improvisers compete to be the lowest or the highest status character in the scene, endowing themselves and each other with extreme traits, in a location that argues with their pole.
 
 ## The move
 
@@ -31,23 +31,23 @@ Your players can hold a status choice but drift to a safe middle. Set a battle: 
 
 ## Signal it landed
 
-The scene turns funny because commitment outruns taste: neither player minds who wins, both keep raising the stakes of the endowment, and happy low status and calm high status stay available per the source's note.
+==The scene turns funny because commitment outruns taste: neither player minds who wins, both keep raising the stakes of the endowment, and happy low status and calm high status stay available per the source's note.==
 
 ## Probe before & after
 
-Before: name your pole and check the location against it: a typical high-status location suits a low-status battle and vice versa.
+Before: ==name your pole and check the location against it:== a typical high-status location suits a low-status battle and vice versa.
 
-After: ask whether you endowed the other character as well as yourself, and whether anyone fell into sulking or jerk territory instead of staying happy-low or calmly-high.
+After: ==ask whether you endowed the other character as well as yourself, and whether anyone fell into sulking or jerk territory instead of staying happy-low or calmly-high.==
 
 ## Failure mode this prevents
 
-The sulking trap in low status (pathetic instead of happy) and the jerk trap in high status (hostile instead of calm). Both substitute emotion for status and collapse the scene into unpleasantness rather than comedy.
+The sulking trap in low status (pathetic instead of happy) and the jerk trap in high status (hostile instead of calm). ==Both substitute emotion for status and collapse the scene into unpleasantness rather than comedy.==
 
 ## Reflection prompts
 
-- Where did you feel the urge to win the battle rather than build the scene?
-- Which endowment from your partner surprised you, and how did you raise it?
-- What made calm high status harder than aggressive high status?
+- ==Where did you feel the urge to win the battle rather than build the scene?==
+- ==Which endowment from your partner surprised you, and how did you raise it?==
+- ==What made calm high status harder than aggressive high status?==
 
 ## Source
 

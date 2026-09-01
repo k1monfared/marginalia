@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your group avoids risk politely everywhere, and it shows in their scenes. Take them to grass and simply play tag, then watch for the sprinters heading for the horizon, trying to win by refusing to play. Teach that players who risk being caught get the most pleasure, and enter the game yourself whenever a hunter staggers toward exhaustion, allowing yourself to be tagged.
+
+==Your group avoids risk politely everywhere, and it shows in their scenes.== Take them to grass and simply play tag, then watch for the sprinters heading for the horizon, trying to win by refusing to play. Teach that players who risk being caught get the most pleasure, and enter the game yourself whenever a hunter staggers toward exhaustion, allowing yourself to be tagged.
+
 
 ## The move
 
@@ -32,23 +34,31 @@ Your group avoids risk politely everywhere, and it shows in their scenes. Take t
 
 ## Signal it landed
 
-Chases lengthen, captures get sought rather than evaded, and exhausted hunters get relieved by generous players instead of being flogged. In slow-motion tag, compulsive winners betray themselves by speeding up, which hands you the discussion about inappropriate thinking.
+
+==Chases lengthen, captures get sought rather than evaded, and exhausted hunters get relieved by generous players instead of being flogged.== In slow-motion tag, compulsive winners betray themselves by speeding up, which hands you the discussion about inappropriate thinking.
+
 
 ## Probe before & after
 
-Before: ask "when you play, do you risk capture or manage distance?"
 
-After: ask "who refused to be caught today, and what were they protecting?" In good groups nobody staggers into exhaustion unrelieved.
+==Before: ask "when you play, do you risk capture or manage distance?"
+
+After: ask "who refused to be caught today, and what were they protecting?" In good groups nobody staggers into exhaustion unrelieved.==
+
 
 ## Failure mode this prevents
 
-Winning by refusing to play: avoidance dressed as success, the same move as blocking an offer so nothing can touch you.
+
+==Winning by refusing to play: avoidance dressed as success, the same move as blocking an offer so nothing can touch you.==
+
 
 ## Reflection prompts
 
-- What did your body do when the hunter turned your way?
-- Who never got tagged all session, and why?
-- What would risking capture cost you tomorrow?
+
+- ==What did your body do when the hunter turned your way?==
+- ==Who never got tagged all session, and why?==
+- ==What would risking capture cost you tomorrow?==
+
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players accept offers politely while quietly shrinking them to something safe. Exchange mimed presents where the receiver defines the gift, oh, it's the coat I saw in the shop window, an inflatable Parthenon, I was saving up for one, and make it something you really want. Defining the present you receive feels like revealing less of yourself, so defences drop and presents get more varied, which is why the source calls it the foundation of listening.
+==Your players accept offers politely while quietly shrinking them to something safe.== ==Exchange mimed presents where the receiver defines the gift, oh, it's the coat I saw in the shop window, an inflatable Parthenon, I was saving up for one, and make it something you really want.== Defining the present you receive feels like revealing less of yourself, so defences drop and presents get more varied, which is why the source calls it the foundation of listening.
 
 ## The move
 
@@ -39,19 +39,19 @@ Presents grow heavier, stranger, and more wanted: mechanical birds sing on reque
 
 ## Probe before & after
 
-Before: ask "when someone hands you something unknown, what does your face do first?"
+==Before: ask "when someone hands you something unknown, what does your face do first?"==
 
 After: ask "did you define your gift as something you really wanted?" In the 1979 form the giver holds out empty hands and lets the receiver's hands close on whatever they choose.
 
 ## Failure mode this prevents
 
-Under-receiving: accepting offers minimally to avoid being altered by them, plus giver-rivalry that concentrates on making your own gift interesting instead of making the received one interesting.
+==Under-receiving: accepting offers minimally to avoid being altered by them==, plus giver-rivalry that concentrates on making your own gift interesting instead of making the received one interesting.
 
 ## Reflection prompts
 
-- What was the best thing you received today, and who defined it?
-- Where did you shrink a gift out of habit?
-- What would overaccepting cost you offstage?
+- ==What was the best thing you received today, and who defined it?==
+- ==Where did you shrink a gift out of habit?==
+- ==What would overaccepting cost you offstage?==
 
 ## Source
 

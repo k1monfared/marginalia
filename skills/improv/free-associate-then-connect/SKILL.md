@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your writers stall trying to compose stories that already hang together, generating and connecting at once and doing both badly. Split the job in two: one player supplies deliberately disconnected material for thirty seconds, the partner reincorporates everything. It also teaches the writer's lifelong tool: when stuck, look back at what you shelved instead of searching forwards.
+
+==Your writers stall trying to compose stories that already hang together, generating and connecting at once and doing both badly.== ==Split the job in two: one player supplies deliberately disconnected material for thirty seconds, the partner reincorporates everything.== It also teaches the writer's lifelong tool: when stuck, look back at what you shelved instead of searching forwards.
+
 
 ## The move
 
@@ -27,23 +29,33 @@ Your writers stall trying to compose stories that already hang together, generat
 
 ## Signal it landed
 
-Wild shelves resolve with the satisfaction of things that were always true: fur sprouting, seas refilling, a pedalled flying-machine. B's connections land as recognitions rather than contrivances, which only happens when A's material stayed genuinely unordered.
+
+==Wild shelves resolve with the satisfaction of things that were always true: fur sprouting, seas refilling, a pedalled flying-machine.== ==B's connections land as recognitions rather than contrivances, which only happens when A's material stayed genuinely unordered.==
+
 
 ## Probe before & after
 
-Before: ask whether A can supply material without secretly linking it, and whether B agrees nothing may be rejected or replaced.
 
-After: ask which shelved item turned out most valuable and how late in B's half it was picked up. If B had nothing to do, A joined things up himself and starved his partner, so rerun with stricter disconnection.
+==Before: ask whether A can supply material without secretly linking it, and whether B agrees nothing may be rejected or replaced.==
+
+==After: ask which shelved item turned out most valuable and how late in B's half it was picked up.==
+
+==If B had nothing to do, A joined things up himself and starved his partner, so rerun with stricter disconnection.==
+
 
 ## Failure mode this prevents
 
-Planning ahead: generating material pre-connected, which flattens stories and robs the connector of any job. The thirty-second split makes premature coherence visible immediately.
+
+==Planning ahead: generating material pre-connected, which flattens stories and robs the connector of any job.== ==The thirty-second split makes premature coherence visible immediately.==
+
 
 ## Reflection prompts
 
-- Which of your discarded images came back strongest?
-- Did you feel the urge to help your partner by connecting early?
-- What did connecting feel like from inside, invention or recognition?
+
+- ==Which of your discarded images came back strongest?==
+- ==Did you feel the urge to help your partner by connecting early?==
+- ==What did connecting feel like from inside, invention or recognition?==
+
 
 ## Source
 

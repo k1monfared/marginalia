@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players can accept offers or deflect them but not both at once, so compliant wit never appears in their scenes. Set a master who objects to everything and require the servant to accept the master's statement before bending it. The master always boggles a moment at a correct reply, mind readjusting, and that boggle is how everyone recognises a right answer.
+
+==Your players can accept offers or deflect them but not both at once, so compliant wit never appears in their scenes.== ==Set a master who objects to everything and require the servant to accept the master's statement before bending it.== The master always boggles a moment at a correct reply, mind readjusting, and that boggle is how everyone recognises a right answer.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ Your players can accept offers or deflect them but not both at once, so complian
 
 ## Signal it landed
 
-The master boggles: a visible beat of readjustment after each correct reply, because the deflection accepted everything he said while going somewhere he did not expect. Wrong answers get argument instead of boggles.
+
+==The master boggles: a visible beat of readjustment after each correct reply, because the deflection accepted everything he said while going somewhere he did not expect.== ==Wrong answers get argument instead of boggles.==
+
 
 ## Probe before & after
 
-Before: ask whether the servant understands that rejecting the premise or blaming the master ("You told me to, Sir") are both failures, whatever the audience laughs at.
 
-After: ask which replies produced the boggle and why they worked: "It's my birthday, Sir" accepts the uniform and reframes it. If scenes turn into quarrels, the servant has stopped accepting first.
+==Before: ask whether the servant understands that rejecting the premise or blaming the master ("You told me to, Sir") are both failures, whatever the audience laughs at.==
+
+==After: ask which replies produced the boggle and why they worked: "It's my birthday, Sir" accepts the uniform and reframes it.==
+
+==If scenes turn into quarrels, the servant has stopped accepting first.==
+
 
 ## Failure mode this prevents
 
-Rejecting premises while believing you are being witty. Acceptance plus deflection keeps every object alive and hands the master a world he cannot argue with.
+
+==Rejecting premises while believing you are being witty.== ==Acceptance plus deflection keeps every object alive and hands the master a world he cannot argue with.==
+
 
 ## Reflection prompts
 
-- Which reply made your master stop and recalibrate?
-- Did any of your deflections quietly reject the premise?
-- What did accepting-first change about what was available to say next?
+
+- ==Which reply made your master stop and recalibrate?==
+- ==Did any of your deflections quietly reject the premise?==
+- ==What did accepting-first change about what was available to say next?==
+
 
 ## Source
 

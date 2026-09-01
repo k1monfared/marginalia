@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your beginners will not signal for help: they plan, worry, and cling to the scene because admitting trouble costs face. Substitution removes the clinging in advance, players agree to be replaced at any moment, inheriting posture mid-kneel and finishing half-spoken sentences, so why plan when you know you are about to be replaced? At high frequency even absolute beginners leap in eagerly.
+Your beginners will not signal for help: they plan, worry, and cling to the scene ==because admitting trouble costs face==. ==Substitution removes the clinging in advance,== players agree to be replaced at any moment, inheriting posture mid-kneel and finishing half-spoken sentences, so why plan when you know you are about to be replaced? At high frequency even absolute beginners leap in eagerly.
 
 ## The move
 
@@ -33,23 +33,23 @@ Your beginners will not signal for help: they plan, worry, and cling to the scen
 
 ## Signal it landed
 
-Substitutions stop disrupting and start propelling: kneelers are replaced by kneelers, accents sustain across new bodies, a couple about to kiss changes so often the kiss goes into extreme slow motion, even the corpse morphs while the murderer covers up. Nobody braces against the tap on the shoulder, and the class, then the audience, competes to get in.
+==Substitutions stop disrupting and start propelling:== kneelers are replaced by kneelers, accents sustain across new bodies, a couple about to kiss changes so often the kiss goes into extreme slow motion, even the corpse morphs while the murderer covers up. ==Nobody braces against the tap on the shoulder, and the class, then the audience, competes to get in.==
 
 ## Probe before & after
 
-Before: ask "will I match what I inherit, posture, sentence, voice, instead of restarting in my own image?" Replacement that erases its predecessor cancels the scene.
+Before: ask "will I match what I inherit, posture, sentence, voice, instead of restarting in my own image?" ==Replacement that erases its predecessor cancels the scene.==
 
-After: ask "did the situation survive its changing cast?" If every substitute dragged the scene somewhere new, the agreement was ignored, and if the scene continued and deepened, the game worked.
+After: ask "did the situation survive its changing cast?" ==If every substitute dragged the scene somewhere new, the agreement was ignored,== and if the scene continued and deepened, the game worked.
 
 ## Failure mode this prevents
 
-Possessive playing: planning ahead and worrying about doing well because the scene feels like yours. Substitution dissolves ownership, the exact opposite of the Freeze Game, which replaces the situation to rescue the player's joke.
+==Possessive playing: planning ahead and worrying about doing well because the scene feels like yours.== ==Substitution dissolves ownership,== the exact opposite of the Freeze Game, ==which replaces the situation to rescue the player's joke==.
 
 ## Reflection prompts
 
-- What did you inherit that you would have been proud to invent?
-- How did knowing you would be replaced change your grip on the scene?
-- Whose posture or accent did you betray first, and how did you recover it?
+- ==What did you inherit that you would have been proud to invent?==
+- ==How did knowing you would be replaced change your grip on the scene?==
+- ==Whose posture or accent did you betray first, and how did you recover it?==
 
 ## Source
 

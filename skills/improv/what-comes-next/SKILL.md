@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want to see every defensive storytelling habit your group owns laid out in one game. A hero centre stage makes no decisions, the room suggests, and you name the blocks as they appear: the phone stuck to its cradle is refusal to move the hero, a man bursts in with a gun is sidetracking and being original, you have a conversation is wimping. Return to this game like body-builders to weights, and analyze what happens, since without analysis of these defensive strategies it teaches relatively little.
+==You want to see every defensive storytelling habit your group owns laid out in one game.== A hero centre stage makes no decisions, the room suggests, and you name the blocks as they appear: the phone stuck to its cradle is refusal to move the hero, a man bursts in with a gun is sidetracking and being original, you have a conversation is wimping. Return to this game like body-builders to weights, and analyze what happens, since without analysis of these defensive strategies it teaches relatively little.
 
 ## The move
 
@@ -41,9 +41,9 @@ Suggestions start advancing instead of derailing: rifles get loaded, mother-in-l
 
 ## Probe before & after
 
-Before: ask "will you actually stop and name each block aloud, or just play through?" The naming is the teaching.
+==Before: ask "will you actually stop and name each block aloud, or just play through?"== The naming is the teaching.
 
-After: ask "which label did you hear most today, and which one is yours?"
+==After: ask "which label did you hear most today, and which one is yours?"==
 
 ## Failure mode this prevents
 
@@ -51,9 +51,9 @@ Defensive storytelling in all its named forms: block, wimp, bridge, instant trou
 
 ## Reflection prompts
 
-- Which defensive strategy did the room catch you in?
-- What did shooting the mother-in-law teach about promises?
-- Where do you demand creativity when obviousness would advance?
+- ==Which defensive strategy did the room catch you in?==
+- ==What did shooting the mother-in-law teach about promises?==
+- ==Where do you demand creativity when obviousness would advance?==
 
 ## Source
 

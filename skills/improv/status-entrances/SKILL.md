@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Scenes open mushy: players drift onstage with no physical decision and spend the first minute hunting one. Drill the entrance itself: each improviser enters with an obvious status choice and holds it until the room has clearly got it.
+==Scenes open mushy: players drift onstage with no physical decision and spend the first minute hunting one. Drill the entrance itself:== each improviser enters with an obvious status choice and holds it until the room has clearly got it.
 
 ## The move
 
@@ -31,23 +31,23 @@ Scenes open mushy: players drift onstage with no physical decision and spend the
 
 ## Signal it landed
 
-Every entrance reads from the back row: the group can call high or low from the walk alone before a word is said. Push players to the status they are uncomfortable with; advanced players cross the signals, playing low behaving high and vice versa.
+==Every entrance reads from the back row: the group can call high or low from the walk alone before a word is said.== Push players to the status they are uncomfortable with; advanced players cross the signals, playing low behaving high and vice versa.
 
 ## Probe before & after
 
-Before: decide the status before you stand up, and check you can hold it physically without leaking into the other pole.
+Before: ==decide the status before you stand up, and check you can hold it physically without leaking into the other pole.==
 
-After: ask whether observers could name your status from the entrance alone, and whether you managed at least one turn at the unfamiliar pole.
+After: ==ask whether observers could name your status from the entrance alone, and whether you managed at least one turn at the unfamiliar pole.==
 
 ## Failure mode this prevents
 
-Defaulting to your personal comfort level on every entrance. The exercise exists to break that default by making each player play both poles, starting with the one they avoid.
+Defaulting to your personal comfort level on every entrance. ==The exercise exists to break that default by making each player play both poles, starting with the one they avoid.==
 
 ## Reflection prompts
 
-- Which entrance felt like you, and which felt like a costume?
-- What did you catch yourself doing the first time you entered against your habit?
-- How early could the room read you?
+- ==Which entrance felt like you, and which felt like a costume?==
+- ==What did you catch yourself doing the first time you entered against your habit?==
+- ==How early could the room read you?==
 
 ## Source
 

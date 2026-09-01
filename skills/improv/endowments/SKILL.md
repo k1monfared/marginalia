@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-You want a filler game that trains indirect communication and always lands. Send one improviser out of earshot, take a profession and two physical qualities from the audience, a blind teacher with a huge nose, and let the scene endow him without stating the items outright. Johnstone prefers the gibberish version, and warns that the laughs come cheap, which is exactly the limitation.
+==You want a filler game that== trains indirect communication and always lands. Send one improviser out of earshot, take a profession and two physical qualities from the audience, a blind teacher with a huge nose, and let the scene endow him without stating the items outright. Johnstone prefers the gibberish version, and warns that the laughs come cheap, ==which is exactly the limitation==.
 
 ## The move
 
@@ -32,23 +32,23 @@ You want a filler game that trains indirect communication and always lands. Send
 
 ## Signal it landed
 
-The returning player assembles each quality from indirect clues and names it late, wrongly, or never: gigantism inferred instead of a big nose, blindness deduced from a desk in the path, homework forgotten. The spectators laugh at each misunderstanding and applaud each deduction, and nobody crippled themselves or caught a fake hiccup to get there.
+==The returning player assembles each quality from indirect clues and names it late, wrongly, or never:== gigantism inferred instead of a big nose, blindness deduced from a desk in the path, homework forgotten. The spectators laugh at each misunderstanding and applaud each deduction, and nobody crippled themselves or caught a fake hiccup to get there.
 
 ## Probe before & after
 
-Before: ask "can I carry the information sideways, through what the world does to my partner, instead of becoming the symptom myself?" If your plan involves limping to suggest his limp, restart.
+Before: ask =="can I carry the information sideways, through what the world does to my partner, instead of becoming the symptom myself?"== If your plan involves limping to suggest his limp, restart.
 
-After: ask "was every quality conveyed indirectly, and did the endowment land as inference rather than announcement?" The direct statements drew applause in the sample, but the training value lives in the detour.
+After: ask "was every quality conveyed indirectly, and did the endowment land as inference rather than announcement?" The direct statements drew applause in the sample, ==but the training value lives in the detour==.
 
 ## Failure mode this prevents
 
-Doing the endowment instead of giving it: becoming crippled to communicate a limp or hiccuping to convey your partner's indigestion, which makes the game not worth playing. The general error is stating what should be discovered.
+==Doing the endowment instead of giving it:== becoming crippled to communicate a limp or hiccuping to convey your partner's indigestion, which makes the game not worth playing. ==The general error is stating what should be discovered.==
 
 ## Reflection prompts
 
-- Which clue finally gave the profession away, and who supplied it?
-- What did the misunderstandings do that correct guesses could not?
-- When do you communicate by becoming the symptom instead of describing the world?
+- ==Which clue finally gave the profession away, and who supplied it?==
+- ==What did the misunderstandings do that correct guesses could not?==
+- ==When do you communicate by becoming the symptom instead of describing the world?==
 
 ## Source
 

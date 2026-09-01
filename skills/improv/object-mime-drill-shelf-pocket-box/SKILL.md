@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-Your students decide first and mime second, producing sensible objects nobody enjoys watching. Run this drill until they stop bothering to think first: the hand reaches into an imaginary box and discovers what is inside. Continually change the "set" (category) of the questions, that is what helps him fantasise.
+
+==Your students decide first and mime second, producing sensible objects nobody enjoys watching.== ==Run this drill until they stop bothering to think first: the hand reaches into an imaginary box and discovers what is inside.== Continually change the "set" (category) of the questions, that is what helps him fantasise.
+
 
 ## The move
 
@@ -27,23 +29,33 @@ Your students decide first and mime second, producing sensible objects nobody en
 
 ## Signal it landed
 
-Objects arrive that the student did not preview: rubber corsets from the export-only box, pear drops on tasting the pearl. Expect the hand to pick up horse-turds, the audience prefers that to buckets and suitcases.
+
+==Objects arrive that the student did not preview: rubber corsets from the export-only box, pear drops on tasting the pearl.== Expect the hand to pick up horse-turds, the audience prefers that to buckets and suitcases.
+
 
 ## Probe before & after
 
-Before: ask whether the leader can genuinely not watch the first mimes, so the two-mode explanation lands as discovery rather than correction.
 
-After: ask whether the hand or the head chose each object, and watch for rejected first choices: a student mimes a book but wanted the tin of sardines, so make him take the sardines again. Run object after object until thinking-first stops entirely.
+==Before: ask whether the leader can genuinely not watch the first mimes, so the two-mode explanation lands as discovery rather than correction.==
+
+==After: ask whether the hand or the head chose each object, and watch for rejected first choices: a student mimes a book but wanted the tin of sardines, so make him take the sardines again.==
+
+==Run object after object until thinking-first stops entirely.==
+
 
 ## Failure mode this prevents
 
-Deciding before discovering: choosing acceptable objects in advance and merely illustrating them. The drill trains the hand to lead, which is where the audience's delight lives.
+
+==Deciding before discovering: choosing acceptable objects in advance and merely illustrating them.== ==The drill trains the hand to lead, which is where the audience's delight lives.==
+
 
 ## Reflection prompts
 
-- Which object most surprised you when your hand closed on it?
-- Did you reject a first choice today, and can you name it?
-- What did it feel like to let the hand answer?
+
+- ==Which object most surprised you when your hand closed on it?==
+- ==Did you reject a first choice today, and can you name it?==
+- ==What did it feel like to let the hand answer?==
+
 
 ## Source
 

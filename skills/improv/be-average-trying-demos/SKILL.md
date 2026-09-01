@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students grind harder exactly when they should trust themselves, and call the grinding discipline. Demonstrate instead of arguing: look at the chair, now try to look at it. Touch your nose, now do it again but try. Make your arm immovable and feel half its muscles assist the coach who moves it. Poll athletes about their fastest times and expect the answer funny you should ask, I really had no idea how fast I was going.
+==Your students grind harder exactly when they should trust themselves, and call the grinding discipline.== ==Demonstrate instead of arguing: look at the chair, now try to look at it.== ==Touch your nose, now do it again but try.== ==Make your arm immovable and feel half its muscles assist the coach who moves it.== ==Poll athletes about their fastest times and expect the answer funny you should ask, I really had no idea how fast I was going.==
 
 ## The move
 
@@ -33,23 +33,23 @@ Your students grind harder exactly when they should trust themselves, and call t
 
 ## Signal it landed
 
-Students visibly release effort: noses get touched faster untried than tried, immovable arms weaken on cue, and the plank image lands, treat the abyss as ordinary and cross in your average manner. Trying-talk drops out of the room's vocabulary for a while.
+==Students visibly release effort: noses get touched faster untried than tried, immovable arms weaken on cue, and the plank image lands, treat the abyss as ordinary and cross in your average manner.== ==Trying-talk drops out of the room's vocabulary for a while.==
 
 ## Probe before & after
 
-Before: ask "what do you believe trying harder adds to an automatic skill?"
+==Before: ask "what do you believe trying harder adds to an automatic skill?"==
 
-After: ask "where did you catch yourself trying during the last scene, and what did it cost?"
+==After: ask "where did you catch yourself trying during the last scene, and what did it cost?"==
 
 ## Failure mode this prevents
 
-Effortful interference: mistrust of the forces within us, expressed as rigidity, slowness, and gymnasts falling off bars they could have crossed in their average manner.
+==Effortful interference: mistrust of the forces within us, expressed as rigidity, slowness, and gymnasts falling off bars they could have crossed in their average manner.==
 
 ## Reflection prompts
 
-- When did extra effort make you worse?
-- What would attempting nothing extra change tomorrow?
-- Which skill do you still refuse to let be automatic?
+- ==When did extra effort make you worse?==
+- ==What would attempting nothing extra change tomorrow?==
+- ==Which skill do you still refuse to let be automatic?==
 
 ## Source
 

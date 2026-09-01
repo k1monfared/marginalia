@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
+
 Your players announce every attack with their bodies: the torso clamps up before the arm moves, and opponents read them like the boxer who watched for his rival's decision and punched first. Face off motionless and win by touching first with no signal at all, interrupting interior dialogue, shall I take it now, not yet, how about now, until the body decides inside its third of a second. Played right you feel calm, because the body decided.
+
 
 ## The move
 
@@ -33,23 +35,31 @@ Your players announce every attack with their bodies: the torso clamps up before
 
 ## Signal it landed
 
-Grabs come off calm and unreadable, defenders report seeing nothing before contact, and failed moves restart the round cleanly instead of spiralling into feints. Beginners stop flashing HAT! HAT! HAT! with their eyes once the interior dialogue gets interrupted.
+
+==Grabs come off calm and unreadable, defenders report seeing nothing before contact, and failed moves restart the round cleanly instead of spiralling into feints.== ==Beginners stop flashing HAT!== ==HAT!== ==HAT! with their eyes once the interior dialogue gets interrupted.==
+
 
 ## Probe before & after
 
-Before: ask "can you sit with wanting without rehearsing the grab?" If not, use Pax freely.
 
-After: ask "did your torso telegraph, and did your partner confirm what it announced?"
+==Before: ask "can you sit with wanting without rehearsing the grab?" If not, use Pax freely.==
+
+==After: ask "did your torso telegraph, and did your partner confirm what it announced?"==
+
 
 ## Failure mode this prevents
 
-Planning ahead: interior dialogue and pre-tension that broadcast intention, the physical signature of a mind that refuses to let the body decide.
+
+==Planning ahead: interior dialogue and pre-tension that broadcast intention, the physical signature of a mind that refuses to let the body decide.==
+
 
 ## Reflection prompts
 
-- What did your body do in the second before a real grab?
-- How did being touched feel when you saw nothing coming?
-- Where else does tension announce your decisions?
+
+- ==What did your body do in the second before a real grab?==
+- ==How did being touched feel when you saw nothing coming?==
+- ==Where else does tension announce your decisions?==
+
 
 ## Source
 

@@ -14,7 +14,9 @@ related: []
 
 ## When to reach for this
 
-Scenes need tension between coherence and constraint. Some players act a scene while masterminds privately demand behaviors mid-flow (British accent, interpretive dance, mispronouncing every fifth word), delivered secretly so the audience stays surprised.
+
+==Scenes need tension between coherence and constraint.== Some players act a scene while masterminds privately demand behaviors mid-flow (British accent, interpretive dance, mispronouncing every fifth word), delivered secretly so the audience stays surprised.
+
 
 ## The move
 
@@ -26,23 +28,31 @@ Scenes need tension between coherence and constraint. Some players act a scene w
 
 ## Signal it landed
 
-Hostages obey hidden constraints while keeping the scene coherent: the audience watches demands land invisibly and the scene survive them anyway.
+
+==Hostages obey hidden constraints while keeping the scene coherent: the audience watches demands land invisibly and the scene survive them anyway.==
+
 
 ## Probe before & after
 
-Before: masterminds: choose demands that bend the actor without breaking the scene.
 
-After: did every demanded behavior arrive AND integrate, or did the scene stall around it?
+==Before: masterminds: choose demands that bend the actor without breaking the scene.==
+
+==After: did every demanded behavior arrive AND integrate, or did the scene stall around it?==
+
 
 ## Failure mode this prevents
 
-Demanding behaviors so disruptive the scene dies, or hostages ignoring constraints; the game lives exactly between obedience and coherence.
+
+==Demanding behaviors so disruptive the scene dies, or hostages ignoring constraints; the game lives exactly between obedience and coherence.==
+
 
 ## Reflection prompts
 
-- Which constraint forced the most creative integration?
-- As a hostage, what did obeying without acknowledgement require?
-- How did secrecy from the audience shape the comedy?
+
+- ==Which constraint forced the most creative integration?==
+- ==As a hostage, what did obeying without acknowledgement require?==
+- ==How did secrecy from the audience shape the comedy?==
+
 
 ## Source
 

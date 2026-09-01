@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your emotional changes are jumps: peeved to enraged in fifteen seconds, or states swapped like light switches. Emotional Goals trains gradualism, modulating from one condition to another, sad to happy, proud to ashamed, interest to panic, through steps small enough that the transition itself grips attention. Pair it with the Tempo Game, where the same concept is easier to grasp.
+==Your emotional changes are jumps:== peeved to enraged in fifteen seconds, ==or states swapped like light switches==. Emotional Goals trains gradualism, modulating from one condition to another, sad to happy, proud to ashamed, interest to panic, through steps small enough that the transition itself grips attention. Pair it with the Tempo Game, where the same concept is easier to grasp.
 
 ## The move
 
@@ -36,23 +36,23 @@ Two improvisers start a scene playing opposite emotions and swap them over the c
 
 ## Signal it landed
 
-At any frozen instant the state is readable, and the sequence flows: photograph the players every fifteen seconds, shuffle the prints, and you can still lay them out in the order they were taken. The destination arrives without a leap, terror easing towards lust or panic settling into calm while the scene continues, and slow continuous change holds attention as firmly as violence would.
+==At any frozen instant the state is readable, and the sequence flows:== photograph the players every fifteen seconds, shuffle the prints, and you can still lay them out in the order they were taken. ==The destination arrives without a leap,== terror easing towards lust or panic settling into calm while the scene continues, and slow continuous change holds attention as firmly as violence would.
 
 ## Probe before & after
 
 Before: ask "can I begin with whatever intensity I can muster and start diminishing immediately?" Most students asked to move from anger to affection begin mildly peeved, accelerate into total rage, and discover too late they were heading away from affection.
 
-After: ask "would our snapshots shuffle back into order?" Any jump, or any stretch where the state stopped moving, marks where gradualism failed.
+After: ask "would our snapshots shuffle back into order?" ==Any jump, or any stretch where the state stopped moving, marks where gradualism failed.==
 
 ## Failure mode this prevents
 
-Violent switching: treating emotion as a step function, arriving at states by cuts rather than modulations. The mirror errors are drifting so slowly that nothing moves, or travelling the wrong way along your own path, growing angrier when assigned towards affection.
+Violent switching: ==treating emotion as a step function, arriving at states by cuts rather than modulations==. ==The mirror errors are drifting so slowly that nothing moves,== or travelling the wrong way along your own path, growing angrier when assigned towards affection.
 
 ## Reflection prompts
 
-- Which transition jumped, and what made the step feel necessary at the time?
-- What did you watch in your partner to gauge their position on the path?
-- Where do you demand jumps from yourself that want to be gradations?
+- ==Which transition jumped, and what made the step feel necessary at the time?==
+- ==What did you watch in your partner to gauge their position on the path?==
+- ==Where do you demand jumps from yourself that want to be gradations?==
 
 ## Source
 

@@ -14,7 +14,9 @@ related: []
 
 ## When to reach for this
 
-You want committed character play with a guessing structure attached. Each guest embodies a strange quirk (a dog who speaks human but only insults, Leonardo da Vinci figuring out Zoom) while the host and normal partygoers interact naturally and deduce the quirks at scene end.
+
+==You want committed character play with a guessing structure attached.== Each guest embodies a strange quirk (a dog who speaks human but only insults, Leonardo da Vinci figuring out Zoom) while the host and normal partygoers interact naturally and deduce the quirks at scene end.
+
 
 ## The move
 
@@ -30,23 +32,31 @@ You want committed character play with a guessing structure attached. Each guest
 
 ## Signal it landed
 
-Quirks are embodied fully enough to be guessable from behavior alone, and rotating roles across rounds means everyone learns both sides: hiding a quirk and reading one.
+
+==Quirks are embodied fully enough to be guessable from behavior alone, and rotating roles across rounds means everyone learns both sides: hiding a quirk and reading one.==
+
 
 ## Probe before & after
 
-Before: accept the quirk as your whole reality for the scene, not a bit to visit occasionally.
 
-After: were the quirks guessed correctly, and did you stay in character while being probed?
+==Before: accept the quirk as your whole reality for the scene, not a bit to visit occasionally.==
+
+==After: were the quirks guessed correctly, and did you stay in character while being probed?==
+
 
 ## Failure mode this prevents
 
-Signalling the quirk directly to the audience instead of living it; the guessing only works when the quirk leaks through behavior at natural moments.
+
+==Signalling the quirk directly to the audience instead of living it; the guessing only works when the quirk leaks through behavior at natural moments.==
+
 
 ## Reflection prompts
 
-- How did you let your quirk surface without announcing it?
-- As host, what made a guest readable?
-- Which real habits of yours would be guessable quirks?
+
+- ==How did you let your quirk surface without announcing it?==
+- ==As host, what made a guest readable?==
+- ==Which real habits of yours would be guessable quirks?==
+
 
 ## Source
 

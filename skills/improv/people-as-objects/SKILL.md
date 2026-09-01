@@ -34,9 +34,9 @@ Object players hold shapes long enough to be genuinely used (an entire scene as 
 
 ## Probe before & after
 
-Before: assign objects the scene will actually need, so holding pays off in use rather than display.
+Before: ==assign objects the scene will actually need, so holding pays off in use rather than display.==
 
-After: did the scene players sit on you, lean on you, ring you? How long did you hold before needing to adjust?
+After: ==did the scene players sit on you, lean on you, ring you? How long did you hold before needing to adjust?==
 
 ## Failure mode this prevents
 
@@ -44,9 +44,9 @@ Treating it as a standalone challenge, where it grows repetitive fast: its real 
 
 ## Reflection prompts
 
-- What did being furniture teach about attention?
-- How did being used feel different from being watched?
-- Where else could the ensemble lend itself out?
+- ==What did being furniture teach about attention?==
+- ==How did being used feel different from being watched?==
+- ==Where else could the ensemble lend itself out?==
 
 ## Source
 

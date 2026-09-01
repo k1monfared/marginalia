@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players strain to be witty, ignore each other, and look feeble to lower expectations, and the scene sags into future-funk, everyone waiting for something worth reacting to. You're Interesting flips the strategy: feel fit and awake, be interested in everything said or done, say nothing interesting, and dull lines start generating story, a policeman's parking tickets becoming interrogations, a party at Headquarters, suppressed panic.
+
+==Your players strain to be witty, ignore each other, and look feeble to lower expectations, and the scene sags into future-funk, everyone waiting for something worth reacting to.== You're Interesting flips the strategy: feel fit and awake, be interested in everything said or done, say nothing interesting, and dull lines start generating story, a policeman's parking tickets becoming interrogations, a party at Headquarters, suppressed panic.
+
 
 ## The move
 
@@ -33,23 +35,31 @@ Your players strain to be witty, ignore each other, and look feeble to lower exp
 
 ## Signal it landed
 
-Players look wonderfully alive and fearless while saying almost nothing: 'Good morning' gets surprise, 'So it is!' obliges its speaker to become interesting too ('Sorry I'm a bit late!'), and their interest makes us interested, so the audience leans in. Lines that create no effect get interrupted and repaired on the spot, and even the closing gag gets rejected as too interesting because the rules hold to the exit.
+
+Players look wonderfully alive and fearless while saying almost nothing: 'Good morning' gets surprise, 'So it is!' obliges its speaker to become interesting too ('Sorry I'm a bit late!'), and their interest makes us interested, so the audience leans in. ==Lines that create no effect get interrupted and repaired on the spot, and even the closing gag gets rejected as too interesting because the rules hold to the exit.==
+
 
 ## Probe before & after
 
-Before: ask "can I stay dull on purpose without looking bored?" Saying nothing interesting while radiating health and alertness is the balancing act.
 
-After: ask "did interest precede effect, or did we wait to be entertained?" Any ignored line that stayed ignored marks where the rules lapsed.
+==Before: ask "can I stay dull on purpose without looking bored?" Saying nothing interesting while radiating health and alertness is the balancing act.==
+
+==After: ask "did interest precede effect, or did we wait to be entertained?" Any ignored line that stayed ignored marks where the rules lapsed.==
+
 
 ## Failure mode this prevents
 
-The beginner's double tactic: trying to think of clever things to say while paying scant attention to anyone else, then looking feeble and unsure to lower expectations. Being interested reverses both moves at once.
+
+The beginner's double tactic: trying to think of clever things to say while paying scant attention to anyone else, then looking feeble and unsure to lower expectations. ==Being interested reverses both moves at once.==
+
 
 ## Reflection prompts
 
-- What happened to your attention when cleverness was forbidden?
-- Which dull line produced the best story, and why?
-- Where do you lower expectations instead of raising your interest?
+
+- ==What happened to your attention when cleverness was forbidden?==
+- ==Which dull line produced the best story, and why?==
+- ==Where do you lower expectations instead of raising your interest?==
+
 
 ## Source
 

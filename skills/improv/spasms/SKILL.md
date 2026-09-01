@@ -14,7 +14,9 @@ related: []
 
 ## When to reach for this
 
-Improvisers hate losing control and need a safe container for surrendering it. The spasm is identical in form every single time, elated rather than grotesque, opening the body instead of contracting it, arriving at IRREGULAR intervals with NO awareness. She demonstrates it to explain and catches it herself: both exit through gales of laughter.
+
+==Improvisers hate losing control and need a safe container for surrendering it.== ==The spasm is identical in form every single time, elated rather than grotesque, opening the body instead of contracting it, arriving at IRREGULAR intervals with NO awareness.== She demonstrates it to explain and catches it herself: both exit through gales of laughter.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ Improvisers hate losing control and need a safe container for surrendering it. T
 
 ## Signal it landed
 
-Contagion: the demonstrator catches the spasm mid-explanation, both spasm growing angrier or happier, and the audience reads manic happiness because the shriek stays elated and the body opens. The form survives identical to the last repetition.
+
+==Contagion: the demonstrator catches the spasm mid-explanation, both spasm growing angrier or happier, and the audience reads manic happiness because the shriek stays elated and the body opens.== ==The form survives identical to the last repetition.==
+
 
 ## Probe before & after
 
-Before: fix the form in one rehearsal spasm, then surrender all scheduling to irregularity.
 
-After: did the form stay identical as confidence drained? Who caught it first, and did the withheld claps torture anyone?
+==Before: fix the form in one rehearsal spasm, then surrender all scheduling to irregularity.==
+
+==After: did the form stay identical as confidence drained?==
+
+==Who caught it first, and did the withheld claps torture anyone?==
+
 
 ## Failure mode this prevents
 
-Regularity and shrinking form: predictable spasms kill the joke, and letting the spasm shrink as confidence drains betrays the loss-of-control the game is built to exercise.
+
+==Regularity and shrinking form: predictable spasms kill the joke, and letting the spasm shrink as confidence drains betrays the loss-of-control the game is built to exercise.==
+
 
 ## Reflection prompts
 
-- What did not knowing when it would happen feel like?
-- How did your partner's accusations change your experience?
-- Where else do you brace against losing control onstage?
+
+- ==What did not knowing when it would happen feel like?==
+- ==How did your partner's accusations change your experience?==
+- ==Where else do you brace against losing control onstage?==
+
 
 ## Source
 

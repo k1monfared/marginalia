@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players handle one game at a time but real scenes demand several layers at once. Sandwich them: three endowments plus three status assignments per player, then attitudes to every topic, emotional shifts, a sustained body-image from Fast-Food Laban, a Stanislavskian objective. Such sandwiches sound insanely complicated yet we achieve them effortlessly in life.
+==Your players handle one game at a time but real scenes demand several layers at once.== Sandwich them: three endowments plus three status assignments per player, then attitudes to every topic, emotional shifts, a sustained body-image from Fast-Food Laban, a Stanislavskian objective. Such sandwiches sound insanely complicated yet we achieve them effortlessly in life.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your players handle one game at a time but real scenes demand several layers at 
 
 ## Signal it landed
 
-All layers stay alive simultaneously without narration: a smelly high-status player endows her attractive partner with low status while pursuing an objective inside a heavy sustained indirect body-image. The complexity plays instead of being managed.
+==All layers stay alive simultaneously without narration==: a smelly high-status player endows her attractive partner with low status while pursuing an objective inside a heavy sustained indirect body-image. ==The complexity plays instead of being managed.==
 
 ## Probe before & after
 
-Before: ask which layers each player can already sustain alone, since sandwiches stack on top of mastered games.
+Before: ==ask which layers each player can already sustain alone==, since sandwiches stack on top of mastered games.
 
-After: which layer collapsed first? Could you feel it go and recover it without dropping the others?
+After: ==which layer collapsed first? Could you feel it go and recover it without dropping the others?==
 
 ## Failure mode this prevents
 
-Layers shed one by one under pressure until plain chat remains, or layers narrated ("I'm being indirect now") instead of played through behavior.
+==Layers shed one by one under pressure until plain chat remains, or layers narrated ("I'm being indirect now") instead of played through behavior.==
 
 ## Reflection prompts
 
-- Which layer demanded the most attention?
-- What did six simultaneous qualities feel like compared with one?
-- Where in ordinary life are you already running this sandwich?
+- ==Which layer demanded the most attention?==
+- ==What did six simultaneous qualities feel like compared with one?==
+- ==Where in ordinary life are you already running this sandwich?==
 
 ## Source
 

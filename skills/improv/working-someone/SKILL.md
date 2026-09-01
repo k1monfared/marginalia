@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You have two anxious actors each trying to carry the whole scene, blocking each other into paralysis. Assign the burden to one of them. The driver owns the content and development while merely assisting the partner into constant involvement, which is Bill Gaskill's point that an actor's first skill lies in releasing his partner's imagination.
+
+You have two anxious actors each trying to carry the whole scene, blocking each other into paralysis. ==Assign the burden to one of them.== The driver owns the content and development while merely assisting the partner into constant involvement, which is Bill Gaskill's point that an actor's first skill lies in releasing his partner's imagination.
+
 
 ## The move
 
@@ -25,23 +27,33 @@ You have two anxious actors each trying to carry the whole scene, blocking each 
 
 ## Signal it landed
 
-The audience never realises one actor is working the other, they should believe the dentist is running the scene. Anxious players work calmly because only one of them has to invent at any moment.
+
+The audience never realises one actor is working the other, they should believe the dentist is running the scene. ==Anxious players work calmly because only one of them has to invent at any moment.==
+
 
 ## Probe before & after
 
-Before: ask whether the driver will stop thinking of getting the assistant to do things and start thinking up ways of getting each other into trouble ("The regular dentist is on holiday, is he?" "You seem rather young.").
 
-After: ask the audience who ran the scene, then reveal the division of labour. If the assistant sat inert instead of being drawn in, replay until every driver line finds him something to do.
+==Before: ask whether the driver will stop thinking of getting the assistant to do things and start thinking up ways of getting each other into trouble ("The regular dentist is on holiday, is he?" "You seem rather young.").==
+
+==After: ask the audience who ran the scene, then reveal the division of labour.==
+
+==If the assistant sat inert instead of being drawn in, replay until every driver line finds him something to do.==
+
 
 ## Failure mode this prevents
 
-Shared panic: two actors each grabbing the whole scene and strangling it. Assigning responsibility lets everyone work calmly, and the audience sees only a seamless pair.
+
+==Shared panic: two actors each grabbing the whole scene and strangling it.== ==Assigning responsibility lets everyone work calmly, and the audience sees only a seamless pair.==
+
 
 ## Reflection prompts
 
-- What did your partner's calm let you do?
-- Which trouble did you think up purely to occupy the assistant?
-- Could the audience tell who was driving?
+
+- ==What did your partner's calm let you do?==
+- ==Which trouble did you think up purely to occupy the assistant?==
+- ==Could the audience tell who was driving?==
+
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players can play caricature high and caricature low but slide past each other with no contact. Insist the gap be tiny: one raises while the other lowers, both drift, reversal arrives graded rather than jumped. Minimal gaps force you to really see your partner, which is the capacity everything else in status work stands on.
+==Your players can play caricature high and caricature low but slide past each other with no contact.== Insist the gap be tiny: one raises while the other lowers, both drift, reversal arrives graded rather than jumped. Minimal gaps force you to really see your partner, ==which is the capacity everything else in status work stands on.==
 
 ## The move
 
@@ -28,23 +28,23 @@ Your players can play caricature high and caricature low but slide past each oth
 
 ## Signal it landed
 
-Transitions read as continuous: photographs taken every five seconds would sort themselves into order. Watching someone try to be high and fail is as delightful as watching success, and the class sees both.
+Transitions read as continuous: photographs taken every five seconds would sort themselves into order. Watching someone try to be high and fail is as delightful as watching success, ==and the class sees both.==
 
 ## Probe before & after
 
-Before: ask whether each player can track the partner's last shift instead of executing a planned arc, since minimal gaps are invisible to anyone acting alone.
+Before: ==ask whether each player can track the partner's last shift instead of executing a planned arc, since minimal gaps are invisible to anyone acting alone.==
 
-After: ask whether the five-second photographs would sort, and where the sequence broke. If the gap gaped, the players were playing at audiences rather than to each other.
+After: ==ask whether the five-second photographs would sort, and where the sequence broke. If the gap gaped, the players were playing at audiences rather than to each other.==
 
 ## Failure mode this prevents
 
-Status caricature: leaping to extremes that require no attention to the other person. The tiny-gap rule makes not-watching impossible, because only the partner's current level tells you yours.
+==Status caricature: leaping to extremes that require no attention to the other person. The tiny-gap rule makes not-watching impossible, because only the partner's current level tells you yours.==
 
 ## Reflection prompts
 
-- When did you last adjust, and what did you adjust to?
-- Where did your transition break grade?
-- What did it feel like to lose by one notch?
+- ==When did you last adjust, and what did you adjust to?==
+- ==Where did your transition break grade?==
+- ==What did it feel like to lose by one notch?==
 
 ## Source
 

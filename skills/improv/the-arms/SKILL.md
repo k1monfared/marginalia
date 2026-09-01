@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players plan instead of responding, and being touched or crowded makes them stiff. The Arms dissolves both problems at once: A supplies the voice and body, B supplies the arms from behind, and each pair becomes one person whose gestures nobody singly controls. Common sense says one of them should be in charge, and common sense is wrong, some of the best moments come when no one is sure who leads.
+Your players plan instead of responding, ==and being touched or crowded makes them stiff==. ==The Arms dissolves both problems at once:== A supplies the voice and body, B supplies the arms from behind, and each pair becomes one person whose gestures nobody singly controls. Common sense says one of them should be in charge, and common sense is wrong, some of the best moments come when no one is sure who leads.
 
 ## The move
 
@@ -39,23 +39,23 @@ Front player is the expert's voice, rear player stands behind providing the arms
 
 ## Signal it landed
 
-The hybrid behaves as one organism: arms pick up the stick of gelignite the voice just invented, a hand over the mouth becomes a yawn, teacher-stage arms single out Suzanne's wandering hands while the body barely moves its head. Taboos dissolve by stages, hair touched, faces adjusted, sweaters tugged, with laughter instead of flinching, which is what makes this work as a sensitivity game that lets people invade each other's space without feeling threatened.
+==The hybrid behaves as one organism:== arms pick up the stick of gelignite the voice just invented, a hand over the mouth becomes a yawn, teacher-stage arms single out Suzanne's wandering hands while the body barely moves its head. ==Taboos dissolve by stages,== hair touched, faces adjusted, sweaters tugged, with laughter instead of flinching, ==which is what makes this work as== a sensitivity game that lets people invade each other's space without feeling threatened.
 
 ## Probe before & after
 
-Before: ask "will I respond to what my partner actually does rather than executing my plan through them?" If A announces snails, the arms had better produce Nat and Betsy.
+Before: ask =="will I respond to what my partner actually does rather than executing my plan through them?"== If A announces snails, the arms had better produce Nat and Betsy.
 
-After: ask "who was leading?" If you can answer confidently, the shared-control muscle is still undeveloped.
+After: ask "who was leading?" ==If you can answer confidently, the shared-control muscle is still undeveloped.==
 
 ## Failure mode this prevents
 
-Planning past your partner: A scripting the scene and using B's arms as props, or B hijacking the body outright. Loading the Pockets is the corrupt extreme, objects crammed in advance so the arms sidetrack the scene with new props just as the voice moves into the future.
+==Planning past your partner: A scripting the scene and using B's arms as props, or B hijacking the body outright.== Loading the Pockets is the corrupt extreme, objects crammed in advance so the arms sidetrack the scene with new props just as the voice moves into the future.
 
 ## Reflection prompts
 
-- When did the arms know something the voice did not?
-- What did being handled without threat do to your guarding?
-- Where do you keep unilateral control of something that wants to be shared?
+- ==When did the arms know something the voice did not?==
+- ==What did being handled without threat do to your guarding?==
+- ==Where do you keep unilateral control of something that wants to be shared?==
 
 ## Source
 

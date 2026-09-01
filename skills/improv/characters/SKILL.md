@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-You want a group to discover that agreement multiplies invention. Three players build one character detail by detail, each offer accepted and extended, no negotiation. When disagreement is made impossible by wiping the character and starting another, groups rapidly learn to develop people further in ways that satisfy everyone.
+
+==You want a group to discover that agreement multiplies invention.== ==Three players build one character detail by detail, each offer accepted and extended, no negotiation.== When disagreement is made impossible by wiping the character and starting another, groups rapidly learn to develop people further in ways that satisfy everyone.
+
 
 ## The move
 
@@ -27,23 +29,33 @@ You want a group to discover that agreement multiplies invention. Three players 
 
 ## Signal it landed
 
-Specifics accumulate fast and cohere into one believable person: blue curtains, a stuffed dog holding the nightdress, nylon. Nobody can say afterwards who invented what, and the group reaches intimate facts (secret ambition, the sorrow in her life) that no member would have produced alone.
+
+==Specifics accumulate fast and cohere into one believable person: blue curtains, a stuffed dog holding the nightdress, nylon.== ==Nobody can say afterwards who invented what, and the group reaches intimate facts (secret ambition, the sorrow in her life) that no member would have produced alone.==
+
 
 ## Probe before & after
 
-Before: ask whether each player can treat the last detail offered as true and add to it, and whether the group accepts the wipe rule: disagreement kills the character outright.
 
-After: ask whether any detail had to be watered down to fit, and retell the character to hear how much the trio made. If Betty turned bland, someone compromised, and the wipe rule was not enforced.
+==Before: ask whether each player can treat the last detail offered as true and add to it, and whether the group accepts the wipe rule: disagreement kills the character outright.==
+
+==After: ask whether any detail had to be watered down to fit, and retell the character to hear how much the trio made.==
+
+==If Betty turned bland, someone compromised, and the wipe rule was not enforced.==
+
 
 ## Failure mode this prevents
 
-Negotiation: half-accepting offers dilutes them into something nobody meant. Making disagreement expensive trains the cheaper habit of building on whatever arrives.
+
+==Negotiation: half-accepting offers dilutes them into something nobody meant.== ==Making disagreement expensive trains the cheaper habit of building on whatever arrives.==
+
 
 ## Reflection prompts
 
-- Whose detail changed your picture of the character most?
-- Did you ever feel the impulse to correct someone, and did you?
-- What could three agreeing people make that you could not make alone?
+
+- ==Whose detail changed your picture of the character most?==
+- ==Did you ever feel the impulse to correct someone, and did you?==
+- ==What could three agreeing people make that you could not make alone?==
+
 
 ## Source
 

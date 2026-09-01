@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You need solo physical comedy that stays funny instead of turning nasty. Hurt yourself, recover gradually, hurt yourself again: scream and say 'I can't move!' with nothing physical behind it and audiences see cramp or a slipped disc. Pain must be exaggerated enough to prove it isn't real, then hidden under embarrassment the way W. C. Fields hid his.
+==You need solo physical comedy that stays funny instead of turning nasty.== Hurt yourself, recover gradually, hurt yourself again: scream and say 'I can't move!' with nothing physical behind it and audiences see cramp or a slipped disc. Pain must be exaggerated enough to prove it isn't real, then hidden under embarrassment the way W. C. Fields hid his.
 
 ## The move
 
@@ -43,13 +43,13 @@ After: did the room laugh after each hurt or wince? Was embarrassment visibly co
 
 ## Failure mode this prevents
 
-Underplayed pain that reads as real and stops laughter immediately, plus genuine risk-taking: stick to injuries unlikely to cause serious harm, since one real injury ends the game and the evening.
+Underplayed pain that reads as real and stops laughter immediately, plus genuine risk-taking: stick to injuries unlikely to cause serious harm, ==since one real injury ends the game and the evening.==
 
 ## Reflection prompts
 
-- What happened in your recovery that earned the laugh?
-- How much pain could you hide before it showed?
-- What did exaggeration protect the audience from feeling?
+- ==What happened in your recovery that earned the laugh?==
+- ==How much pain could you hide before it showed?==
+- ==What did exaggeration protect the audience from feeling?==
 
 ## Source
 

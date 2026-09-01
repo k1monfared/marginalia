@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Your class flinches whenever a scene drifts toward anything personal, sexual, or frightening. You can feel the room clamp: players snap back into numbness, retreat into safe verbal cleverness, or laugh in a way that pushes the material away rather than releasing it. You want to lead them into the dangerous area anyway, but if you demand the scariest material first, they will panic or mutiny. This drill lets you coax them there one small step at a time.
+==Your class flinches whenever a scene drifts toward anything personal, sexual, or frightening.== ==You can feel the room clamp: players snap back into numbness, retreat into safe verbal cleverness, or laugh in a way that pushes the material away rather than releasing it.== ==You want to lead them into the dangerous area anyway, but if you demand the scariest material first, they will panic or mutiny.== ==This drill lets you coax them there one small step at a time.==
 
 ## The move
 
@@ -38,13 +38,13 @@ Students stay relaxed and amused as the material gets closer to the avoided area
 
 ## Probe before & after
 
-Before: ask "what is the least frightening version of this material I could put in front of them while they are still relaxed and amused?" That item is your entry point, not the real thing.
+==Before: ask "what is the least frightening version of this material I could put in front of them while they are still relaxed and amused?"== ==That item is your entry point, not the real thing.==
 
-After: ask "did anyone tremble or panic?" If yes, the step was too steep: drop back to something less scary and approach again. If no, ask "are they laughing with the material rather than pushing it away?"
+After: ask "did anyone tremble or panic?" If yes, the step was too steep: drop back to something less scary and approach again. ==If no, ask "are they laughing with the material rather than pushing it away?"==
 
 ## Failure mode this prevents
 
-Leaping straight at the frightening material, which produces panic and a permanent retreat into numbness. The drill also prevents the teacher's opposite error, never approaching the dangerous area at all, which leaves the censorship intact.
+==Leaping straight at the frightening material, which produces panic and a permanent retreat into numbness.== ==The drill also prevents the teacher's opposite error, never approaching the dangerous area at all, which leaves the censorship intact.==
 
 ## Worked micro-example
 
@@ -52,9 +52,9 @@ Wolpe's hierarchy is the model: begin with a feather in a far country, then a st
 
 ## Reflection prompts
 
-- Where did the group's laughter shift from releasing tension to defending against the material?
-- Which step in my hierarchy turned out to be too steep, and what did I drop back to?
-- What does the group treat as its "live bird in a cage"?
+- ==Where did the group's laughter shift from releasing tension to defending against the material?==
+- ==Which step in my hierarchy turned out to be too steep, and what did I drop back to?==
+- ==What does the group treat as its "live bird in a cage"?==
 
 ## Source
 

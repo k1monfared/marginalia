@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You need a two-hander where status contradiction becomes physical. The high-status agent interviews the destitute applicant, promising fame and fortune, then rips out each page the INSTANT it's written, screws it tight and hurls it with a cry of rage, all while believing himself kind and generous. The applicant needs the job so badly he converts every hit.
+==You need a two-hander where status contradiction becomes physical.== The high-status agent interviews the destitute applicant, promising fame and fortune, then rips out each page the INSTANT it's written, screws it tight and hurls it with a cry of rage, all while believing himself kind and generous. The applicant needs the job so badly he converts every hit.
 
 ## The move
 
@@ -37,7 +37,7 @@ Hits get ignored, then converted into interactions ('Ow! I'm sorry? You threw pa
 
 ## Probe before & after
 
-Before: preload plenty of tight-screwed balls, and check the applicant can play genuine need, since polite indifference starves the scene.
+Before: preload plenty of tight-screwed balls, and check the applicant can play genuine need, ==since polite indifference starves the scene.==
 
 After: were intervals truly unpredictable? What conversions did the victim find, and did any hit go unanswered?
 
@@ -47,9 +47,9 @@ Soft throws, regular rhythm, and an applicant insufficiently desperate: the comi
 
 ## Reflection prompts
 
-- Which hit produced your best conversion?
-- What did absorbing abuse for the job cost your character's dignity?
-- How long could you keep the agent kind in his own mind?
+- ==Which hit produced your best conversion?==
+- ==What did absorbing abuse for the job cost your character's dignity?==
+- ==How long could you keep the agent kind in his own mind?==
 
 ## Source
 

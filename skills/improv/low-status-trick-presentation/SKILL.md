@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your performers rely on the quality of their material and ignore how it's offered, or chase bigger tricks to buy approval. Strip content down to the word 'Trick' and build the low-status frame around it: bows, eager small steps, drum-roll, making them wait out of care rather than dominance. Any trick passes as long as the build-up is well done.
+==Your performers rely on the quality of their material and ignore how it's offered, or chase bigger tricks to buy approval.== Strip content down to the word 'Trick' and build the low-status frame around it: bows, eager small steps, drum-roll, making them wait out of care rather than dominance. Any trick passes as long as the build-up is well done.
 
 ## The move
 
@@ -50,9 +50,9 @@ Screwed-up presentation that forces us to shout Bravo, and waiting as a power mo
 
 ## Reflection prompts
 
-- What did being seen by them feel like mid-bow?
-- Where does your own presentation collapse?
-- What would it take to love this audience openly?
+- ==What did being seen by them feel like mid-bow?==
+- ==Where does your own presentation collapse?==
+- ==What would it take to love this audience openly?==
 
 ## Source
 

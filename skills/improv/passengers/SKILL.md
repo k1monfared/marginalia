@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-A two-person status premise runs hot and predictable, both players locked in their transaction. Add a passenger with no stake in it, the woman the brother picked up in a bar while his high-status sister harangues him, who tries to remain uninvolved. Her neutrality complicates and stabilizes the fight, making the original transaction legible.
+==A two-person status premise runs hot and predictable, both players locked in their transaction.== Add a passenger with no stake in it, the woman the brother picked up in a bar while his high-status sister harangues him, who tries to remain uninvolved. Her neutrality complicates and stabilizes the fight, ==making the original transaction legible.==
 
 ## The move
 
@@ -27,23 +27,23 @@ A two-person status premise runs hot and predictable, both players locked in the
 
 ## Signal it landed
 
-The passenger visibly works at remaining uninvolved while the original two keep transacting across her: glances slide over, alliances are attempted and declined. The war continues underneath without swallowing her.
+The passenger visibly works at remaining uninvolved while the original two keep transacting across her: ==glances slide over, alliances are attempted and declined.== ==The war continues underneath without swallowing her.==
 
 ## Probe before & after
 
-Before: ask the passenger where they will put their eyes and body when the fight starts, since uninvolved is a physical task, not an intention.
+Before: ==ask the passenger where they will put their eyes and body when the fight starts, since uninvolved is a physical task, not an intention.==
 
-After: how long did neutrality survive, and what pulled hardest at it? Did the sister-brother transaction stay legible through the third person?
+After: ==how long did neutrality survive, and what pulled hardest at it? Did the sister-brother transaction stay legible through the third person?==
 
 ## Failure mode this prevents
 
-The passenger joining instantly, which converts a triangle back into a two-hander and wastes the pressure that neutrality puts on the warring pair.
+==The passenger joining instantly, which converts a triangle back into a two-hander and wastes the pressure that neutrality puts on the warring pair.==
 
 ## Reflection prompts
 
-- What did staying out of it cost you physically?
-- Which combatant tried harder to recruit you?
-- What did you learn watching a war you weren't in?
+- ==What did staying out of it cost you physically?==
+- ==Which combatant tried harder to recruit you?==
+- ==What did you learn watching a war you weren't in?==
 
 ## Source
 

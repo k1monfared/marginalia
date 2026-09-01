@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Presenters freeze because a mistake feels catastrophic rather than ordinary. This family trains the reaction instead of the prevention: how you respond when something goes wrong teaches the audience how to feel about it.
+==Presenters freeze because a mistake feels catastrophic rather than ordinary. This family trains the reaction instead of the prevention:== how you respond when something goes wrong teaches the audience how to feel about it.
 
 ## The move
 
@@ -31,19 +31,19 @@ The projector fails, the presenter laughs it off, and the room relaxes instead o
 
 ## Probe before & after
 
-Before: name your recovery move in advance for the moment something goes wrong in front of people.
+Before: ==name your recovery move in advance for the moment something goes wrong in front of people.==
 
-After: when the stumble came, did you laugh it off or punish yourself, and which did the audience mirror?
+After: ==when the stumble came, did you laugh it off or punish yourself, and which did the audience mirror?==
 
 ## Failure mode this prevents
 
-Self-punishment after a public mistake. It tenses the audience and confirms that failure is dangerous; laughing it off lets everyone, presenter included, keep going.
+Self-punishment after a public mistake. It tenses the audience ==and confirms that failure is dangerous; laughing it off lets everyone, presenter included, keep going.==
 
 ## Reflection prompts
 
-- What is your current reflex when technology or memory fails mid-talk?
-- Recall a speaker who flubbed gracefully: what exactly did they do?
-- Which game in the family gives you the safest place to rehearse that reflex?
+- ==What is your current reflex when technology or memory fails mid-talk?==
+- ==Recall a speaker who flubbed gracefully: what exactly did they do?==
+- ==Which game in the family gives you the safest place to rehearse that reflex?==
 
 ## Source
 

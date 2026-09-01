@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students play status to their partner but forget the room entirely, so every office looks like nobody's. Use this skeleton twice over: Smith high meeting enormous resistance, then Smith low, while the complication holds throughout. Status is played to anything, objects as well as people: a king may play low to a subject, but not to his palace.
+==Your students play status to their partner but forget the room entirely, so every office looks like nobody's.== Use this skeleton twice over: Smith high meeting enormous resistance, then Smith low, while the complication holds throughout. Status is played to anything, objects as well as people: a king may play low to a subject, but not to his palace.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your students play status to their partner but forget the room entirely, so ever
 
 ## Signal it landed
 
-Ownership reads from the back row without a word about it: Smith grips against Sir but shrinks toward the door, Sir dismisses Smith yet moves through the room answering telephones. Get the space wrong and the class sees instantly whose office it appears to be.
+==Ownership reads from the back row without a word about it: Smith grips against Sir but shrinks toward the door, Sir dismisses Smith yet moves through the room answering telephones.== Get the space wrong and the class sees instantly whose office it appears to be.
 
 ## Probe before & after
 
-Before: ask whether both players understand that the space transaction runs opposite to the person transaction here, since confusing them collapses the whole scene into ordinary quarrel.
+Before: ==ask whether both players understand that the space transaction runs opposite to the person transaction here, since confusing them collapses the whole scene into ordinary quarrel.==
 
-After: ask who the room belonged to at each moment, and replay any stretch where Sir looked like an intruder in his own office. Coach him to move about, answer the telephone, walk over to the window.
+After: ==ask who the room belonged to at each moment, and replay any stretch where Sir looked like an intruder in his own office.== Coach him to move about, answer the telephone, walk over to the window.
 
 ## Failure mode this prevents
 
-Playing status only to faces while the body treats all space as shared. The two-track rule (person versus space) exposes how much rank is actually broadcast by furniture-level behaviour.
+==Playing status only to faces while the body treats all space as shared. The two-track rule (person versus space) exposes how much rank is actually broadcast by furniture-level behaviour.==
 
 ## Reflection prompts
 
-- What did you play differently to Sir than to his room?
-- Whose office did the set look like, and when?
-- Where in real rooms do you already do this?
+- ==What did you play differently to Sir than to his room?==
+- ==Whose office did the set look like, and when?==
+- ==Where in real rooms do you already do this?==
 
 ## Source
 

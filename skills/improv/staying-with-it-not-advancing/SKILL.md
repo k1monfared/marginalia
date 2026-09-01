@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your performers dodge hard activities by escaping into easier new ones, or hunt ahead for ideas while their hands idle. Hold them to the exact activity at the moment of command ('Wait! What are you doing at this exact moment?') and make it more interesting: the boiled egg that taps back, the worm in the tin. Silent-movie chains then present themselves without being sought.
+==Your performers dodge hard activities by escaping into easier new ones, or hunt ahead for ideas while their hands idle.== Hold them to the exact activity at the moment of command ('Wait! What are you doing at this exact moment?') and make it more interesting: the boiled egg that taps back, the worm in the tin. Silent-movie chains then present themselves without being sought.
 
 ## The move
 
@@ -38,7 +38,7 @@ Elaboration deepens the actual action instead of replacing it: the magnifying gl
 
 ## Probe before & after
 
-Before: define the action broadly enough to breathe (brushing hair includes giants) but not so broadly it dissolves into anything.
+Before: define the action ==broadly enough to breathe (brushing hair includes giants) but not so broadly it dissolves into anything.==
 
 After: when the coach asked 'What are you doing at this exact moment?', could you answer without renaming the task?
 
@@ -48,9 +48,9 @@ Evasion disguised as development: feeding a dog becomes shouting for a runaway d
 
 ## Reflection prompts
 
-- Which evasion did the coach catch you in?
-- What appeared once you stopped looking for it?
-- How long could you hold us inside one small action?
+- ==Which evasion did the coach catch you in?==
+- ==What appeared once you stopped looking for it?==
+- ==How long could you hold us inside one small action?==
 
 ## Source
 

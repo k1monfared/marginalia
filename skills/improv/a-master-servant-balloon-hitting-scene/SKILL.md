@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-You are drilling master-servant balloon scenes and the violence has gone dead: either the master never truly endangers the servant, or he flails continuously with no build and no remorse. You want the threat of violence alive so the scene stays charged, and both players held to the present moment, watching the balloon instead of planning ahead.
+==You are drilling master-servant balloon scenes and the violence has gone dead: either the master never truly endangers the servant, or he flails continuously with no build and no remorse.== You want the threat of violence alive so the scene stays charged, and both players held to the present moment, ==watching the balloon instead of planning ahead.==
 
 ## The move
 
@@ -32,17 +32,17 @@ You are drilling master-servant balloon scenes and the violence has gone dead: e
 
 ## Signal it landed
 
-The balloon reads as a third character with moods of its own: it trembles, vibrates, and takes little swipes while the master visibly restrains it, and both players plus the audience keep watching it. Each blow arrives after a build and lands with noise on both sides, players roaring or shrieking when hitting or being hit. The remorse-reassurance-new-rage cycle keeps turning, and neither player drifts off into planning because something is always at stake.
+==The balloon reads as a third character with moods of its own:== it trembles, vibrates, and takes little swipes while the master visibly restrains it, ==and both players plus the audience keep watching it.== ==Each blow arrives after a build and lands with noise on both sides,== players roaring or shrieking when hitting or being hit. The remorse-reassurance-new-rage cycle keeps turning, ==and neither player drifts off into planning because something is always at stake.==
 
 ## Probe before & after
 
-Before: ask "can the master let the balloon have feelings of its own, and can the servant stay inside its reach instead of retreating to safety?" If the balloon is just a prop in the master's hand, the threat has not been born yet.
+Before: ask =="can the master let the balloon have feelings of its own, and can the servant stay inside its reach instead of retreating to safety?"== ==If the balloon is just a prop in the master's hand, the threat has not been born yet.==
 
-After: ask "did every hit arrive after a build, and did the remorse cycle restart on its own?" If the hits came metronomically or the remorse never came, the scene was charged but not alive.
+After: ask =="did every hit arrive after a build, and did the remorse cycle restart on its own?"== ==If the hits came metronomically or the remorse never came, the scene was charged but not alive.==
 
 ## Failure mode this prevents
 
-Dead stage violence: masters who either never endanger the servant or strike without build, remorse, or consequence, and players who slip out of the scene into planning ahead because nothing is at stake. The exercise exists to keep the threat alive even when the master always restrains it, since the threat is what holds both players to the present moment.
+==Dead stage violence: masters who either never endanger the servant or strike without build, remorse, or consequence, and players who slip out of the scene into planning ahead because nothing is at stake.== The exercise exists to keep the threat alive even when the master always restrains it, since the threat is what holds both players to the present moment.
 
 ## Worked micro-example
 
@@ -50,9 +50,9 @@ Sir calls 'Perkins!', Perkins answers 'Sir?', and Sir demands 'Didn't I forbid y
 
 ## Reflection prompts
 
-- What gave the balloon its life in your scene, and when did it die?
-- What did the remorse cycles do to the master's status?
-- Where did you catch yourself planning instead of watching the balloon?
+- ==What gave the balloon its life in your scene, and when did it die?==
+- ==What did the remorse cycles do to the master's status?==
+- ==Where did you catch yourself planning instead of watching the balloon?==
 
 ## Source
 

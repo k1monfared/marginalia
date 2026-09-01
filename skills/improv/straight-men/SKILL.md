@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Everyone on your stage wants to be funny, so nobody is. Straight Men builds the neglected complementary skill: the long-suffering parental foil who makes the pesky child-comic possible, Bert to Ernie, Margaret Dupont to Groucho Marx. For compulsive gaggers the remedy is direct, a Velcroed 'S' badge, public seriousness, and the gag-police dragging away anyone who jokes.
+==Everyone on your stage wants to be funny, so nobody is.== Straight Men builds the neglected complementary skill: the long-suffering parental foil who makes the pesky child-comic possible, Bert to Ernie, Margaret Dupont to Groucho Marx. ==For compulsive gaggers the remedy is direct,== a Velcroed 'S' badge, public seriousness, and the gag-police dragging away anyone who jokes.
 
 ## The move
 
@@ -31,23 +31,23 @@ Everyone on your stage wants to be funny, so nobody is. Straight Men builds the 
 
 ## Signal it landed
 
-Contrast becomes visible: Mike Winters' immaculate suit against Bernie's sack-of-potatoes Teddy-boy outfit drew howls before either spoke, and the badged improviser's refusal to gag makes the comics around them funnier rather than duller. The audience understands the deal being offered, this player is serious and will be arrested for wit.
+==Contrast becomes visible:== Mike Winters' immaculate suit against Bernie's sack-of-potatoes Teddy-boy outfit drew howls before either spoke, ==and the badged improviser's refusal to gag makes the comics around them funnier rather than duller==. ==The audience understands the deal being offered, this player is serious and will be arrested for wit.==
 
 ## Probe before & after
 
-Before: ask "can I hold the serious role while my partner is ridiculous, and let their comedy land on me?" The straight man's skill is receiving, not deflecting.
+Before: ask =="can I hold the serious role while my partner is ridiculous, and let their comedy land on me?"== ==The straight man's skill is receiving, not deflecting.==
 
-After: ask "who was funnier, and did the straightness cause it?" If the badge-wearer sneaked a gag, the mechanism short-circuited.
+After: ask =="who was funnier, and did the straightness cause it?"== ==If the badge-wearer sneaked a gag, the mechanism short-circuited.==
 
 ## Failure mode this prevents
 
-Compulsive gagging: competing for laughs until the scene holds two comics and no floor beneath the jokes. Public improvisation has very few straight men because the role looks like losing, when it is what lets anyone win.
+==Compulsive gagging: competing for laughs until the scene holds two comics and no floor beneath the jokes.== Public improvisation has very few straight men ==because the role looks like losing, when it is what lets anyone win==.
 
 ## Reflection prompts
 
-- What did the comic get from your seriousness that they could not get alone?
-- How did it feel to let someone else be funny at your expense?
-- Where do you grab for laughs that want a foil instead?
+- ==What did the comic get from your seriousness that they could not get alone?==
+- ==How did it feel to let someone else be funny at your expense?==
+- ==Where do you grab for laughs that want a foil instead?==
 
 ## Source
 

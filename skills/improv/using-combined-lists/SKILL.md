@@ -15,7 +15,9 @@ related:
 
 ## When to reach for this
 
-Single-purpose characters read flat next to real people, who revise opinions mid-handshake. Assign each player two lists aimed at different partners (Liz gives Brian a bad time AND plays a To-Seduce list at Charlie), then practise the advanced form: start on one list and dissolve gradually into the second as the scene proceeds.
+
+==Single-purpose characters read flat next to real people, who revise opinions mid-handshake.== Assign each player two lists aimed at different partners (Liz gives Brian a bad time AND plays a To-Seduce list at Charlie), then practise the advanced form: start on one list and dissolve gradually into the second as the scene proceeds.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ Single-purpose characters read flat next to real people, who revise opinions mid
 
 ## Signal it landed
 
-Different behaviours address different partners within the same breath-space without bleeding together, and in the advanced form the dissolve arrives as imperceptibly as it does when you revise your opinion of someone you've just met.
+
+==Different behaviours address different partners within the same breath-space without bleeding together, and in the advanced form the dissolve arrives as imperceptibly as it does when you revise your opinion of someone you've just met.==
+
 
 ## Probe before & after
 
-Before: check proficiency first, since this needs single-list control before doubling.
 
-After: could observers tell which list each address belonged to? Where did your dissolve begin, and did anyone see the seam?
+==Before: check proficiency first, since this needs single-list control before doubling.==
+
+==After: could observers tell which list each address belonged to?==
+
+==Where did your dissolve begin, and did anyone see the seam?==
+
 
 ## Failure mode this prevents
 
-List bleed, the same behavior leaking toward the wrong partner, and forced pairings: any list pairing that can coexist works, not all pairs do.
+
+==List bleed, the same behavior leaking toward the wrong partner, and forced pairings: any list pairing that can coexist works, not all pairs do.==
+
 
 ## Reflection prompts
 
-- Which of your two lists kept trying to take over?
-- What did switching partners mid-scene do to your attention?
-- Where did you catch yourself dissolving without deciding?
+
+- ==Which of your two lists kept trying to take over?==
+- ==What did switching partners mid-scene do to your attention?==
+- ==Where did you catch yourself dissolving without deciding?==
+
 
 ## Source
 

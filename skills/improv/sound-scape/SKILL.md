@@ -29,23 +29,23 @@ Your scenes are under-scored: mimed objects open silently, entrances lack doors,
 
 ## Signal it landed
 
-Every mimed object acquires weight and material: the door creaks and slams, the huge tin wrenches open with the whine of a huge hungry animal inside, and the patting sounds resolve into "Did you have fun today, darling?" answered by a huge dubbed "Yes, I chased the postman!". Sounds get accepted physically by the players, placed into the environment, and timed tight enough to support and extend the action rather than smother it.
+==Every mimed object acquires weight and material:== the door creaks and slams, the huge tin wrenches open with the whine of a huge hungry animal inside, and the patting sounds resolve into "Did you have fun today, darling?" answered by a huge dubbed "Yes, I chased the postman!". Sounds get accepted physically by the players, placed into the environment, ==and timed tight enough to support and extend the action rather than smother it==.
 
 ## Probe before & after
 
-Before: ask "what noise-makers have we collected, and who is listening closely enough to dub the action beat by beat?" Collect them, since the whole craft began with tin-cans.
+Before: ask =="what noise-makers have we collected, and who is listening closely enough to dub the action beat by beat?"== Collect them, since the whole craft began with tin-cans.
 
-After: ask "did the sounds support and extend this action, or merely decorate it?" A soundscape that could play over any scene is not listening to this one.
+After: ask =="did the sounds support and extend this action, or merely decorate it?"== ==A soundscape that could play over any scene is not listening to this one.==
 
 ## Failure mode this prevents
 
-Sound as wallpaper: effects timed to nothing, generic creaks over specific mimes, or a dubber performing clever noises instead of following the players. The craft is attention first, noise second.
+==Sound as wallpaper: effects timed to nothing, generic creaks over specific mimes, or a dubber performing clever noises instead of following the players.== ==The craft is attention first, noise second.==
 
 ## Reflection prompts
 
-- Which sound most changed what the scene meant?
-- How did the onstage players accept your noises physically?
-- What does the action you are watching actually sound like?
+- ==Which sound most changed what the scene meant?==
+- ==How did the onstage players accept your noises physically?==
+- ==What does the action you are watching actually sound like?==
 
 ## Source
 

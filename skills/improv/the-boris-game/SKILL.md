@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-Your students dodge hard questions in scenes, hedging instead of confessing. Introduce this packaging of Verbal Chase as advanced, which puts students on their mettle and absolves screw-ups in advance, arm the interrogator with a two-foot airship balloon for the training-wheels phase, and let victims discover that incriminating themselves spares them abuse. Yelling and writhing in pain makes it easier to spew ideas from the unconscious.
+==Your students dodge hard questions in scenes, hedging instead of confessing.== ==Introduce this packaging of Verbal Chase as advanced, which puts students on their mettle and absolves screw-ups in advance, arm the interrogator with a two-foot airship balloon for the training-wheels phase, and let victims discover that incriminating themselves spares them abuse.== Yelling and writhing in pain makes it easier to spew ideas from the unconscious.
 
 ## The move
 
@@ -41,9 +41,9 @@ Victims confess wildly to dodge torments, I threw them into the ticket-seller's 
 
 ## Probe before & after
 
-Before: ask "will your victims believe Boris enough to fear him?" He must terrify enough that victims admit absolutely anything.
+==Before: ask "will your victims believe Boris enough to fear him?"== He must terrify enough that victims admit absolutely anything.
 
-After: ask "who chose the torments, interrogator or victim?" Weak interrogators direct every nose-pull and steal the victim's choices.
+==After: ask "who chose the torments, interrogator or victim?"== ==Weak interrogators direct every nose-pull and steal the victim's choices.==
 
 ## Failure mode this prevents
 
@@ -51,9 +51,9 @@ Sidetracking, cancelling, and gagging under interrogation pressure, all rejected
 
 ## Reflection prompts
 
-- What did confessing cost you, and what did it purchase?
-- Where were you tracking Boris without being reminded?
-- Which of your answers was a dodge?
+- ==What did confessing cost you, and what did it purchase?==
+- ==Where were you tracking Boris without being reminded?==
+- ==Which of your answers was a dodge?==
 
 ## Source
 

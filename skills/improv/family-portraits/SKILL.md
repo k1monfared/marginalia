@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want a whole group building characters simultaneously, non-verbally, under gentle time pressure. A genre suggestion and a slow countdown from ten: arrange yourselves into a family portrait, freeze, and let the director guess who each of you is.
+==You want a whole group building characters simultaneously, non-verbally, under gentle time pressure.== A genre suggestion and a slow countdown from ten: arrange yourselves into a family portrait, freeze, and let the director guess who each of you is.
 
 ## The move
 
@@ -34,23 +34,23 @@ You want a whole group building characters simultaneously, non-verbally, under g
 
 ## Signal it landed
 
-The tableau reads as one family with distinct members, and the reveal shows characters beyond stereotype: the mobster family can contain a sweet little mother or a skinny mathematician brother outside the business, found by observing and complementing others rather than grabbing the obvious role.
+The tableau reads as one family with distinct members, and the reveal shows characters beyond stereotype: the mobster family can contain a sweet little mother or a skinny mathematician brother outside the business, found by observing and complementing others ==rather than grabbing the obvious role.==
 
 ## Probe before & after
 
-Before: look at each other during the countdown; your character is partly defined by everyone else's choices.
+Before: look at each other during the countdown; ==your character is partly defined by everyone else's choices.==
 
-After: did the director's guesses come close, and did anyone surprise the group by contrasting rather than matching?
+After: ==did the director's guesses come close, and did anyone surprise the group by contrasting rather than matching?==
 
 ## Failure mode this prevents
 
-Everyone reaching for the stereotype their suggestion names, which packs the portrait with identical gangsters. Contrast and complement produce believable families.
+Everyone reaching for the stereotype their suggestion names, ==which packs the portrait with identical gangsters.== Contrast and complement produce believable families.
 
 ## Reflection prompts
 
-- What did you take from someone else's pose?
-- Which character in your portrait was least stereotypical, and how did it emerge?
-- How did silent negotiation feel compared with talking it through?
+- ==What did you take from someone else's pose?==
+- ==Which character in your portrait was least stereotypical, and how did it emerge?==
+- ==How did silent negotiation feel compared with talking it through?==
 
 ## Source
 

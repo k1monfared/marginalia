@@ -17,7 +17,9 @@ related:
 
 ## When to reach for this
 
-Your players have the threes Making Faces layout down and need a harder integration: a real scenario running on top of the secret face game. Three players hold a pecking order, under-servant, servant, master, and play robbing a bank or arriving at the beach for a picnic while faces flicker unseen underneath. The clown trio learns to behave as one organism under narrative load.
+
+==Your players have the threes Making Faces layout down and need a harder integration: a real scenario running on top of the secret face game.== ==Three players hold a pecking order, under-servant, servant, master, and play robbing a bank or arriving at the beach for a picnic while faces flicker unseen underneath.== ==The clown trio learns to behave as one organism under narrative load.==
+
 
 ## The move
 
@@ -32,23 +34,31 @@ Your players have the threes Making Faces layout down and need a harder integrat
 
 ## Signal it landed
 
-The scenario proceeds believably while face-making continues underneath, and the trio reads as a single organism, which is why the source asks members of a clown pecking order to stay close together visually. Nobody drops one layer to serve the other.
+
+==The scenario proceeds believably while face-making continues underneath, and the trio reads as a single organism, which is why the source asks members of a clown pecking order to stay close together visually.== ==Nobody drops one layer to serve the other.==
+
 
 ## Probe before & after
 
-Before: ask "can each layer survive five minutes on its own?" Faces alone, then scenario alone.
 
-After: ask "when did the layers collapse into each other?" The first collapse is usually the scenario dying into mugging.
+==Before: ask "can each layer survive five minutes on its own?" Faces alone, then scenario alone.==
+
+==After: ask "when did the layers collapse into each other?" The first collapse is usually the scenario dying into mugging.==
+
 
 ## Failure mode this prevents
 
-Layer collapse under pressure: abandoning the story to show off faces, or abandoning the faces to act sincerely, instead of holding both at once.
+
+==Layer collapse under pressure: abandoning the story to show off faces, or abandoning the faces to act sincerely, instead of holding both at once.==
+
 
 ## Reflection prompts
 
-- Which layer did you sacrifice first when the scene got busy?
-- Could an observer see you three as one animal?
-- What did the status ladder do to your face-making?
+
+- ==Which layer did you sacrifice first when the scene got busy?==
+- ==Could an observer see you three as one animal?==
+- ==What did the status ladder do to your face-making?==
+
 
 ## Source
 

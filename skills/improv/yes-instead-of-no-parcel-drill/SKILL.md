@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Your cautious beginner answers every offer with a shield. "Did you bring the parcel?" "No." Nothing has arrived yet and the scene is already dead. You can see that the rejection is reflex, not choice, and you want to show him that saying yes costs no more talent than saying no while looking infinitely more gifted.
+==Your cautious beginner answers every offer with a shield.== "Did you bring the parcel?" "No." ==Nothing has arrived yet and the scene is already dead.== You can see that the rejection is reflex, not choice, and you want to show him that saying yes costs no more talent than saying no while looking infinitely more gifted.
 
 ## The move
 
@@ -32,13 +32,13 @@ Your cautious beginner answers every offer with a shield. "Did you bring the par
 
 ## Signal it landed
 
-The yes answers start arriving before the retraining prompt. The parcel grows contents, history, and obligations, and an audience watching both rounds picks the yes-sayer as the talented one, which you point out aloud.
+==The yes answers start arriving before the retraining prompt.== The parcel grows contents, history, and obligations, and an audience watching both rounds picks the yes-sayer as the talented one, which you point out aloud.
 
 ## Probe before & after
 
-Before: ask "when you hear an offer, what does your mouth want to do before you have decided anything?" Locating the reflex is the setup.
+==Before: ask "when you hear an offer, what does your mouth want to do before you have decided anything?"== ==Locating the reflex is the setup.==
 
-After: ask "which round would you rather watch?" and have the class say why. The comparison between the two rounds is the lesson.
+==After: ask "which round would you rather watch?" and have the class say why.== ==The comparison between the two rounds is the lesson.==
 
 ## Failure mode this prevents
 
@@ -50,9 +50,9 @@ The retrained round: "Did the parcel arrive?" "Yes, shall I open it? There seems
 
 ## Reflection prompts
 
-- What did my first no feel like in my body?
-- What did the yes round give the scene that the no round couldn't?
-- Where else in my playing does the shield come up before the choice?
+- ==What did my first no feel like in my body?==
+- ==What did the yes round give the scene that the no round couldn't?==
+- ==Where else in my playing does the shield come up before the choice?==
 
 ## Source
 

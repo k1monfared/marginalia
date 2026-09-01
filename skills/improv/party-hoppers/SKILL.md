@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Characters die when their context disappears. Build characters inside themed breakout rooms, then randomize the rooms: mythological figures land among teenage stereotypes and must invent a plausible scenario uniting everybody.
+
+==Characters die when their context disappears.== ==Build characters inside themed breakout rooms, then randomize the rooms: mythological figures land among teenage stereotypes and must invent a plausible scenario uniting everybody.==
+
 
 ## The move
 
@@ -28,23 +30,31 @@ Characters die when their context disappears. Build characters inside themed bre
 
 ## Signal it landed
 
-Characters persist across contexts: each mixed group finds a scenario where all these personalities plausibly coexist, and justification of unlikely combinations becomes the shared craft.
+
+==Characters persist across contexts: each mixed group finds a scenario where all these personalities plausibly coexist, and justification of unlikely combinations becomes the shared craft.==
+
 
 ## Probe before & after
 
-Before: build your character deeply enough in the themed room to survive transplantation.
 
-After: did your character stay recognizable in the mixed room, and what scenario absorbed everyone?
+==Before: build your character deeply enough in the themed room to survive transplantation.==
+
+==After: did your character stay recognizable in the mixed room, and what scenario absorbed everyone?==
+
 
 ## Failure mode this prevents
 
-Abandoning your established character the moment the mix feels awkward, which wastes the persistence the exercise trains.
+
+==Abandoning your established character the moment the mix feels awkward, which wastes the persistence the exercise trains.==
+
 
 ## Reflection prompts
 
-- Which trait of your character proved most portable?
-- What scenario finally united your impossible roommates?
-- What does persistence across contexts require of a character?
+
+- ==Which trait of your character proved most portable?==
+- ==What scenario finally united your impossible roommates?==
+- ==What does persistence across contexts require of a character?==
+
 
 ## Source
 

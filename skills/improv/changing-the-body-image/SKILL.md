@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Actors hunt character in psychology and keep finding themselves. Change the body instead: a mouth as small as possible while speaking loudly becomes a tyrant, a silver ball radiating light in the chest becomes Siegfried. Pick one physical trigger, sustain it while moving and speaking, and character arrives from outside-in without anyone asking who the person is.
+==Actors hunt character in psychology and keep finding themselves.== Change the body instead: a mouth as small as possible while speaking loudly becomes a tyrant, a silver ball radiating light in the chest becomes Siegfried. Pick one physical trigger, sustain it while moving and speaking, and ==character arrives from outside-in without anyone asking who the person is.==
 
 ## The move
 
@@ -39,19 +39,19 @@ The trigger holds through movement and speech and produces a stranger: the small
 
 ## Probe before & after
 
-Before: pick one trigger only and test it silent, moving, before adding any words.
+Before: ==pick one trigger only and test it silent, moving, before adding any words.==
 
-After: could onlookers name the paired qualities? Did your voice change without your instructing it?
+After: could onlookers name the paired qualities? ==Did your voice change without your instructing it?==
 
 ## Failure mode this prevents
 
-Dropping the trigger the moment dialogue demands attention, reverting to habitual body use within seconds: character built this way only exists while the body image is sustained.
+==Dropping the trigger the moment dialogue demands attention, reverting to habitual body use within seconds: character built this way only exists while the body image is sustained.==
 
 ## Reflection prompts
 
-- Which trigger survived speech longest?
-- What did the stranger in the mirror want?
-- Where did you feel the transformation start?
+- ==Which trigger survived speech longest?==
+- ==What did the stranger in the mirror want?==
+- ==Where did you feel the transformation start?==
 
 ## Source
 

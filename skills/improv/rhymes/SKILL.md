@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Players plan ahead and their scenes go stale. Rhyming lines cannot be pre-planned: the constraint forces each line to make sense within the scene while its ending surrenders control of the next.
+==Players plan ahead and their scenes go stale. Rhyming lines cannot be pre-planned: the constraint forces each line to make sense within the scene while its ending surrenders control of the next.==
 
 ## The move
 
@@ -27,23 +27,23 @@ Players plan ahead and their scenes go stale. Rhyming lines cannot be pre-planne
 
 ## Signal it landed
 
-Lines stay meaningful inside the scene while the rhyme families turn over; large groups fix a speaking order so the constraint stays fair.
+Lines stay meaningful inside the scene while the rhyme families turn over; large groups fix a speaking order ==so the constraint stays fair.==
 
 ## Probe before & after
 
 Before: choose same-end-word lock or free rotation between rhyme families.
 
-After: did every rhyming line still make sense in the scene? Sense plus constraint is the skill; either alone is easy.
+After: did every rhyming line still make sense in the scene? ==Sense plus constraint is the skill; either alone is easy.==
 
 ## Failure mode this prevents
 
-Sacrificing scene sense to land a rhyme, or abandoning the rhyme when it gets hard. Both dodge the training.
+Sacrificing scene sense to land a rhyme, or abandoning the rhyme when it gets hard. ==Both dodge the training.==
 
 ## Reflection prompts
 
-- Which rhyme arrived before its sentence, and how did you build backwards from it?
-- What did the constraint do to your planning instinct?
-- Where have you felt that surrender-the-ending effect elsewhere?
+- ==Which rhyme arrived before its sentence, and how did you build backwards from it?==
+- ==What did the constraint do to your planning instinct?==
+- ==Where have you felt that surrender-the-ending effect elsewhere?==
 
 ## Source
 

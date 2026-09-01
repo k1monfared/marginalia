@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your students have felt small status gaps and now need the extremes, both to extend their range and to learn how much attention a servant must pay to survive. The finger snap makes the master's irritation lethal and instantaneous, so servants start reading him with total alertness, which is exactly the skill the game exists to build.
+
+==Your students have felt small status gaps and now need the extremes, both to extend their range and to learn how much attention a servant must pay to survive.== ==The finger snap makes the master's irritation lethal and instantaneous, so servants start reading him with total alertness, which is exactly the skill the game exists to build.==
+
 
 ## The move
 
@@ -31,23 +33,33 @@ Your students have felt small status gaps and now need the extremes, both to ext
 
 ## Signal it landed
 
+
 Servants survive seconds at first and minutes soon, and masters begin to feel pampered. Servants usually think the master harsh, audiences are amazed they survive so long.
+
 
 ## Probe before & after
 
-Before: ask whether the master is willing to kill on whim (the coach will call Kill him! until the impulse is his own), and whether servants accept dying as content rather than failure.
 
-After: ask the three-lifers what they changed after the first snap and what they kept repeating anyway. The lesson lands when a servant hears "Do something different, he's about to kill you again!" and still does exactly the same thing.
+==Before: ask whether the master is willing to kill on whim (the coach will call Kill him! until the impulse is his own), and whether servants accept dying as content rather than failure.==
+
+==After: ask the three-lifers what they changed after the first snap and what they kept repeating anyway.==
+
+==The lesson lands when a servant hears "Do something different, he's about to kill you again!" and still does exactly the same thing.==
+
 
 ## Failure mode this prevents
 
-Playing low without attention: servants who perform servility at nobody in particular. A lethal master converts vague posture into precise, moment-to-moment reading of one dangerous person.
+
+==Playing low without attention: servants who perform servility at nobody in particular.== ==A lethal master converts vague posture into precise, moment-to-moment reading of one dangerous person.==
+
 
 ## Reflection prompts
 
-- What got you killed, and had you noticed yourself doing it?
-- What did you do differently on your second life?
-- What did the room feel like from behind the master's eyes?
+
+- ==What got you killed, and had you noticed yourself doing it?==
+- ==What did you do differently on your second life?==
+- ==What did the room feel like from behind the master's eyes?==
+
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-A group can play high or low to one partner but loses the thread when four or six people share the room. Secret ranks in a neutral setting force every player to calibrate deference upward and casual authority downward against everyone at once, independent of social role: here the janitor can dominate the CEO.
+==A group can play high or low to one partner but loses the thread when four or six people share the room.== Secret ranks in a neutral setting force every player to calibrate deference upward and casual authority downward against everyone at once, independent of social role: here the janitor can dominate the CEO.
 
 ## The move
 
@@ -41,17 +41,17 @@ Observers deduce the complete ranking from outside. The source is blunt: if the 
 
 Before: review the signal vocabularies: low means looking away when someone speaks, touching face or neck, incomplete gestures, rising inflection, reduced space; high means eye contact held past comfort, finished sentences, more space, lower pitch, slow deliberate movement.
 
-After: did observers reconstruct the true order, and can each player name the specific behavior that betrayed their rank?
+After: ==did observers reconstruct the true order, and can each player name the specific behavior that betrayed their rank?==
 
 ## Failure mode this prevents
 
-Generic nervousness or generic confidence that reads the same at every rank. Adjacent numbers demand graded specificity, which is the literacy this exercise builds.
+==Generic nervousness or generic confidence that reads the same at every rank. Adjacent numbers demand graded specificity, which is the literacy this exercise builds.==
 
 ## Reflection prompts
 
-- How many people were you tracking at once, and when did you lose someone?
-- Which of your own listed signals appeared without your deciding?
-- What did treating the whole room, not just a partner, change?
+- ==How many people were you tracking at once, and when did you lose someone?==
+- ==Which of your own listed signals appeared without your deciding?==
+- ==What did treating the whole room, not just a partner, change?==
 
 ## Source
 

@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-You want a group to see the status signals they normally transmit invisibly. Cards on foreheads make rank arbitrary and known to everyone but its holder, so eye contact patterns, physical space, and pacing of speech have to carry the whole transaction.
+==You want a group to see the status signals they normally transmit invisibly.== Cards on foreheads make rank arbitrary and known to everyone but its holder, so eye contact patterns, physical space, and pacing of speech have to carry the whole transaction.
 
 ## The move
 
@@ -39,23 +39,23 @@ You want a group to see the status signals they normally transmit invisibly. Car
 
 ## Signal it landed
 
-Players guess their own card better than chance, and the debrief can name exactly which behaviors gave it away. The source's observation: the social pressure of the game produces genuine status behavior, no conscious playing required.
+==Players guess their own card better than chance, and the debrief can name exactly which behaviors gave it away.== The source's observation: the social pressure of the game produces genuine status behavior, no conscious playing required.
 
 ## Probe before & after
 
-Before: check you can treat people strictly by card value rather than friendship, and that you are willing to be treated by yours.
+Before: ==check you can treat people strictly by card value rather than friendship, and that you are willing to be treated by yours.==
 
-After: did you guess your own card, and can you name the two behaviors that told you? If you cannot name them, the debrief is not done.
+After: ==did you guess your own card, and can you name the two behaviors that told you? If you cannot name them, the debrief is not done.==
 
 ## Failure mode this prevents
 
-Status hopping. Status in real interactions fluctuates moment to moment, and players who leap between ranks to liven things up destroy the legibility the reveal and debrief depend on.
+Status hopping. Status in real interactions fluctuates moment to moment, and ==players who leap between ranks to liven things up destroy the legibility the reveal and debrief depend on.==
 
 ## Reflection prompts
 
-- Which treatment stung, and what did that reveal about your own status comfort?
-- Whose signals were clearest, and what made them clear?
-- How did it feel to know everyone's rank but your own?
+- ==Which treatment stung, and what did that reveal about your own status comfort?==
+- ==Whose signals were clearest, and what made them clear?==
+- ==How did it feel to know everyone's rank but your own?==
 
 ## Source
 

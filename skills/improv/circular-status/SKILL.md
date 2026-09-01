@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your players can play high or low but only globally, one setting per scene, the way a thermostat has one temperature. Arrange a dominance loop (John above Ron above Terra above John) and each must hold two opposite orientations at once, dominant to one neighbor and submissive to the other. Scenes seldom get anywhere but the double orientation is the training.
+==Your players can play high or low but only globally, one setting per scene, the way a thermostat has one temperature.== Arrange a dominance loop (John above Ron above Terra above John) and each must hold two opposite orientations at once, dominant to one neighbor and submissive to the other. Scenes seldom get anywhere but the double orientation is the training.
 
 ## The move
 
@@ -29,23 +29,23 @@ Your players can play high or low but only globally, one setting per scene, the 
 
 ## Signal it landed
 
-Each player sustains both relationships simultaneously without flattening the circle into one shared level: Terra looks up to John while looking down on Ron in the same breath, and the neighbors feel the difference.
+Each player sustains both relationships simultaneously ==without flattening the circle into one shared level==: Terra looks up to John while looking down on Ron in the same breath, ==and the neighbors feel the difference.==
 
 ## Probe before & after
 
-Before: ask each player to name who dominates them and whom they dominate before the scene begins, so the orientation is set before words start.
+Before: ask each player to name who dominates them and whom they dominate before the scene begins, ==so the orientation is set before words start.==
 
-After: ask whether anyone slipped into a single average status, and what it felt like to switch between your two neighbors.
+After: ask ==whether anyone slipped into a single average status==, and what it felt like to switch between your two neighbors.
 
 ## Failure mode this prevents
 
-Status played as a personal constant instead of a transaction between specific people: the loop collapses when everyone drifts to the same middle setting.
+==Status played as a personal constant instead of a transaction between specific people: the loop collapses when everyone drifts to the same middle setting.==
 
 ## Reflection prompts
 
-- Could you feel the hinge inside yourself between the two relationships?
-- Which neighbor changed you more, the one above or the one below?
-- Where else in life are you mid-loop?
+- ==Could you feel the hinge inside yourself between the two relationships?==
+- ==Which neighbor changed you more, the one above or the one below?==
+- ==Where else in life are you mid-loop?==
 
 ## Source
 

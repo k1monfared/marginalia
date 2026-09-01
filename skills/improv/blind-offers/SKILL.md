@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes collapse because players make controlling offers, each trying to define the scene for the other. Blind Offers is the corrective discipline: withhold the definition ('You forgot this yesterday', never 'You left your hat here') and accept whatever your partner's response implies. Beginners and frightened improvisers grab controlling offers precisely when they should surrender them, so this needs deliberate practice.
+==Your scenes collapse because players make controlling offers,== each trying to define the scene for the other. ==Blind Offers is the corrective discipline:== withhold the definition ('You forgot this yesterday', never 'You left your hat here') and accept whatever your partner's response implies. Beginners and frightened improvisers grab controlling offers ==precisely when they should surrender them, so this needs deliberate practice==.
 
 ## The move
 
@@ -43,11 +43,11 @@ Definitions emerge that neither player planned: Sir accepts Perkins as a lab ass
 
 Before: ask "can I make an offer whose meaning I refuse to decide in advance, and receive my partner's without correcting it?" If you already know what your mimed object is, it is not blind.
 
-After: ask "did either of us seize the definition back?" Count the controlling offers: each one is a moment the scene belonged to one player instead of both.
+After: ask "did either of us seize the definition back?" ==Count the controlling offers: each one is a moment the scene belonged to one player instead of both.==
 
 ## Failure mode this prevents
 
-Controlling the scene through over-defined offers ('I've a present for you! It's for your birthday! It's a bottle of whisky! It's your favourite!'), which alienates the partner into furious blocking ("It's not my birthday! And I never drink alcohol! Who are you, anyway? How dare you burst in here!"). The habit underneath is planning: deciding the scene alone and drafting your partner's replies.
+Controlling the scene through over-defined offers ('I've a present for you! It's for your birthday! It's a bottle of whisky! It's your favourite!'), which alienates the partner into furious blocking ("It's not my birthday! And I never drink alcohol! Who are you, anyway? How dare you burst in here!"). ==The habit underneath is planning: deciding the scene alone and drafting your partner's replies.==
 
 ## Worked micro-example
 
@@ -55,9 +55,9 @@ Controlling the scene through over-defined offers ('I've a present for you! It's
 
 ## Reflection prompts
 
-- What was the last offer you made whose meaning you refused to fix?
-- When your partner defined you as something unexpected, what did acceptance cost?
-- Which felt stronger in the scene: knowing or discovering?
+- ==What was the last offer you made whose meaning you refused to fix?==
+- ==When your partner defined you as something unexpected, what did acceptance cost?==
+- ==Which felt stronger in the scene: knowing or discovering?==
 
 ## Source
 

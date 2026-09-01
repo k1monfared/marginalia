@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your committee produces suggestions but ignores what they promise: drums are mentioned and never arrive, safari is named and delivers nothing. Break in after a few offers and ask the spectators what they now expect, lions, nature photography, a lost tribe ruled by She-Who-Must-Be-Obeyed, then hand those expectations back as the committee's material. The story stays inside the circle of probability instead of flailing outside it.
+==Your committee produces suggestions but ignores what they promise: drums are mentioned and never arrive, safari is named and delivers nothing.== ==Break in after a few offers and ask the spectators what they now expect, lions, nature photography, a lost tribe ruled by She-Who-Must-Be-Obeyed, then hand those expectations back as the committee's material.== The story stays inside the circle of probability instead of flailing outside it.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your committee produces suggestions but ignores what they promise: drums are men
 
 ## Signal it landed
 
-Suggestions start meeting the expectations the story itself created: drums lead somewhere drum-shaped, the safari delivers encounters the spectators predicted in advance. Committee and audience begin finishing each other's patterns, the source's mark of them becoming one organism.
+==Suggestions start meeting the expectations the story itself created: drums lead somewhere drum-shaped, the safari delivers encounters the spectators predicted in advance.== ==Committee and audience begin finishing each other's patterns, the source's mark of them becoming one organism.==
 
 ## Probe before & after
 
-Before: ask "does the committee know what its last three suggestions promised?"
+==Before: ask "does the committee know what its last three suggestions promised?"==
 
-After: ask "were the spectators' stated expectations delivered or shelved?" Shelving is the failure the interruption exists to expose.
+==After: ask "were the spectators' stated expectations delivered or shelved?"== ==Shelving is the failure the interruption exists to expose.==
 
 ## Failure mode this prevents
 
-Broken promises to the audience: raising expectations and ignoring them, which leaves spectators holding material nobody intended to pay off.
+Broken promises to the audience: raising expectations and ignoring them, ==which leaves spectators holding material nobody intended to pay off.==
 
 ## Reflection prompts
 
-- What had the story promised before the interruption came?
-- Whose expectation surprised the committee most?
-- Where in your own stories do you break promises?
+- ==What had the story promised before the interruption came?==
+- ==Whose expectation surprised the committee most?==
+- ==Where in your own stories do you break promises?==
 
 ## Source
 

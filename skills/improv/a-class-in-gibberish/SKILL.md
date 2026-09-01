@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players freeze at the mention of gibberish because they believe every sound must be invented and defended. Hand each a card to read from and the responsibility disappears: students who suffered agonies of embarrassment become instantly proficient. Reach for this early in gibberish training, before asking anyone to improvise sounds of their own, then wean toward self-generated sentences.
+==Your players freeze at the mention of gibberish because they believe every sound must be invented and defended.== Hand each a card to read from and the responsibility disappears: students who suffered agonies of embarrassment become instantly proficient. ==Reach for this early in gibberish training, before asking anyone to improvise sounds of their own,== then wean toward self-generated sentences.
 
 ## The move
 
@@ -31,13 +31,13 @@ Your players freeze at the mention of gibberish because they believe every sound
 
 ## Signal it landed
 
-Some card exchanges amuse and others don't, and the class can say why: the laughs come where one improviser is visibly altered by what they hear, responding surprised, interested, angry, shocked, embarrassed. A brilliant player turned by a flat line is funnier than any costume business.
+Some card exchanges amuse and others don't, and the class can say why: the laughs come where one improviser is visibly altered by what they hear, responding surprised, interested, angry, shocked, embarrassed. ==A brilliant player turned by a flat line is funnier than any costume business.==
 
 ## Probe before & after
 
 Before: ask players to read the card plainly and watch their partner rather than perform, and ask the watchers to commit to a meaning: was that a compliment, an insult, a proposal?
 
-After: ask which sentence altered you and what your face did about it. If nothing anyone said changed you, you were acting gibberish, not speaking it.
+After: ask which sentence altered you and what your face did about it. ==If nothing anyone said changed you, you were acting gibberish, not speaking it.==
 
 ## Failure mode this prevents
 
@@ -45,9 +45,9 @@ Performing at gibberish instead of receiving it: students adopt stupid walks and
 
 ## Reflection prompts
 
-- Which card line changed you, and what did the change look like?
-- Where did you perform instead of react?
-- What would it take to speak a sentence of your own next time?
+- ==Which card line changed you, and what did the change look like?==
+- ==Where did you perform instead of react?==
+- ==What would it take to speak a sentence of your own next time?==
 
 ## Source
 

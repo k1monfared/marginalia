@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want audience volunteers performing within minutes but they terrify easily. Hide them behind the puppet theatre, hand them puppets, and let a showman so jaded that inept frightened puppets don't matter narrate around whatever happens. Concealment lets spectators imagine the operators' difficulties, and the volunteers shed inhibition at speed.
+==You want audience volunteers performing within minutes but they terrify easily.== Hide them behind the puppet theatre, hand them puppets, and let a showman so jaded that inept frightened puppets don't matter narrate around whatever happens. Concealment lets spectators imagine the operators' difficulties, and the volunteers shed inhibition at speed.
 
 ## The move
 
@@ -32,13 +32,13 @@ You want audience volunteers performing within minutes but they terrify easily. 
 
 ## Signal it landed
 
-Volunteers stop apologizing through the puppets within minutes, spectators reward every appearance eagerly, and fluffed lines vanish into the fiction because the jaded host treats catastrophe as routine programming.
+==Volunteers stop apologizing through the puppets within minutes==, spectators reward every appearance eagerly, ==and fluffed lines vanish into the fiction because the jaded host treats catastrophe as routine programming.==
 
 ## Probe before & after
 
-Before: rig real concealment (the back of a sofa works) and brief the backstage helper on feeding and whispering, since exposure kills the game.
+Before: rig real concealment (the back of a sofa works) and brief the backstage helper on feeding and whispering, ==since exposure kills the game.==
 
-After: did the volunteers forget they were being watched? Did the audience laugh with the difficulties rather than at collapse?
+After: ==did the volunteers forget they were being watched? Did the audience laugh with the difficulties rather than at collapse?==
 
 ## Failure mode this prevents
 
@@ -46,9 +46,9 @@ Exposing the operators: puppeteers MUST be hidden because concealment is where t
 
 ## Reflection prompts
 
-- When did the puppet start doing the talking for you?
-- What did the host's boredom permit you to risk?
-- What would you dare with your face hidden next time?
+- ==When did the puppet start doing the talking for you?==
+- ==What did the host's boredom permit you to risk?==
+- ==What would you dare with your face hidden next time?==
 
 ## Source
 

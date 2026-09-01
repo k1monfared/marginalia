@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players leak their inner state instantly, no gap between compulsion and display. Cast one as a vampire desperately renting a basement flat from an oblivious landlord: total writhing, hissing horror the instant the glance moves away, and instant normality the moment it returns. Start determined not to bite anyone, then let the resolution crumble. Mainly a class game for resistance, once a year in performance perhaps.
+
+==Your players leak their inner state instantly, no gap between compulsion and display.== ==Cast one as a vampire desperately renting a basement flat from an oblivious landlord: total writhing, hissing horror the instant the glance moves away, and instant normality the moment it returns.== Start determined not to bite anyone, then let the resolution crumble. Mainly a class game for resistance, once a year in performance perhaps.
+
 
 ## The move
 
@@ -32,23 +34,31 @@ Your players leak their inner state instantly, no gap between compulsion and dis
 
 ## Signal it landed
 
-The flip between monster and citizen is clean and fast, the landlord's suspicions escalate believably, and the late-stage collapse into biting arrives with profuse apologies rather than triumph. Cover stories multiply: my asthma, very solidly built this house.
+
+==The flip between monster and citizen is clean and fast, the landlord's suspicions escalate believably, and the late-stage collapse into biting arrives with profuse apologies rather than triumph.== Cover stories multiply: my asthma, very solidly built this house.
+
 
 ## Probe before & after
 
-Before: ask "what is your character desperately hiding, and from whom?"
 
-After: ask "could the audience read the resistance even while you were being normal?" If the contortion shows only when unwatched, they can.
+==Before: ask "what is your character desperately hiding, and from whom?"
+
+After: ask "could the audience read the resistance even while you were being normal?" If the contortion shows only when unwatched, they can.==
+
 
 ## Failure mode this prevents
 
-Display without resistance: playing the monster openly instead of fighting it, which removes exactly the tension between urge and concealment that the game exists to build.
+
+==Display without resistance: playing the monster openly instead of fighting it, which removes exactly the tension between urge and concealment that the game exists to build.==
+
 
 ## Reflection prompts
 
-- How long did your normality survive each glance-away?
-- What did suppressing the bite cost you physically?
-- Where in ordinary life do you hiss only when unwatched?
+
+- ==How long did your normality survive each glance-away?==
+- ==What did suppressing the bite cost you physically?==
+- ==Where in ordinary life do you hiss only when unwatched?==
+
 
 ## Source
 

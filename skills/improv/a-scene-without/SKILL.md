@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You need a filler game that hands authorship to the spectators without risk. Asking the audience to complete 'a scene without...' gives them the deprivation and you the condition: without scruples, without air, without guilt, without a friend, without a brain, without hope, without talent. Play the scene under whatever comes back, because even the most malevolent audience member finds it difficult to be destructive in this context.
+You need a filler game that ==hands authorship to the spectators without risk==. Asking the audience to complete 'a scene without...' ==gives them the deprivation and you the condition:== without scruples, without air, without guilt, without a friend, without a brain, without hope, without talent. Play the scene under whatever comes back, because even the most malevolent audience member finds it difficult to be destructive in this context.
 
 ## The move
 
@@ -27,23 +27,23 @@ You need a filler game that hands authorship to the spectators without risk. Ask
 
 ## Signal it landed
 
-The suggestion is offered freely and received as playable: the audience enjoys choosing what the scene will lack, the players accept the condition instead of defending against it, and the scene finds ways to exist without the thing. The room stays warm because the ask itself is safe, which is what makes it okay to solicit suggestions here at all.
+==The suggestion is offered freely and received as playable: the audience enjoys choosing what the scene will lack, the players accept the condition instead of defending against it, and the scene finds ways to exist without the thing.== ==The room stays warm because the ask itself is safe,== which is what makes it okay to solicit suggestions here at all.
 
 ## Probe before & after
 
-Before: ask "am I willing to play under whatever deprivation comes back, however hostile it sounds?" If you brace against the audience, the ask turns guarded and the game dies.
+Before: ask "am I willing to play under whatever deprivation comes back, however hostile it sounds?" ==If you brace against the audience, the ask turns guarded and the game dies.==
 
-After: ask "did the deprivation shape our behaviour, or could the scene play unchanged without it?" A condition that leaves no trace was never really accepted.
+After: ask =="did the deprivation shape our behaviour, or could the scene play unchanged without it?"== ==A condition that leaves no trace was never really accepted.==
 
 ## Failure mode this prevents
 
-Treating audience suggestions as attacks to survive rather than offers to honour. This exercise exists to show that a hostile-looking suggestion becomes playable the moment you commit to it, so fear of the ask need not censor the ask.
+==Treating audience suggestions as attacks to survive rather than offers to honour.== ==This exercise exists to show that a hostile-looking suggestion becomes playable the moment you commit to it, so fear of the ask need not censor the ask.==
 
 ## Reflection prompts
 
-- What did playing without our condition force us to invent?
-- Where in the scene did the deprivation stop being felt?
-- How did knowing the audience chose the constraint change your playing?
+- ==What did playing without our condition force us to invent?==
+- ==Where in the scene did the deprivation stop being felt?==
+- ==How did knowing the audience chose the constraint change your playing?==
 
 ## Source
 

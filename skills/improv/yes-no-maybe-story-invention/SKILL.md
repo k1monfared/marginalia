@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You are teaching people who insist they cannot think up stories. This party game tricks them into composing one effortlessly: they interrogate a partner who follows a secret arbitrary rule, and the story assembles itself out of their own questions. End by revealing that the questioner invented everything.
+
+==You are teaching people who insist they cannot think up stories.== ==This party game tricks them into composing one effortlessly: they interrogate a partner who follows a secret arbitrary rule, and the story assembles itself out of their own questions.== End by revealing that the questioner invented everything.
+
 
 ## The move
 
@@ -26,23 +28,33 @@ You are teaching people who insist they cannot think up stories. This party game
 
 ## Signal it landed
 
+
 A complete story emerges from yeses and nos: insects reign alone, eat everything, grow too big for the buildings, destroy the world. The questioner recapsitulates and links unprompted ("Do they start out as harmless?") and declares "Is that the end?" when the links close, all while convinced the story belonged to someone else.
+
 
 ## Probe before & after
 
-Before: ask whether the answerer's rule is truly arbitrary, and bend it to protect morale (say Yes after two Nos in a row, or abandon it entirely if the questioner wilts).
 
-After: ask the questioner whose story it was, then walk back through their questions to show the composition was theirs. Watch for the moment intent betrays itself in a question.
+==Before: ask whether the answerer's rule is truly arbitrary, and bend it to protect morale (say Yes after two Nos in a row, or abandon it entirely if the questioner wilts).==
+
+==After: ask the questioner whose story it was, then walk back through their questions to show the composition was theirs.==
+
+==Watch for the moment intent betrays itself in a question.==
+
 
 ## Failure mode this prevents
 
-"I can't make up stories": the belief that authorship requires deliberate invention. The reveal proves the faculty was operating all along under cover of someone else's rule.
+
+=="I can't make up stories": the belief that authorship requires deliberate invention.== ==The reveal proves the faculty was operating all along under cover of someone else's rule.==
+
 
 ## Reflection prompts
 
-- At what point did you feel the story was yours?
-- Which question did you ask on purpose, and what did it commit you to?
-- What does this say about where your stories come from?
+
+- ==At what point did you feel the story was yours?==
+- ==Which question did you ask on purpose, and what did it commit you to?==
+- ==What does this say about where your stories come from?==
+
 
 ## Source
 

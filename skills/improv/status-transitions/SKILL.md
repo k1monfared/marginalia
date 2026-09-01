@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your players snap from high to low with no bridge, or freeze in one configuration for a whole scene. Start from extreme positions (feet flat, toes touching, hand at mouth under a towering partner, or sprawl versus kneeling forehead-to-floor) and require each player to achieve the other's starting position by the end, justified all the way.
+==Your players snap from high to low with no bridge, or freeze in one configuration for a whole scene.== Start from extreme positions (feet flat, toes touching, hand at mouth under a towering partner, or sprawl versus kneeling forehead-to-floor) and require each player to achieve the other's starting position by the end, justified all the way.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your players snap from high to low with no bridge, or freeze in one configuratio
 
 ## Signal it landed
 
-Space pours across as the body legitimately shifts forward on a line like 'Why did you do it?', positions actually swap by scene's end, and coach's calls ('Don't get stuck!') meet immediate physical response rather than resistance.
+Space pours across as the body legitimately shifts forward on a line like 'Why did you do it?', positions actually swap by scene's end, and coach's calls ('Don't get stuck!') ==meet immediate physical response rather than resistance.==
 
 ## Probe before & after
 
-Before: ask the dominant-position player whether they can hold it without collapsing into parody, since most students lean back out of the pose they were given.
+Before: ==ask the dominant-position player whether they can hold it without collapsing into parody==, since most students lean back out of the pose they were given.
 
 After: did each reversal arrive through a story reason? Locate the moment the space changed owners.
 
 ## Failure mode this prevents
 
-Unjustified lurching and getting stuck: transitions played as choreography rather than event, which reads as false because the body moved without a reason to move it.
+Unjustified lurching and getting stuck: ==transitions played as choreography rather than event, which reads as false because the body moved without a reason to move it.==
 
 ## Reflection prompts
 
-- What was your justification for the first shift?
-- How did the submissive position change what you dared to say?
-- What did it feel like when the space poured across?
+- ==What was your justification for the first shift?==
+- ==How did the submissive position change what you dared to say?==
+- ==What did it feel like when the space poured across?==
 
 ## Source
 

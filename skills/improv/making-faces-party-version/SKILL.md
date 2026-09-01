@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-Your group knows Making Faces in seated rows but has not played it mobile and social. Spread them out as guests at a party who recognize old friends, exchange gossip, circulate, and find refreshments, with the face war running underneath the whole time. Anyone caught face-making takes a finger-bang and leaves, so both skills get trained at once: transgressing unseen and catching the transgressor.
+
+==Your group knows Making Faces in seated rows but has not played it mobile and social.== ==Spread them out as guests at a party who recognize old friends, exchange gossip, circulate, and find refreshments, with the face war running underneath the whole time.== ==Anyone caught face-making takes a finger-bang and leaves, so both skills get trained at once: transgressing unseen and catching the transgressor.==
+
 
 ## The move
 
@@ -32,23 +34,31 @@ Your group knows Making Faces in seated rows but has not played it mobile and so
 
 ## Signal it landed
 
-The party frame stays alive: guests keep circulating and gossiping while faces fly, catches are claimed loudly, and shot players leave cheerfully instead of arguing. The game dies when the fiction does.
+
+==The party frame stays alive: guests keep circulating and gossiping while faces fly, catches are claimed loudly, and shot players leave cheerfully instead of arguing.== ==The game dies when the fiction does.==
+
 
 ## Probe before & after
 
-Before: ask "can you hold a party role and hunt faces at the same time?"
 
-After: ask "did the party collapse into a staring contest?" If conversation stopped, rebuild the frame before continuing.
+==Before: ask "can you hold a party role and hunt faces at the same time?"
+
+After: ask "did the party collapse into a staring contest?" If conversation stopped, rebuild the frame before continuing.==
+
 
 ## Failure mode this prevents
 
-Dropping the frame: the party collapsing into pure face-hunting, the same surrender of context that lets scenes die into their own gimmick.
+
+==Dropping the frame: the party collapsing into pure face-hunting, the same surrender of context that lets scenes die into their own gimmick.==
+
 
 ## Reflection prompts
 
-- How long did you sustain your party character?
-- Were you shot mid-face or while forgetting the game entirely?
-- What kept the double reality alive for you?
+
+- ==How long did you sustain your party character?==
+- ==Were you shot mid-face or while forgetting the game entirely?==
+- ==What kept the double reality alive for you?==
+
 
 ## Source
 

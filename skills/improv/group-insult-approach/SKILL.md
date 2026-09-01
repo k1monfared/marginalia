@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your class is polite, censored, and stiff, and status work will not start until lowering someone out loud feels permitted. Put the two groups on opposite sides of the room and send them slowly toward each other, individuals darting forward to insult and being dragged back by friends. It is useful even in schools with censored lists, or entirely in gibberish.
+==Your class is polite, censored, and stiff, and status work will not start until lowering someone out loud feels permitted.== Put the two groups on opposite sides of the room and send them slowly toward each other, individuals darting forward to insult and being dragged back by friends. It is useful even in schools with censored lists, or entirely in gibberish.
 
 ## The move
 
@@ -30,23 +30,23 @@ Your class is polite, censored, and stiff, and status work will not start until 
 
 ## Signal it landed
 
-Volume, laughter, and total engagement from students who were whispering ten minutes earlier: both groups end face to face screaming and everyone has a very good time. No insult lands on an individual, so nobody carries it home.
+==Volume, laughter, and total engagement from students who were whispering ten minutes earlier:== both groups end face to face screaming and everyone has a very good time. ==No insult lands on an individual, so nobody carries it home.==
 
 ## Probe before & after
 
-Before: ask whether the ground rules are explicit (group target only, every insult received) and whether a restrained class should begin in mime or gibberish until shouting feels safe.
+Before: ==ask whether the ground rules are explicit (group target only, every insult received) and whether a restrained class should begin in mime or gibberish until shouting feels safe.==
 
-After: ask what permission people were waiting for, and rerun in mime to watch the bodies work without the words. If individuals became targets, stop and restate the rule.
+After: ==ask what permission people were waiting for, and rerun in mime to watch the bodies work without the words. If individuals became targets, stop and restate the rule.==
 
 ## Failure mode this prevents
 
-Politeness censorship: the trained refusal to lower anyone, which chokes status play at the source. A collective target with collective dragging makes lowering loud, shared, and safe.
+==Politeness censorship: the trained refusal to lower anyone, which chokes status play at the source. A collective target with collective dragging makes lowering loud, shared, and safe.==
 
 ## Reflection prompts
 
-- What was it like to be insulted by a group with no individual target?
-- Did being dragged back feel like rescue or like frustration?
-- What changed in the room's energy afterwards?
+- ==What was it like to be insulted by a group with no individual target?==
+- ==Did being dragged back feel like rescue or like frustration?==
+- ==What changed in the room's energy afterwards?==
 
 ## Source
 

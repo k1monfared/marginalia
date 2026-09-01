@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players blame partners for bad scenes without seeing the transaction underneath. Program the behaviour instead: one offers and accepts while the other blocks, then both block, then dull offers meet interesting ones. When the order to block comes from the teacher and morale does not collapse, it proves blocking is aggression, and everyone sees why some partners feel impossible.
+
+==Your players blame partners for bad scenes without seeing the transaction underneath.== ==Program the behaviour instead: one offers and accepts while the other blocks, then both block, then dull offers meet interesting ones.== When the order to block comes from the teacher and morale does not collapse, it proves blocking is aggression, and everyone sees why some partners feel impossible.
+
 
 ## The move
 
@@ -26,23 +28,37 @@ Your players blame partners for bad scenes without seeing the transaction undern
 
 ## Signal it landed
 
-Programme (d) generates a scene by itself ("Pomeroy!" "Snodgrass!" "Butterfingers."), and accepted accidents become gifts. Players can name afterwards which programme they were running in past failures, which transfers the diagnosis from partner-blaming to transaction-spotting.
+
+Programme (d) generates a scene by itself ("Pomeroy!" "Snodgrass!" "Butterfingers."), and accepted accidents become gifts. ==Players can name afterwards which programme they were running in past failures, which transfers the diagnosis from partner-blaming to transaction-spotting.==
+
 
 ## Probe before & after
 
-Before: ask whether the class accepts the definition that anything an actor does is an offer, since the programmes mean nothing without it. Videotape if possible.
 
-After: ask players to identify each programme from the tape, including their own habitual one. Never think up an offer, assume one has already been made: notice your partner is shorter and use it ("Simpkins! Didn't I forbid you ever to be taller than me?").
+==Before: ask whether the class accepts the definition that anything an actor does is an offer, since the programmes mean nothing without it.==
+
+==Videotape if possible.==
+
+==After: ask players to identify each programme from the tape, including their own habitual one.==
+
+==Never think up an offer, assume one has already been made: notice your partner is shorter and use it ("Simpkins!==
+
+==Didn't I forbid you ever to be taller than me?").==
+
 
 ## Failure mode this prevents
 
-Blocking without awareness, and blaming partners for scenes that your own programming killed. Stanislavsky berated an actor whose chair collapsed for breaking the fiction instead of continuing: even accidents are offers.
+
+==Blocking without awareness, and blaming partners for scenes that your own programming killed.== Stanislavsky berated an actor whose chair collapsed for breaking the fiction instead of continuing: even accidents are offers.
+
 
 ## Reflection prompts
 
-- Which programme is your default when nobody assigns one?
-- Where did an accident become material?
-- What did it feel like inside the both-block scene?
+
+- ==Which programme is your default when nobody assigns one?==
+- ==Where did an accident become material?==
+- ==What did it feel like inside the both-block scene?==
+
 
 ## Source
 

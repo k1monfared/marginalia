@@ -14,7 +14,9 @@ related: []
 
 ## When to reach for this
 
-Players panic when a line lands wrong and try to fix it. Here the audience weaponizes erasure: 'Your screen froze!' deletes the last line retroactively, and the speaker redirects as if it never happened, repeatedly if needed.
+
+==Players panic when a line lands wrong and try to fix it.== ==Here the audience weaponizes erasure: 'Your screen froze!' deletes the last line retroactively, and the speaker redirects as if it never happened, repeatedly if needed.==
+
 
 ## The move
 
@@ -27,23 +29,31 @@ Players panic when a line lands wrong and try to fix it. Here the audience weapo
 
 ## Signal it landed
 
-Recovery becomes instant and cheerful: consecutive calls draw fresh lines in a row without visible strain, and thinking-on-your-feet stops being a crisis response.
+
+==Recovery becomes instant and cheerful: consecutive calls draw fresh lines in a row without visible strain, and thinking-on-your-feet stops being a crisis response.==
+
 
 ## Probe before & after
 
-Before: hold every line lightly enough to lose it.
 
-After: after three consecutive freezes, were you still forward-moving, or had you started bracing?
+==Before: hold every line lightly enough to lose it.==
+
+==After: after three consecutive freezes, were you still forward-moving, or had you started bracing?==
+
 
 ## Failure mode this prevents
 
-Referencing the erased line or visibly rebuilding it, which breaks the pretense that nothing happened.
+
+==Referencing the erased line or visibly rebuilding it, which breaks the pretense that nothing happened.==
+
 
 ## Reflection prompts
 
-- What did losing your best line feel like the second time?
-- How quickly did redirection become reflex?
-- What would it mean to hold real sentences that lightly?
+
+- ==What did losing your best line feel like the second time?==
+- ==How quickly did redirection become reflex?==
+- ==What would it mean to hold real sentences that lightly?==
+
 
 ## Source
 

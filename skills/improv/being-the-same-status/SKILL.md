@@ -15,7 +15,7 @@ related:
 
 ## When to reach for this
 
-Your pair either splits into an obvious winner and loser or collapses into polite neutrality that reads as no relationship at all. Both players work to keep the gap as small as possible while the class judges 'Who is higher?' at every interruption, and disagreement among the watchers is the target state. Place them where mirroring is impossible once they discover the easy solution.
+==Your pair either splits into an obvious winner and loser or collapses into polite neutrality that reads as no relationship at all.== Both players work to keep the gap as small as possible while the class judges 'Who is higher?' at every interruption, and disagreement among the watchers is the target state. Place them where mirroring is impossible once they discover the easy solution.
 
 ## The move
 
@@ -36,19 +36,19 @@ Interrupted, the class disagrees about who is higher, and pressed with 'Which of
 
 ## Probe before & after
 
-Before: ask the class to commit to a verdict every time you interrupt, since abstaining ruins the measuring instrument.
+Before: ask the class to commit to a verdict every time you interrupt, ==since abstaining ruins the measuring instrument.==
 
-After: when the class did agree on the higher player, how fast was balance restored? Could either player have done it alone?
+After: ==when the class did agree on the higher player, how fast was balance restored?== Could either player have done it alone?
 
 ## Failure mode this prevents
 
-Solving equality once by mirroring and coasting: real informality is active mutual adjustment, not symmetry. People are hardly ever equal except when drilled into uniform, so the gap must be worked at continuously.
+==Solving equality once by mirroring and coasting: real informality is active mutual adjustment, not symmetry.== People are hardly ever equal except when drilled into uniform, so the gap must be worked at continuously.
 
 ## Reflection prompts
 
-- What did you change the last time you felt yourself slip lower?
-- Did you notice your partner's corrections as they happened?
-- Which position made equality hardest to hold?
+- ==What did you change the last time you felt yourself slip lower?==
+- ==Did you notice your partner's corrections as they happened?==
+- ==Which position made equality hardest to hold?==
 
 ## Source
 

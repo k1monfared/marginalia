@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your group transforms scenes by decree instead of through movement. Start performing a suggested activity with a secret final destination: transformations must grow out of physical connections spotted mid-motion until the group arrives at the predetermined final activity.
+
+==Your group transforms scenes by decree instead of through movement.== ==Start performing a suggested activity with a secret final destination: transformations must grow out of physical connections spotted mid-motion until the group arrives at the predetermined final activity.==
+
 
 ## The move
 
@@ -31,23 +33,31 @@ Your group transforms scenes by decree instead of through movement. Start perfor
 
 ## Signal it landed
 
-Each Who-and-Where shift binds tightly to the movement just before it, producing the morphic flow Johnstone praised, the ancestor lineage of Freeze games done constructively.
+
+==Each Who-and-Where shift binds tightly to the movement just before it, producing the morphic flow Johnstone praised, the ancestor lineage of Freeze games done constructively.==
+
 
 ## Probe before & after
 
-Before: agree the starting and ending activities; the path between must remain discovered.
 
-After: was every transformation physically motivated by what came immediately before, or did anyone teleport?
+==Before: agree the starting and ending activities; the path between must remain discovered.==
+
+==After: was every transformation physically motivated by what came immediately before, or did anyone teleport?==
+
 
 ## Failure mode this prevents
 
-Cutting directly toward the target activity instead of following connected movement, which is the story-killing leap this game exists to replace.
+
+==Cutting directly toward the target activity instead of following connected movement, which is the story-killing leap this game exists to replace.==
+
 
 ## Reflection prompts
 
-- Which transformation surprised the group most, and what movement produced it?
-- How did knowing the destination change watching the journey?
-- Why does connected morphing beat the freeze-jump?
+
+- ==Which transformation surprised the group most, and what movement produced it?==
+- ==How did knowing the destination change watching the journey?==
+- ==Why does connected morphing beat the freeze-jump?==
+
 
 ## Source
 

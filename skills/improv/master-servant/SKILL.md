@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-Players carry powerful personal material, usually parent-child, that direct questioning would only make defensive. The formal service platform (tea and cucumber sandwiches) cracks under spectator lines like 'Was that my daughter I heard in your room last evening, Perkins?', and the trauma gets worked out unrecognized. Excellent with children.
+Players carry powerful personal material, usually parent-child, ==that direct questioning would only make defensive.== The formal service platform (tea and cucumber sandwiches) cracks under spectator lines like 'Was that my daughter I heard in your room last evening, Perkins?', and the trauma gets worked out unrecognized. Excellent with children.
 
 ## The move
 
@@ -37,19 +37,19 @@ Formality cracks into personal material and survives it: the exchange about Samm
 
 ## Probe before & after
 
-Before: ask the pair to build a solid service platform first, since presented lines only detonate against established routine.
+Before: ask the pair to build a solid service platform first, ==since presented lines only detonate against established routine.==
 
 After: did personal material surface through the disguise? Did whoever lost exchanges keep the territorial law intact?
 
 ## Failure mode this prevents
 
-Confusing social rank with interactive status: assuming master must play high and servant low flattens the game into costume and blocks the material underneath.
+Confusing social rank with interactive status: assuming master must play high and servant low ==flattens the game into costume and blocks the material underneath.==
 
 ## Reflection prompts
 
-- Whose household did you borrow from?
-- What shifted when the formality cracked?
-- How did it feel to win while staying in position?
+- ==Whose household did you borrow from?==
+- ==What shifted when the formality cracked?==
+- ==How did it feel to win while staying in position?==
 
 ## Source
 

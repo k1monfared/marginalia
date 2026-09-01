@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players plan ahead and strangle their own stories with acceptable choices. Verse forbids planning: say any line that comes to you and trust that you, your partner, or a shouting spectator finds the second line. Rowing may have been the last thing in your mind, but go with it, and soon a mermaid has you in her bed all night.
+==Your players plan ahead and strangle their own stories with acceptable choices.== Verse forbids planning: say any line that comes to you and trust that you, your partner, or a shouting spectator finds the second line. Rowing may have been the last thing in your mind, but go with it, and soon a mermaid has you in her bed all night.
 
 ## The move
 
@@ -33,23 +33,23 @@ Leader opens in deliberately awful verse to lower the standard: "Tom and Else ta
 
 ## Signal it landed
 
-Players accept whatever the mind dredges up mid-cycle (stoat, cantaloupe and grope rescued by a shouted 'Float'), spectators applaud apt rhymes and laugh at bad ones without cruelty, and an accidental Little Mermaid launches. Stuck players say 'prompt' instead of stalling silently.
+Players accept whatever the mind dredges up mid-cycle (stoat, cantaloupe and grope rescued by a shouted 'Float'), spectators applaud apt rhymes and laugh at bad ones ==without cruelty==, and an accidental Little Mermaid launches. Stuck players say 'prompt' ==instead of stalling silently.==
 
 ## Probe before & after
 
-Before: offer travesties of famous speeches beside originals so the standard starts low, and learn a limerick or two so the form lives in the body.
+Before: offer travesties of famous speeches beside originals so the standard starts low, and learn a limerick or two ==so the form lives in the body.==
 
-After: which line did you not author, and did you follow it anyway? If a genuinely witty couplet dried you up afterward, keep demanding you go wherever the verse drags you.
+After: ==which line did you not author, and did you follow it anyway?== If a genuinely witty couplet dried you up afterward, keep demanding you go wherever the verse drags you.
 
 ## Failure mode this prevents
 
-Composing instead of speaking: stalling while the internal censor shops for a good rhyme, refusing premises the verse has already committed you to, or raising your own standard mid-flight until you dry.
+==Composing instead of speaking: stalling while the internal censor shops for a good rhyme==, refusing premises the verse has already committed you to, or raising your own standard mid-flight until you dry.
 
 ## Reflection prompts
 
-- Where did the verse take you that you would never have planned?
-- What did a bad rhyme cost, really?
-- How did it feel to be watched surrendering control?
+- ==Where did the verse take you that you would never have planned?==
+- ==What did a bad rhyme cost, really?==
+- ==How did it feel to be watched surrendering control?==
 
 ## Source
 

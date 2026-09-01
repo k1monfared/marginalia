@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want players to discover that status leaks through signals they never chose, without lecturing them about it. Give each member of a pair one arbitrary body rule and let them converse. Apparently unrelated things strongly influence each other: feet position changes sentence structure, hesitations, smiles, breathiness.
+==You want players to discover that status leaks through signals they never chose, without lecturing them about it.== Give each member of a pair one arbitrary body rule and let them converse. Apparently unrelated things strongly influence each other: feet position changes sentence structure, hesitations, smiles, breathiness.
 
 ## The move
 
@@ -28,23 +28,23 @@ You want players to discover that status leaks through signals they never chose,
 
 ## Signal it landed
 
-The conversation changes shape from the inside: the jerkily-moving player starts speaking in fragments, the toes-inward player apologises more. Players report the trick spreading into everything else they did.
+==The conversation changes shape from the inside: the jerkily-moving player starts speaking in fragments, the toes-inward player apologises more. Players report the trick spreading into everything else they did.==
 
 ## Probe before & after
 
-Before: ask whether each player will hold only their assigned trick and let the rest follow, resisting the urge to also act a character.
+Before: ==ask whether each player will hold only their assigned trick and let the rest follow, resisting the urge to also act a character.==
 
-After: ask what changed besides the movement (sentence structure, hesitations, breathiness), then swap tricks so everyone feels both sides. If you speak with a still head you do many other high-status things automatically, and every contrast pair proves the same cascade.
+After: ==ask what changed besides the movement (sentence structure, hesitations, breathiness), then swap tricks so everyone feels both sides.== If you speak with a still head you do many other high-status things automatically, ==and every contrast pair proves the same cascade.==
 
 ## Failure mode this prevents
 
-Believing status is decided mentally and delivered deliberately. One assigned trick shows the body voting on its own, which is why unchosen habits dominate real interactions.
+==Believing status is decided mentally and delivered deliberately. One assigned trick shows the body voting on its own, which is why unchosen habits dominate real interactions.==
 
 ## Reflection prompts
 
-- Which sentence structures changed under your trick?
-- What did your partner's trick do to your own behaviour?
-- Which of your daily habits is running you the same way?
+- ==Which sentence structures changed under your trick?==
+- ==What did your partner's trick do to your own behaviour?==
+- ==Which of your daily habits is running you the same way?==
 
 ## Source
 

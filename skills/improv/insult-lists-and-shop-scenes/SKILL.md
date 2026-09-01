@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your class is tense about status and will neither lower anyone nor be lowered. Have each half write insulting names (each suggestion carrying the group's stamp of approval), play deliberately boring shop scenes first, then permit exactly one insult per sentence. Because the commerce stays dull and required, the insults remain ornamentation, and the liberation happens without anyone having to be interesting.
+==Your class is tense about status and will neither lower anyone nor be lowered.== Have each half write insulting names (each suggestion carrying the group's stamp of approval), play deliberately boring shop scenes first, then permit exactly one insult per sentence. Because the commerce stays dull and required, the insults remain ornamentation, and the liberation happens without anyone having to be interesting.
 
 ## The move
 
@@ -33,19 +33,19 @@ Bound people relax into physical freedom and gestures flow. The outrage ritual (
 
 ## Probe before & after
 
-Before: ask whether the first shop scenes are genuinely boring (nobody trying to be interesting), because the insults only liberate as ornamentation on top of dull commerce.
+Before: ==ask whether the first shop scenes are genuinely boring (nobody trying to be interesting), because the insults only liberate as ornamentation on top of dull commerce.==
 
-After: ask whether anyone stayed tight while being insulted, and rotate the lists so terrible things get said to everybody. Later give one actor a list and let the other invent his own, or move the teams into master-servant meetings.
+After: ==ask whether anyone stayed tight while being insulted, and rotate the lists so terrible things get said to everybody.== Later give one actor a list and let the other invent his own, or move the teams into master-servant meetings.
 
 ## Failure mode this prevents
 
-Status terror: the fear of being lowered that keeps scenes careful and bodies bound. Making the lowering drastic, ritualised, and enormously fun breaks the fear where argument cannot.
+==Status terror: the fear of being lowered that keeps scenes careful and bodies bound. Making the lowering drastic, ritualised, and enormously fun breaks the fear where argument cannot.==
 
 ## Reflection prompts
 
-- How did it feel to deliver your first scripted insult?
-- What did your body do when the insult landed on you?
-- Did keeping the shop boring make the insults funnier or harder?
+- ==How did it feel to deliver your first scripted insult?==
+- ==What did your body do when the insult landed on you?==
+- ==Did keeping the shop boring make the insults funnier or harder?==
 
 ## Source
 

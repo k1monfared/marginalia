@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your beginners buy bread and go home rather than meet the monster, or flee a gigantic walking suit of armour shouting we run out side and go home! Teach the sequence: first meet a monster and escape from it, then dare them to interact and either destroy it or be destroyed, continuing in heaven, hell, or inside the beast if destroyed. Apparent talent, the source notes, is largely willingness to accept the hero role.
+Your beginners buy bread and go home rather than meet the monster, or flee a gigantic walking suit of armour shouting we run out side and go home! ==Teach the sequence: first meet a monster and escape from it, then dare them to interact and either destroy it or be destroyed, continuing in heaven, hell, or inside the beast if destroyed.== Apparent talent, the source notes, is largely willingness to accept the hero role.
 
 ## The move
 
@@ -36,19 +36,19 @@ Heroes engage the frightening thing onstage: cocoons drag them toward lairs and 
 
 ## Probe before & after
 
-Before: ask "when the wolf appears, what does your hero usually do?" The honest answer is usually an errand.
+==Before: ask "when the wolf appears, what does your hero usually do?"== ==The honest answer is usually an errand.==
 
-After: ask "did you meet the monster, or negotiate it away?" Tame it, ride it, make love to it, or be torn to pieces, but interact.
+==After: ask "did you meet the monster, or negotiate it away?"== Tame it, ride it, make love to it, or be torn to pieces, but interact.
 
 ## Failure mode this prevents
 
-Dodging the encounter: unwolflike errands and flights that protect the teller and starve the story, the storytelling twin of blocking.
+Dodging the encounter: unwolflike errands and flights ==that protect the teller and starve the story, the storytelling twin of blocking.==
 
 ## Reflection prompts
 
-- What is your habitual route around the wolf?
-- What happened the last time you let it reach you?
-- Which story of yours died of safety this month?
+- ==What is your habitual route around the wolf?==
+- ==What happened the last time you let it reach you?==
+- ==Which story of yours died of safety this month?==
 
 ## Source
 

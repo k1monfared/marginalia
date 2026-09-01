@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your students know pecking orders intellectually and still play scenes politely. Hand out numbered soft trilbies and let the hierarchy attack itself. Spectators collapse laughing, and the players, kept high on the game, use their bodies like excellent physical comedians with no trace of self-consciousness.
+
+==Your students know pecking orders intellectually and still play scenes politely.== ==Hand out numbered soft trilbies and let the hierarchy attack itself.== Spectators collapse laughing, and the players, kept high on the game, use their bodies like excellent physical comedians with no trace of self-consciousness.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ Your students know pecking orders intellectually and still play scenes politely.
 
 ## Signal it landed
 
-Spectators collapse laughing while the players stay entirely inside the game. Bodies commit fully: horror at the thrown hat, shrieking delegation downward, weaving to protect one's own, all without a flicker of self-consciousness.
+
+==Spectators collapse laughing while the players stay entirely inside the game.== ==Bodies commit fully: horror at the thrown hat, shrieking delegation downward, weaving to protect one's own, all without a flicker of self-consciousness.==
+
 
 ## Probe before & after
 
-Before: ask whether you can run it yourself high and expressing great drive, since you cannot teach it unless you are yourself high on the game.
 
-After: ask whether anyone dropped character when their hat fell, and enforce the rule that hats MUST be thrown at the feet, never kicked or thrown away. Layer scenes (burglary, holiday packing, rival orders) once the pattern runs without instruction.
+==Before: ask whether you can run it yourself high and expressing great drive, since you cannot teach it unless you are yourself high on the game.==
+
+==After: ask whether anyone dropped character when their hat fell, and enforce the rule that hats MUST be thrown at the feet, never kicked or thrown away.==
+
+==Layer scenes (burglary, holiday packing, rival orders) once the pattern runs without instruction.==
+
 
 ## Failure mode this prevents
 
-Half-commitment: playing the game ironically or protecting dignity instead of reacting with horror. The pattern only generates comedy when every reaction is full-sized.
+
+==Half-commitment: playing the game ironically or protecting dignity instead of reacting with horror.== ==The pattern only generates comedy when every reaction is full-sized.==
+
 
 ## Reflection prompts
 
-- When did you stop performing embarrassment and start feeling it?
-- What did staying high on the game do to your body?
-- Which layered scene survived the chaos best?
+
+- ==When did you stop performing embarrassment and start feeling it?==
+- ==What did staying high on the game do to your body?==
+- ==Which layered scene survived the chaos best?==
+
 
 ## Source
 

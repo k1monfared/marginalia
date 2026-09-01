@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players meet aggression with counter-aggression and scenes die in escalating quarrel. Restart the fight with A admitting everything while playing low status. The more A accepts B's dominance the more powerfully B is deflected, like the wolf exposing neck and underbelly, and the player controlling the attacker like a puppet is usually the one everyone watches.
+==Your players meet aggression with counter-aggression and scenes die in escalating quarrel.== Restart the fight with A admitting everything while playing low status. The more A accepts B's dominance the more powerfully B is deflected, like the wolf exposing neck and underbelly, and the player controlling the attacker like a puppet ==is usually the one everyone watches.==
 
 ## The move
 
@@ -37,19 +37,19 @@ The attacker runs out of fuel: every accusation lands on someone who agrees comp
 
 ## Probe before & after
 
-Before: ask whether A will accept total defeat as the winning strategy, since one defensive flicker restarts the fight the exercise exists to end.
+Before: ==ask whether A will accept total defeat as the winning strategy, since one defensive flicker restarts the fight the exercise exists to end.==
 
-After: ask B where his anger went, and replay any moment A defended himself. Run the natural version first (denials, escalation, near violence) so the class sees both endings side by side.
+After: ==ask B where his anger went, and replay any moment A defended himself. Run the natural version first (denials, escalation, near violence) so the class sees both endings side by side.==
 
 ## Failure mode this prevents
 
-Defensive reflex: meeting attack with denial, which feeds it. Playing low non-defence shows the class that acceptance disarms aggression faster than any counter-argument.
+Defensive reflex: meeting attack with denial, which feeds it. ==Playing low non-defence shows the class that acceptance disarms aggression faster than any counter-argument.==
 
 ## Reflection prompts
 
-- What did it feel like to agree with everything thrown at you?
-- Where did your partner's anger run out of material?
-- Which moment tempted you most to defend yourself?
+- ==What did it feel like to agree with everything thrown at you?==
+- ==Where did your partner's anger run out of material?==
+- ==Which moment tempted you most to defend yourself?==
 
 ## Source
 

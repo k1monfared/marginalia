@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players rely on words and miss everything else. Half the group goes mute and watches the other half act a scenario, then performs their interpretation; the recording lets watchers rewatch with sound and check what the bodies actually said.
+
+==Your players rely on words and miss everything else.== ==Half the group goes mute and watches the other half act a scenario, then performs their interpretation; the recording lets watchers rewatch with sound and check what the bodies actually said.==
+
 
 ## The move
 
@@ -27,23 +29,31 @@ Your players rely on words and miss everything else. Half the group goes mute an
 
 ## Signal it landed
 
-Silent interpretation captures storyline and relationships well enough to perform, and the with-sound replay reveals precisely where body language told the truth and where it lied.
+
+==Silent interpretation captures storyline and relationships well enough to perform, and the with-sound replay reveals precisely where body language told the truth and where it lied.==
+
 
 ## Probe before & after
 
-Before: mute completely; half-listening corrupts the experiment.
 
-After: what did your interpretation get right, and which moment did sound completely reverse?
+==Before: mute completely; half-listening corrupts the experiment.==
+
+==After: what did your interpretation get right, and which moment did sound completely reverse?==
+
 
 ## Failure mode this prevents
 
-Interpreting from context guesses instead of observed behavior, which defeats the lip-reading and body-language training.
+
+==Interpreting from context guesses instead of observed behavior, which defeats the lip-reading and body-language training.==
+
 
 ## Reflection prompts
 
-- What carried the most information: faces, hands, or spacing?
-- Which assumption survived contact with the audio?
-- What does this teach about what audiences actually receive?
+
+- ==What carried the most information: faces, hands, or spacing?==
+- ==Which assumption survived contact with the audio?==
+- ==What does this teach about what audiences actually receive?==
+
 
 ## Source
 

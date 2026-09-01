@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your circle wants story fluency at conversational speed, with teeth. Add words round the circle and throw out anyone who hesitates, is ungrammatical, or makes no sense, promoting the ejected to Judges who enforce speed up. The letters variant goes deeper: four students compose a letter word by word uncensored, and if left alone the letters pass through obscenity and religious feeling into vulnerability, so work with the same group day after day.
+==Your circle wants story fluency at conversational speed, with teeth.== ==Add words round the circle and throw out anyone who hesitates, is ungrammatical, or makes no sense, promoting the ejected to Judges who enforce speed up.== The letters variant goes deeper: four students compose a letter word by word uncensored, and if left alone the letters pass through obscenity and religious feeling into vulnerability, so work with the same group day after day.
 
 ## The move
 
@@ -39,13 +39,13 @@ Groups of four, one player writes, everyone relaxes: compose a letter word by wo
 
 ## Signal it landed
 
-Words arrive on the beat without planning, ejected players police pace happily instead of sulking, and uncensored letters climb the four stages from caution through obscenity and religion to loneliness. Every word added plants a hoped-for next word you must abandon, and relaxed groups abandon gladly.
+Words arrive on the beat without planning, ==ejected players police pace happily instead of sulking,== and uncensored letters climb the four stages from caution through obscenity and religion to loneliness. Every word added plants a hoped-for next word you must abandon, and relaxed groups abandon gladly.
 
 ## Probe before & after
 
 Before: ask "can you be unbothered about being obvious?" The game works only when relaxed, attentive, and unbothered.
 
-After: ask "which word did you fight to steer, and what did steering cost?" And how many words ahead were you living?
+==After: ask "which word did you fight to steer, and what did steering cost?"== ==And how many words ahead were you living?==
 
 ## Failure mode this prevents
 
@@ -53,9 +53,9 @@ Trying to control the future: hoarding hoped-for continuations that each new wor
 
 ## Reflection prompts
 
-- How many words ahead were you living?
-- What did the letter reveal that conversation wouldn't?
-- What did ejection feel like, and what did you judge from the sideline?
+- ==How many words ahead were you living?==
+- ==What did the letter reveal that conversation wouldn't?==
+- ==What did ejection feel like, and what did you judge from the sideline?==
 
 ## Source
 

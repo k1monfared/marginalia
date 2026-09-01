@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students believe the lines dictate the playing, that "Hallo. Been waiting long?" has one correct reading. Lock the text to four learned lines and require every status configuration on them. Once both-high and both-low have been played on identical words, no one can again confuse what is said with what is being done.
+==Your students believe the lines dictate the playing, that "Hallo. Been waiting long?" has one correct reading.== Lock the text to four learned lines and require every status configuration on them. Once both-high and both-low have been played on identical words, no one can again confuse what is said with what is being done.
 
 ## The move
 
@@ -31,23 +31,23 @@ Your students believe the lines dictate the playing, that "Hallo. Been waiting l
 
 ## Signal it landed
 
-The same fragment plays as entirely different scenes: stride, emphasis on Ages, and eye contact flip the transaction while the words never move. Players report which configuration felt natural and discover it was their default.
+The same fragment plays as entirely different scenes: stride, emphasis on Ages, and eye contact flip the transaction while the words never move. ==Players report which configuration felt natural and discover it was their default.==
 
 ## Probe before & after
 
-Before: ask whether the fragment is learned solidly enough that nobody thinks about the words, and whether both players understand which configuration they are running.
+Before: ==ask whether the fragment is learned solidly enough that nobody thinks about the words, and whether both players understand which configuration they are running.==
 
-After: ask how Ages changed between configurations, and which version fought your instincts hardest. If every run came out the same shape, the players read the words instead of playing the assigned transaction.
+After: ==ask how Ages changed between configurations, and which version fought your instincts hardest. If every run came out the same shape, the players read the words instead of playing the assigned transaction.==
 
 ## Failure mode this prevents
 
-Believing subtext is fixed inside dialogue. The drill breaks the habit by demanding the reading the lines seem to forbid, on the same four words.
+==Believing subtext is fixed inside dialogue. The drill breaks the habit by demanding the reading the lines seem to forbid, on the same four words.==
 
 ## Reflection prompts
 
-- Which configuration was hardest to play, and why?
-- What did your partner's body tell you before any word landed?
-- Where else do you assume a text allows only one performance?
+- ==Which configuration was hardest to play, and why?==
+- ==What did your partner's body tell you before any word landed?==
+- ==Where else do you assume a text allows only one performance?==
 
 ## Source
 

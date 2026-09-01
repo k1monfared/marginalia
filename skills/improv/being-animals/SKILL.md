@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-A group holds shyness and bodily-contact taboos that no amount of talk dissolves. Full animal commitment first (be so like the animal we would lock you up: wolves wolf their food, snakes slide over each other, cats rub), then Stage Two, humans with the spirit of an animal who must survive a courteous mixed party. Feeds directly into Mouse Police.
+A group holds shyness and bodily-contact taboos ==that no amount of talk dissolves.== Full animal commitment first (be so like the animal we would lock you up: wolves wolf their food, snakes slide over each other, cats rub), then Stage Two, humans with the spirit of an animal who must survive a courteous mixed party. Feeds directly into Mouse Police.
 
 ## The move
 
@@ -36,19 +36,19 @@ Contact taboos drop in stage one (snakes slide over each other), covert animals 
 
 ## Probe before & after
 
-Before: answer the "how much human?" question plainly: if a passer-by wouldn't have you locked up, you haven't gone far enough for stage one.
+Before: answer the "how much human?" question plainly: ==if a passer-by wouldn't have you locked up, you haven't gone far enough for stage one.==
 
-After: in Stage Two, could the class name your animal without being told? Did courtesy hold while the spirit leaked?
+After: ==in Stage Two, could the class name your animal without being told? Did courtesy hold while the spirit leaked?==
 
 ## Failure mode this prevents
 
-Hedged animality: kitten-romping at half strength keeps contact taboos intact and produces cute rather than transformative work, which starves the later covert stage of anything to conceal.
+==Hedged animality: kitten-romping at half strength keeps contact taboos intact and produces cute rather than transformative work, which starves the later covert stage of anything to conceal.==
 
 ## Reflection prompts
 
-- Which taboo fell first, and what let it fall?
-- What does your chosen animal want that you usually suppress?
-- How much spirit can you leak before a host gets nervous?
+- ==Which taboo fell first, and what let it fall?==
+- ==What does your chosen animal want that you usually suppress?==
+- ==How much spirit can you leak before a host gets nervous?==
 
 ## Source
 

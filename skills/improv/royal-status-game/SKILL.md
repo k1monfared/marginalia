@@ -39,17 +39,17 @@ Level changes land as visible events: a confident advisor drops instantly when t
 
 Before: accept that your starting level is a position to be moved from, not defended; decide how you physically show attention and dismissal.
 
-After: did you play status distinct from emotion, a cheerful low or a quiet high, and did you respond to shifts rather than locking into one level?
+After: ==did you play status distinct from emotion, a cheerful low or a quiet high, and did you respond to shifts rather than locking into one level?==
 
 ## Failure mode this prevents
 
-Confusing status with emotion and locking into one level. A cheerful person can play low and a quiet person high; the game trains deliberate reading and response, which emotion-playing replaces.
+Confusing status with emotion and locking into one level. A cheerful person can play low and a quiet person high; ==the game trains deliberate reading and response, which emotion-playing replaces.==
 
 ## Reflection prompts
 
-- Which shift forced you furthest from your comfort level?
-- What information gave your character temporary status, and how did you hold it?
-- Where did you mistake feeling for playing?
+- ==Which shift forced you furthest from your comfort level?==
+- ==What information gave your character temporary status, and how did you hold it?==
+- ==Where did you mistake feeling for playing?==
 
 ## Source
 

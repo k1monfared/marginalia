@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Players disbelieve that status is transmitted and repaired below awareness, so they try to perform it consciously and badly. Freeze everyone mid-scene, move people around like furniture, and let them resume: the instant effortless adjustments they then make prove connectivities exist whether anyone believes in them or not.
+==Players disbelieve that status is transmitted and repaired below awareness, so they try to perform it consciously and badly.== Freeze everyone mid-scene, ==move people around like furniture==, and let them resume: the instant effortless adjustments they then make ==prove connectivities exist whether anyone believes in them or not.==
 
 ## The move
 
@@ -33,13 +33,13 @@ Players disbelieve that status is transmitted and repaired below awareness, so t
 
 ## Signal it landed
 
-On 'Okay, you can move' the frozen pair adjusts instantly, effortlessly and unconsciously until they find a correct relation to each other and to the group, and the class can trace the trigger chain (touched face, rotated foot) through the whole room. Absence of the dance is equally legible: connectivities suppressed by grief, hostility or 'acting' tell coach and players something needs fixing.
+On 'Okay, you can move' the frozen pair adjusts instantly, effortlessly and unconsciously until they find a correct relation to each other and to the group, ==and the class can trace the trigger chain (touched face, rotated foot) through the whole room.== Absence of the dance is equally legible: connectivities suppressed by grief, hostility or 'acting' tell coach and players something needs fixing.
 
 ## Probe before & after
 
-Before: ask the class to freeze mid-posture exactly as they were caught rather than arranging themselves prettily, and keep their eye direction fixed.
+Before: ==ask the class to freeze mid-posture exactly as they were caught rather than arranging themselves prettily==, and keep their eye direction fixed.
 
-After: ask the relocated volunteer what changed. Hostility flipping to friendliness without a decision is the lesson landing.
+After: ask the relocated volunteer what changed. ==Hostility flipping to friendliness without a decision is the lesson landing.==
 
 ## Failure mode this prevents
 
@@ -47,9 +47,9 @@ Treating status as a conscious performance layered on top of interaction: the de
 
 ## Reflection prompts
 
-- What did you adjust before you noticed adjusting?
-- How did it feel to be moved like furniture?
-- Where do you suppress your own connectivities?
+- ==What did you adjust before you noticed adjusting?==
+- ==How did it feel to be moved like furniture?==
+- ==Where do you suppress your own connectivities?==
 
 ## Source
 

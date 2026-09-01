@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your technicians and Judges play terrified, convinced one visible mistake will shame them. Deliver the pestering speech straight to the techies: no one's complaining about you, you're supposed to make several screw-ups per match, Theatresports is disposable theatre. Abuse the Judges for caution within players' earshot, so bad decisions become hard to resent, and watch timid support roles turn into the source of the magic.
+==Your technicians and Judges play terrified, convinced one visible mistake will shame them.== ==Deliver the pestering speech straight to the techies: no one's complaining about you, you're supposed to make several screw-ups per match, Theatresports is disposable theatre.== ==Abuse the Judges for caution within players' earshot, so bad decisions become hard to resent, and watch timid support roles turn into the source of the magic.==
 
 ## The move
 
@@ -35,19 +35,19 @@ Techies assert themselves mid-show without apology: doors open onto blasts of or
 
 ## Probe before & after
 
-Before: ask "do our support roles believe error is fatal here?" If yes, expect timidity until you re-license it.
+==Before: ask "do our support roles believe error is fatal here?"== ==If yes, expect timidity until you re-license it.==
 
-After: ask "which techie invention changed a scene tonight, and who got blamed for it?"
+==After: ask "which techie invention changed a scene tonight, and who got blamed for it?"==
 
 ## Failure mode this prevents
 
-Timidity in support roles, and the resentment system where players blame technicians for weak shows: both dissolve when error is licensed from above and Judges are scolded in earshot.
+Timidity in support roles, ==and the resentment system where players blame technicians for weak shows: both dissolve when error is licensed from above and Judges are scolded in earshot.==
 
 ## Reflection prompts
 
-- Where in your production chain does fear slow decisions?
-- What did the last glorious mistake make possible?
-- Who benefits when the Judge is allowed to take risks?
+- ==Where in your production chain does fear slow decisions?==
+- ==What did the last glorious mistake make possible?==
+- ==Who benefits when the Judge is allowed to take risks?==
 
 ## Source
 

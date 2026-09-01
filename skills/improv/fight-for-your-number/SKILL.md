@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes lack status conflict because nobody wants to be the one who grabs power. Secret numbers make dominance a private assignment: Ones must dominate, Threes must submit, and family casting guarantees collisions no polite player would create on purpose. Sons get elevated unwillingly to Number One by Mum, three sisters try to out-submit each other.
+==Your scenes lack status conflict because nobody wants to be the one who grabs power.== Secret numbers make dominance a private assignment: Ones must dominate, Threes must submit, ==and family casting guarantees collisions no polite player would create on purpose.== Sons get elevated unwillingly to Number One by Mum, three sisters try to out-submit each other.
 
 ## The move
 
@@ -29,23 +29,23 @@ Your scenes lack status conflict because nobody wants to be the one who grabs po
 
 ## Signal it landed
 
-Visible jockeying toward the secret targets: Ones battle over who commands the Twos, Twos herd their Threes, Threes look up to everybody while angling for a Two to relate to. Afterwards each player can say how close they got to their number.
+Visible jockeying toward the secret targets: Ones battle over who commands the Twos, Twos herd their Threes, Threes look up to everybody while angling for a Two to relate to. ==Afterwards each player can say how close they got to their number.==
 
 ## Probe before & after
 
-Before: ask players to keep the number truly secret and to pursue it even when it costs the scene's comfort, since half-hearted numbers produce mush.
+Before: ask players to keep the number truly secret and ==to pursue it even when it costs the scene's comfort, since half-hearted numbers produce mush.==
 
-After: ask each player whether they achieved their number and where the battle peaked. Did the Twos find their Threes?
+After: ask each player whether they achieved their number ==and where the battle peaked.== Did the Twos find their Threes?
 
 ## Failure mode this prevents
 
-Status played at the wrong magnitude: some Threes become so submissive they look as if they wandered in from another pecking order, so tell them not to behave like Eights.
+==Status played at the wrong magnitude==: some Threes become so submissive they look as if they wandered in from another pecking order, so tell them not to behave like Eights.
 
 ## Reflection prompts
 
-- What was it like pursuing a target nobody else knew?
-- Where did your number conflict with your natural habit?
-- Who read your number first, and how?
+- ==What was it like pursuing a target nobody else knew?==
+- ==Where did your number conflict with your natural habit?==
+- ==Who read your number first, and how?==
 
 ## Source
 

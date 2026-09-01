@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You have a student whose lips shape one word while he announces a safer replacement. Fire quick prompts and after each answer immediately ask what the first word was, and make him say that one. The questioning must be immediate because first answers never reach long-term memory, so later the student will deny ever substituting anything.
+
+==You have a student whose lips shape one word while he announces a safer replacement.== Fire quick prompts and after each answer immediately ask what the first word was, and make him say that one. The questioning must be immediate because first answers never reach long-term memory, so later the student will deny ever substituting anything.
+
 
 ## The move
 
@@ -27,23 +29,33 @@ You have a student whose lips shape one word while he announces a safer replacem
 
 ## Signal it landed
 
+
 The buried answer comes out ("Sunflower") and the student is visibly amazed it was in him. Repeating one word without shame ("A pebble with a hole in it") shows the originality requirement has lost its grip.
+
 
 ## Probe before & after
 
-Before: ask whether you will question immediately after every answer, before memory of the first thought decays, and whether the class has been told that whatever occurs to them is acceptable.
 
-After: ask the student how the spoken answers compared with the recovered first ones, and whether the gap shrank over the session. A student still gaping and claiming to have thought of nothing needs "Say it, I can see that you did think of it".
+==Before: ask whether you will question immediately after every answer, before memory of the first thought decays, and whether the class has been told that whatever occurs to them is acceptable.==
+
+==After: ask the student how the spoken answers compared with the recovered first ones, and whether the gap shrank over the session.==
+
+==A student still gaping and claiming to have thought of nothing needs "Say it, I can see that you did think of it".==
+
 
 ## Failure mode this prevents
 
-Substitution: replacing every first thought with an improved one. Teaching her to accept the first idea will make her seem far more inventive, because the ideas were always arriving and being turned away at the door.
+
+==Substitution: replacing every first thought with an improved one.== Teaching her to accept the first idea will make her seem far more inventive, because the ideas were always arriving and being turned away at the door.
+
 
 ## Reflection prompts
 
-- What was the last first answer you suppressed, and what replaced it?
-- Did the gap between first thought and spoken answer shrink as the drill ran?
-- What did it cost you to say "pebble" twice in a row?
+
+- ==What was the last first answer you suppressed, and what replaced it?==
+- ==Did the gap between first thought and spoken answer shrink as the drill ran?==
+- ==What did it cost you to say "pebble" twice in a row?==
+
 
 ## Source
 

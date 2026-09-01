@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Self-consciousness blocks a group that won't commit to full-body playing. Move the acting to fingers: middle and index walking an alien planet, gloved-hand monsters scrabbling in, phasers on kill, scale jumps up to a grieving giant operated through a Barbie doll. Nobody is ever self-conscious about their fingers' acting, so absorption is instant and operators stand undefended at once.
+==Self-consciousness blocks a group that won't commit to full-body playing.== Move the acting to fingers: middle and index walking an alien planet, gloved-hand monsters scrabbling in, phasers on kill, scale jumps up to a grieving giant operated through a Barbie doll. Nobody is ever self-conscious about their fingers' acting, so absorption is instant and operators stand undefended at once.
 
 ## The move
 
@@ -37,17 +37,17 @@ Operators commit instantly and stay undefended: creatures interact at full stake
 
 Before: clear the floor as planet surface and check sight lines, since the form suits only smallish theatres.
 
-After: did anyone apologize for their fingers? Undefended playing means no apologies, just squeaky dialogue and dead monsters flopping onto their backs.
+After: ==did anyone apologize for their fingers?== ==Undefended playing means no apologies, just squeaky dialogue and dead monsters flopping onto their backs.==
 
 ## Failure mode this prevents
 
-Hiding the hands: do not hide them, the sight of hands being creatures IS the spectacle, and concealing them throws away both the comedy and the absorption.
+Hiding the hands: do not hide them, ==the sight of hands being creatures IS the spectacle, and concealing them throws away both the comedy and the absorption.==
 
 ## Reflection prompts
 
-- When did you stop minding that fingers were doing the acting?
-- What did the tiny voice permit you to attempt?
-- What does this prove about where your self-consciousness lives?
+- ==When did you stop minding that fingers were doing the acting?==
+- ==What did the tiny voice permit you to attempt?==
+- ==What does this prove about where your self-consciousness lives?==
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want a public, competitive version of the noun drill that burns anxiety off with laughter. Team A challenges Team B, a player names disconnected objects for twenty seconds, and spectators count each one aloud, booing the perceived princess-castle link when a connection sneaks through. It is really a warm-up for Link the Items wearing a costume.
+==You want a public, competitive version of the noun drill that burns anxiety off with laughter.== Team A challenges Team B, a player names disconnected objects for twenty seconds, and spectators count each one aloud, booing the perceived princess-castle link when a connection sneaks through. It is really a warm-up for Link the Items ==wearing a costume.==
 
 ## The move
 
@@ -32,23 +32,23 @@ You want a public, competitive version of the noun drill that burns anxiety off 
 
 ## Signal it landed
 
-Enough laughter fills the room that anxiety cannot survive it: players contorting at item six as if wrestling invisible opponents get cheered rather than pitied, boos land on connections, and performers come off buzzing instead of ashamed.
+Enough laughter fills the room that anxiety cannot survive it: players contorting at item six as if wrestling invisible opponents ==get cheered rather than pitied,== boos land on connections, and ==performers come off buzzing instead of ashamed.==
 
 ## Probe before & after
 
-Before: ask "will this room laugh at struggle or fall quiet?" If quiet, fix that first.
+==Before: ask "will this room laugh at struggle or fall quiet?"== ==If quiet, fix that first.==
 
-After: ask "did the counting pull the audience into the game or leave them judging?"
+==After: ask "did the counting pull the audience into the game or leave them judging?"==
 
 ## Failure mode this prevents
 
-Anxiety without discharge: the soloist straining in silence while spectators judge instead of counting along, which turns a warm-up into an ordeal.
+==Anxiety without discharge: the soloist straining in silence while spectators judge instead of counting along, which turns a warm-up into an ordeal.==
 
 ## Reflection prompts
 
-- At which count did your censor grab the wheel?
-- What did the boos teach you about hidden connecting?
-- Why does public struggle amuse here instead of shaming?
+- ==At which count did your censor grab the wheel?==
+- ==What did the boos teach you about hidden connecting?==
+- ==Why does public struggle amuse here instead of shaming?==
 
 ## Source
 

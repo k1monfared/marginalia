@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your masters hit like metronomes: rage, smack, rage, smack, each beat predictable and therefore dead. The Wheel of Tension first makes the inner rhythm conscious, clap, wait twenty or thirty seconds without counting until something prompts the next clap, then hands the release to a trainer who decides HIT NOW or NOT YET and drives builds through brandy-stealing discoveries and withheld blows.
+
+==Your masters hit like metronomes: rage, smack, rage, smack, each beat predictable and therefore dead.== ==The Wheel of Tension first makes the inner rhythm conscious, clap, wait twenty or thirty seconds without counting until something prompts the next clap, then hands the release to a trainer who decides HIT NOW or NOT YET and drives builds through brandy-stealing discoveries and withheld blows.==
+
 
 ## The move
 
@@ -28,23 +30,31 @@ Your masters hit like metronomes: rage, smack, rage, smack, each beat predictabl
 
 ## Signal it landed
 
-Hits stop falling on the beat: builds lengthen, false summits multiply, calm-the-balloon-down follows let-it-go-berserk, and release lands where the trainer feels the wave crest rather than where the clock says. Masters meet their own inner wheel directly, that uncounted moment when you know it is time, and learn both to obey it and to survive having it overridden.
+
+==Hits stop falling on the beat: builds lengthen, false summits multiply, calm-the-balloon-down follows let-it-go-berserk, and release lands where the trainer feels the wave crest rather than where the clock says.== ==Masters meet their own inner wheel directly, that uncounted moment when you know it is time, and learn both to obey it and to survive having it overridden.==
+
 
 ## Probe before & after
 
-Before: ask "can I wait without counting for the moment that says clap again?" If you are subdividing seconds, you are metronoming already.
 
-After: ask "could anyone in the audience predict the next hit?" Predictability means the wheel got replaced by a clock and the trainer's interference failed.
+==Before: ask "can I wait without counting for the moment that says clap again?" If you are subdividing seconds, you are metronoming already.==
+
+==After: ask "could anyone in the audience predict the next hit?" Predictability means the wheel got replaced by a clock and the trainer's interference failed.==
+
 
 ## Failure mode this prevents
 
-Metronomic violence: hits delivered on schedule with builds that always run the same length, tension draining unnoticed between beats. The related error is delaying past the crest, missing the wave, and hitting anyway on stale air instead of letting the tension subside for a fresh build.
+
+==Metronomic violence: hits delivered on schedule with builds that always run the same length, tension draining unnoticed between beats.== ==The related error is delaying past the crest, missing the wave, and hitting anyway on stale air instead of letting the tension subside for a fresh build.==
+
 
 ## Reflection prompts
 
-- What did the wheel feel like when the trainer said NOT YET?
-- How did your servant play against an unpredictable release?
-- Where does your timing run on clocks instead of crests?
+
+- ==What did the wheel feel like when the trainer said NOT YET?==
+- ==How did your servant play against an unpredictable release?==
+- ==Where does your timing run on clocks instead of crests?==
+
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students block, seek approval, or kill ideas automatically and cannot see it happening. Before teaching acceptance, order the wrong thing done with total enthusiasm: kill every idea you're offered, then debrief how the killing felt. Return to normal playing and the negativity, now conscious, gets recognized the moment it occurs by accident. The risks are non-existent: students just become more objective and better able to modify their behaviour.
+==Your students block, seek approval, or kill ideas automatically and cannot see it happening.== ==Before teaching acceptance, order the wrong thing done with total enthusiasm: kill every idea you're offered, then debrief how the killing felt.== Return to normal playing and the negativity, now conscious, gets recognized the moment it occurs by accident. The risks are non-existent: students just become more objective and better able to modify their behaviour.
 
 ## The move
 
@@ -31,23 +31,23 @@ Your students block, seek approval, or kill ideas automatically and cannot see i
 
 ## Signal it landed
 
-The room is in a good mood, and in later scenes students catch themselves mid-block and laugh instead of defending. Objectivity replaces protectiveness, which is the outcome the source promises from doing it wrong.
+The room is in a good mood, ==and in later scenes students catch themselves mid-block and laugh instead of defending.== Objectivity replaces protectiveness, which is the outcome the source promises from doing it wrong.
 
 ## Probe before & after
 
-Before: ask "which symptom will you rehearse, and can you perform it enthusiastically?" A half-hearted murder of ideas teaches nothing.
+==Before: ask "which symptom will you rehearse, and can you perform it enthusiastically?"== ==A half-hearted murder of ideas teaches nothing.==
 
-After: ask "when did you catch the accidental version after rehearsing the deliberate one?"
+==After: ask "when did you catch the accidental version after rehearsing the deliberate one?"==
 
 ## Failure mode this prevents
 
-Unconscious negativity: blocking and idea-killing invisible to the person doing it, which no lecture reaches but deliberate rehearsal makes visible.
+==Unconscious negativity: blocking and idea-killing invisible to the person doing it, which no lecture reaches but deliberate rehearsal makes visible.==
 
 ## Reflection prompts
 
-- What did killing ideas on purpose teach about doing it by accident?
-- Why did doing it wrong lighten the mood?
-- Which of your faults deserves an enthusiastic rehearsal?
+- ==What did killing ideas on purpose teach about doing it by accident?==
+- ==Why did doing it wrong lighten the mood?==
+- ==Which of your faults deserves an enthusiastic rehearsal?==
 
 ## Source
 

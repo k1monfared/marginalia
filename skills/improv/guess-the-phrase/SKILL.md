@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want a filler game that drills precise, indirect communication. Send the guesser out of earshot, agree on a well-known phrase or song title, and play successive short scenes that convey it without mentioning any keyword: birds of a feather flock together arriving through migration talk, baronial finches, duck hunts, and an ornithology club. Each wrong guess is not a failure but the cue for the next angle of attack.
+==You want a filler game that drills precise, indirect communication.== Send the guesser out of earshot, agree on a well-known phrase or song title, and play successive short scenes that convey it without mentioning any keyword: birds of a feather flock together arriving through migration talk, baronial finches, duck hunts, and an ornithology club. ==Each wrong guess is not a failure but the cue for the next angle of attack.==
 
 ## The move
 
@@ -32,23 +32,23 @@ You want a filler game that drills precise, indirect communication. Send the gue
 
 ## Signal it landed
 
-Wrong guesses land close and collect their laugh or groan ('The early worm gets the bird?'), and a new scene begins instantly, attacking from another angle. The audience tracks both the concealment and the approach, cheering when the phrase finally surfaces, and no keyword slips out on the way.
+Wrong guesses ==land close== and collect their laugh or groan ('The early worm gets the bird?'), and a new scene begins instantly, attacking from another angle. ==The audience tracks both the concealment and the approach,== cheering when the phrase finally surfaces, and no keyword slips out on the way.
 
 ## Probe before & after
 
 Before: ask "is the phrase famous enough to generate scenes?" Obscure proverbs are useless, while 'Like a Virgin' can suggest scenes in the back seat of a car, or human sacrifices.
 
-After: ask "did each rejected guess genuinely redirect the next scene, or did we repeat the same angle louder?" Repeating an association means the players are stuck, not communicating.
+After: ask =="did each rejected guess genuinely redirect the next scene, or did we repeat the same angle louder?"== ==Repeating an association means the players are stuck, not communicating.==
 
 ## Failure mode this prevents
 
-Announcing instead of communicating: letting a keyword slip, or milking one association across every scene so the guesser receives the same clue four times. The game trains the sideways route to a meaning you are forbidden to name.
+==Announcing instead of communicating: letting a keyword slip, or milking one association across every scene so the guesser receives the same clue four times.== ==The game trains the sideways route to a meaning you are forbidden to name.==
 
 ## Reflection prompts
 
-- Which wrong guess taught you the most about the hidden phrase?
-- What made a scene legible without its keyword?
-- Where else do you repeat an angle instead of finding a new one?
+- ==Which wrong guess taught you the most about the hidden phrase?==
+- ==What made a scene legible without its keyword?==
+- ==Where else do you repeat an angle instead of finding a new one?==
 
 ## Source
 

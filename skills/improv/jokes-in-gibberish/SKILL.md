@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players tell stories past the laugh or punch too early because they run timing off an internal script. Translating jokes into gibberish strips the words away and forces the build-up to the climax to come from the listeners' faces alone. Introduce it as advanced work or your students may get discouraged.
+==Your players tell stories past the laugh or punch too early because they run timing off an internal script.== Translating jokes into gibberish strips the words away and forces the build-up to the climax to come from the listeners' faces alone. Introduce it as advanced work or your students may get discouraged.
 
 ## The move
 
@@ -34,19 +34,19 @@ The release lands where the listeners expect it: laughter arrives on the punchli
 
 ## Probe before & after
 
-Before: ask players to choose jokes whose shape they know cold, so all attention is free for the listeners.
+Before: ==ask players to choose jokes whose shape they know cold, so all attention is free for the listeners.==
 
 After: did the laugh land on release? Where in the build did you correct course, and what told you?
 
 ## Failure mode this prevents
 
-Continuing past the point where listeners expect the punchline: speaking on schedule instead of reading the room, which no amount of verbal wit can fix.
+Continuing past the point where listeners expect the punchline: ==speaking on schedule instead of reading the room, which no amount of verbal wit can fix.==
 
 ## Reflection prompts
 
-- Which listener did you time yourself on?
-- What did holding back feel like in your body?
-- What happened the moment you released too late?
+- ==Which listener did you time yourself on?==
+- ==What did holding back feel like in your body?==
+- ==What happened the moment you released too late?==
 
 ## Source
 

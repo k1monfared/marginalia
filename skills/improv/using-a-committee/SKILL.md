@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students suspect the audience is the enemy, or the audience suspects the players ignore them. Seat a committee of volunteers in control and give the rest of the class a voice: applause for suggestions they like, Mmmmmm for adequate ones, Ugh at suggestions that thwart us. Committees turn devious and reduce stories to hazards, students report a mental reversal when changing seats, and interactive chains like the girl-and-crocodile show what serving the audience actually looks like.
+==Your students suspect the audience is the enemy, or the audience suspects the players ignore them.== ==Seat a committee of volunteers in control and give the rest of the class a voice: applause for suggestions they like, Mmmmmm for adequate ones, Ugh at suggestions that thwart us.== Committees turn devious and reduce stories to hazards, students report a mental reversal when changing seats, and interactive chains like the girl-and-crocodile show what serving the audience actually looks like.
 
 ## The move
 
@@ -37,19 +37,19 @@ The class votes audibly and committees adjust course, hazard-chains get booed in
 
 ## Probe before & after
 
-Before: ask "has the class agreed that failure isn't punishing here?" Build that atmosphere first, storytelling is difficult.
+==Before: ask "has the class agreed that failure isn't punishing here?"== Build that atmosphere first, storytelling is difficult.
 
-After: ask "which suggestions drew applause: hazards or interactions?"
+==After: ask "which suggestions drew applause: hazards or interactions?"==
 
 ## Failure mode this prevents
 
-Hazard-stacking: devious committees reducing storytelling to arbitrary dangers that thwart the audience instead of meeting its needs, with performers resisting control rather than receiving it.
+==Hazard-stacking:== devious committees reducing storytelling to arbitrary dangers that thwart the audience instead of meeting its needs, ==with performers resisting control rather than receiving it.==
 
 ## Reflection prompts
 
-- How did the applause change your suggesting?
-- What reversed in your head when you changed seats?
-- Where did the committee serve us, and where itself?
+- ==How did the applause change your suggesting?==
+- ==What reversed in your head when you changed seats?==
+- ==Where did the committee serve us, and where itself?==
 
 ## Source
 

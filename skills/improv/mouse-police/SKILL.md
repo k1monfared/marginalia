@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-Covert-animal characters (graduates of Being Animals Stage Two) stay safely tucked away and never get tested. Animal Police arrive on a report, householders deny everything while leaking traits (excessive sibilants, not blinking, mouse patties in the fridge), cover blows, and the caught animal goes completely animal. As entertainment the catch is mandatory.
+Covert-animal characters (graduates of Being Animals Stage Two) ==stay safely tucked away and never get tested.== Animal Police arrive on a report, householders deny everything while leaking traits (excessive sibilants, not blinking, mouse patties in the fridge), cover blows, and the caught animal goes completely animal. As entertainment the catch is mandatory.
 
 ## The move
 
@@ -38,19 +38,19 @@ Householders leak traits under questioning without confessing, and at the catch 
 
 ## Probe before & after
 
-Before: agree which clues exist and who leaks what, so the police have something to find without having to invent everything.
+Before: ==agree which clues exist and who leaks what, so the police have something to find without having to invent everything.==
 
-After: did the audience get its pay-off? How long did covert behavior hold before pressure found the crack?
+After: did the audience get its pay-off? ==How long did covert behavior hold before pressure found the crack?==
 
 ## Failure mode this prevents
 
-Confessing early or resisting capture past the blow: without a catch the audience gets no pay-off, and half-hearted animality at the unmasking wastes the whole build.
+==Confessing early or resisting capture past the blow==: without a catch the audience gets no pay-off, ==and half-hearted animality at the unmasking wastes the whole build.==
 
 ## Reflection prompts
 
-- Which leaked trait gave you away first?
-- What did going completely animal feel like after holding still?
-- What does your own concealment cost you daily?
+- ==Which leaked trait gave you away first?==
+- ==What did going completely animal feel like after holding still?==
+- ==What does your own concealment cost you daily?==
 
 ## Source
 

@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-You are teaching actors who indicate emotion instead of experiencing it, pretence-actors who have never fallen in front of an audience. This RADA invention drops them through a floor: confident entrance, glasses on, catastrophic misrecognition, frantic apology, a door that will not open. It can turn people into crumbling wrecks in a short time.
+==You are teaching actors who indicate emotion instead of experiencing it, pretence-actors who have never fallen in front of an audience.== This RADA invention drops them through a floor: confident entrance, glasses on, catastrophic misrecognition, frantic apology, a door that will not open. It can turn people into crumbling wrecks in a short time.
 
 ## The move
 
@@ -32,23 +32,23 @@ You are teaching actors who indicate emotion instead of experiencing it, pretenc
 
 ## Signal it landed
 
-The emotion is real: apologises, dropping in status frantically, wrestling a stuck door for ten seconds. The re-entry structure proves repeatability, each new wrong audience (staff-room, psychiatrist, God) reopening the collapse without warm-up.
+The emotion is real: apologises, dropping in status frantically, wrestling a stuck door for ten seconds. ==The re-entry structure proves repeatability, each new wrong audience (staff-room, psychiatrist, God) reopening the collapse without warm-up.==
 
 ## Probe before & after
 
-Before: ask whether the class understands people are allowed to get upset without being called exhibitionistic, and never push anyone into playing it.
+Before: ==ask whether the class understands people are allowed to get upset without being called exhibitionistic, and never push anyone into playing it.==
 
-After: ask what happened to the actor's technique when the status dropped through the floor. For students who held back, run the re-entry chain (tea chat, glasses on, collapse again) until the drop stops requiring courage.
+After: ==ask what happened to the actor's technique when the status dropped through the floor. For students who held back, run the re-entry chain (tea chat, glasses on, collapse again) until the drop stops requiring courage.==
 
 ## Failure mode this prevents
 
-Indicated embarrassment: acting flustered from outside while the body stays safe. A ten-second wrestle with a stuck door produces the real thing, which is why the revelation lands hardest on students who always pretended.
+==Indicated embarrassment: acting flustered from outside while the body stays safe. A ten-second wrestle with a stuck door produces the real thing, which is why the revelation lands hardest on students who always pretended.==
 
 ## Reflection prompts
 
-- Where did pretending stop and something real begin?
-- What did the stuck door do that no line could?
-- Which wrong audience dropped you lowest?
+- ==Where did pretending stop and something real begin?==
+- ==What did the stuck door do that no line could?==
+- ==Which wrong audience dropped you lowest?==
 
 ## Source
 

@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your improvisers sit waiting for good offers and discard ordinary ones, so scenes starve while everyone waits for better material. Pair them and rule that an inconsequential remark must produce the maximum possible effect. It proves in one run that idea quality was never the engine: intensity was.
+
+==Your improvisers sit waiting for good offers and discard ordinary ones, so scenes starve while everyone waits for better material.== Pair them and rule that an inconsequential remark must produce the maximum possible effect. ==It proves in one run that idea quality was never the engine: intensity was.==
+
 
 ## The move
 
@@ -27,23 +29,33 @@ Your improvisers sit waiting for good offers and discard ordinary ones, so scene
 
 ## Signal it landed
 
-Three or four sentences fill ten minutes and astonish an audience, and players start volunteering crummy remarks precisely because they have seen what the partner does with them.
+
+==Three or four sentences fill ten minutes and astonish an audience, and players start volunteering crummy remarks precisely because they have seen what the partner does with them.==
+
 
 ## Probe before & after
 
-Before: ask whether both players accept the design, that it doesn't matter how crummy the idea is, what matters is the intensity of the reaction.
 
-After: ask which ordinary offer detonated best and whether any reaction felt too small. If a Tuesday got only a shrug, the overacceptor was still grading offers instead of igniting them.
+==Before: ask whether both players accept the design, that it doesn't matter how crummy the idea is, what matters is the intensity of the reaction.==
+
+==After: ask which ordinary offer detonated best and whether any reaction felt too small.==
+
+==If a Tuesday got only a shrug, the overacceptor was still grading offers instead of igniting them.==
+
 
 ## Failure mode this prevents
 
-Grading offers: waiting for good material and underplaying ordinary material. Overaccepting converts the dullest possible line into an entire scene, on demand.
+
+==Grading offers: waiting for good material and underplaying ordinary material.== ==Overaccepting converts the dullest possible line into an entire scene, on demand.==
+
 
 ## Reflection prompts
 
-- Which boring offer surprised you with how much it contained?
-- What stopped you reacting at full intensity, if anything?
-- Where in your work are you waiting for a better offer than the one you got?
+
+- ==Which boring offer surprised you with how much it contained?==
+- ==What stopped you reacting at full intensity, if anything?==
+- ==Where in your work are you waiting for a better offer than the one you got?==
+
 
 ## Source
 

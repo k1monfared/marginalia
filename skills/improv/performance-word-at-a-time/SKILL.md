@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Your Word-at-a-Time pairs can talk but they cannot travel: the story turns into two heads gossiping on a bare stage, "we go to the market where we buy bread," with nothing acted. You want the words and the bodies making one story. This form forces narration and action into the same channel, and the closed-eyes variants push the inner reality from vague to vivid.
+==Your Word-at-a-Time pairs can talk but they cannot travel: the story turns into two heads gossiping on a bare stage, "we go to the market where we buy bread," with nothing acted.== ==You want the words and the bodies making one story.== ==This form forces narration and action into the same channel, and the closed-eyes variants push the inner reality from vague to vivid.==
 
 ## The move
 
@@ -40,9 +40,9 @@ The pair moves: they enter caves, carry flashlights, hear singing and go find th
 
 ## Probe before & after
 
-Before: ask "can this pair walk and talk at the same time yet, or do they still freeze when narrating?" If they cannot, plan to prompt with physical commands first.
+==Before: ask "can this pair walk and talk at the same time yet, or do they still freeze when narrating?"== ==If they cannot, plan to prompt with physical commands first.==
 
-After: ask "where were they when the story ended?" If they were still standing where they started, the words ran off without the bodies. Ask "what did you see with your eyes shut?"
+==After: ask "where were they when the story ended?"== ==If they were still standing where they started, the words ran off without the bodies.== ==Ask "what did you see with your eyes shut?"==
 
 ## Failure mode this prevents
 
@@ -54,9 +54,9 @@ The prompting chain from the source: "Have flashlights!" / "Taking our flashligh
 
 ## Reflection prompts
 
-- Where did our words outrun our bodies, and what physical command would have reunited them?
-- What changed when the eyes closed?
-- Did we let the story's monster actually reach us?
+- ==Where did our words outrun our bodies, and what physical command would have reunited them?==
+- ==What changed when the eyes closed?==
+- ==Did we let the story's monster actually reach us?==
 
 ## Source
 

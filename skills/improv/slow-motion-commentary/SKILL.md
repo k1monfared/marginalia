@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your solo performers race ahead hunting good ideas while their bodies idle, or move robotically through slow-motion drills. A sports commentator who mixes trivia, wild excitement, deprecation and silence anchors everyone to the event as it happens. Later, lay commentary onto normal-speed scenes as side-coaching too intrusive to deliver directly ('that's the third idea he's killed').
+==Your solo performers race ahead hunting good ideas while their bodies idle, or move robotically through slow-motion drills.== A sports commentator who mixes trivia, wild excitement, deprecation and silence anchors everyone to the event as it happens. Later, lay commentary onto normal-speed scenes as side-coaching too intrusive to deliver directly ('that's the third idea he's killed').
 
 ## The move
 
@@ -48,9 +48,9 @@ Searching ahead for ideas, which the body-in-the-present blocks automatically, p
 
 ## Reflection prompts
 
-- What did the room feel like at one inch per five seconds?
-- Which commentary mode served the mover best?
-- What happened in you when the commentary predicted your disaster?
+- ==What did the room feel like at one inch per five seconds?==
+- ==Which commentary mode served the mover best?==
+- ==What happened in you when the commentary predicted your disaster?==
 
 ## Source
 

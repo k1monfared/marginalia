@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your players perform behind closed shutters: lids dropped defensively, self-consciousness high, warmth low. Wide Eyes runs scenes and then whole parties with the lids raised even on downward glances, and the shift is immediate, more enthusiasm, larger gestures, less fear of the space, with onlookers catching the infection, most of them wide-eyed themselves without being told.
+
+==Your players perform behind closed shutters: lids dropped defensively, self-consciousness high, warmth low.== ==Wide Eyes runs scenes and then whole parties with the lids raised even on downward glances, and the shift is immediate, more enthusiasm, larger gestures, less fear of the space, with onlookers catching the infection, most of them wide-eyed themselves without being told.==
+
 
 ## The move
 
@@ -31,23 +33,31 @@ Your players perform behind closed shutters: lids dropped defensively, self-cons
 
 ## Signal it landed
 
-Scenes soften and open: friends meeting after long separation play bigger and braver the moment the eyes widen, mixed parties feel the asymmetry physically, and self-consciousness drops because everyone concentrates on what they are doing rather than on your opinion of them. The audience wants to protect whatever looks at it like that, which is why tight eyes suit baddies and nobody else.
+
+==Scenes soften and open: friends meeting after long separation play bigger and braver the moment the eyes widen, mixed parties feel the asymmetry physically, and self-consciousness drops because everyone concentrates on what they are doing rather than on your opinion of them.== ==The audience wants to protect whatever looks at it like that, which is why tight eyes suit baddies and nobody else.==
+
 
 ## Probe before & after
 
-Before: ask "can I widen by relaxing rather than by forcing?" The unnaturally wide professional stare, the 'blob on a boiled egg', is shouting all the time.
 
-After: ask "is the pupil fully exposed with no white above or below it?" That is the open, trusting, friendly eye, anything strained reads as its opposite.
+==Before: ask "can I widen by relaxing rather than by forcing?" The unnaturally wide professional stare, the 'blob on a boiled egg', is shouting all the time.==
+
+==After: ask "is the pupil fully exposed with no white above or below it?" That is the open, trusting, friendly eye, anything strained reads as its opposite.==
+
 
 ## Failure mode this prevents
 
-Defensive lid-closing: the grown-up habit that trades away childhood's impossible-to-refuse plea for guarded neutrality, plus its parody, the professional bulge that shouts constantly. Harpo, Goldie Hawn, Benny Hill, and Nina Hagen kept or used the wide eye, and tight eyes close the audience's hearts along with your own.
+
+==Defensive lid-closing: the grown-up habit that trades away childhood's impossible-to-refuse plea for guarded neutrality, plus its parody, the professional bulge that shouts constantly.== ==Harpo, Goldie Hawn, Benny Hill, and Nina Hagen kept or used the wide eye, and tight eyes close the audience's hearts along with your own.==
+
 
 ## Reflection prompts
 
-- What did widening cost you, and what arrived in its place?
-- How did the room treat you differently at maximum exposure?
-- Which situations in life trigger the lid-drop first?
+
+- ==What did widening cost you, and what arrived in its place?==
+- ==How did the room treat you differently at maximum exposure?==
+- ==Which situations in life trigger the lid-drop first?==
+
 
 ## Source
 

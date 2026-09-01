@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students cannot hear their own hesitation habits and resist being told about them. Demonstrate instead: one syllable moved from sentence-start to sentence-middle changes how powerful a speaker sounds. Many people unconsciously substitute um or elongate the sound when you assign them the short er, because they cling to self-importance.
+==Your students cannot hear their own hesitation habits and resist being told about them. Demonstrate instead: one syllable moved from sentence-start to sentence-middle changes how powerful a speaker sounds.== Many people unconsciously substitute um or elongate the sound when you assign them the short er, because they cling to self-importance.
 
 ## The move
 
@@ -29,23 +29,23 @@ Your students cannot hear their own hesitation habits and resist being told abou
 
 ## Signal it landed
 
-Listeners reliably rate each placement differently although they cannot say what changed. Watch for resistance: students asked to use the short er quietly swap in um or stretch the vowel, which is the experiment working on them.
+Listeners reliably rate each placement differently although they cannot say what changed. ==Watch for resistance:== students asked to use the short er quietly swap in um or stretch the vowel, ==which is the experiment working on them.==
 
 ## Probe before & after
 
-Before: ask whether the class agrees to report impressions before analysing, since the effect dies under dissection.
+Before: ==ask whether the class agrees to report impressions before analysing, since the effect dies under dissection.==
 
-After: ask listeners what differed between versions, expecting "nothing I can name", then let students try all three placements themselves. The short er invites interruption, the long er says do not interrupt me even though I have not thought what to say yet.
+After: ==ask listeners what differed between versions, expecting "nothing I can name", then let students try all three placements themselves.== The short er invites interruption, the long er says do not interrupt me even though I have not thought what to say yet.
 
 ## Failure mode this prevents
 
-Inaudible self-sabotage: hesitation habits that lower status below the level of awareness. Naming one syllable makes the whole mechanism visible and controllable.
+==Inaudible self-sabotage: hesitation habits that lower status below the level of awareness. Naming one syllable makes the whole mechanism visible and controllable.==
 
 ## Reflection prompts
 
-- Which version felt false to say, and which felt powerful?
-- Did you catch yourself substituting um?
-- Where does your own er usually sit?
+- ==Which version felt false to say, and which felt powerful?==
+- ==Did you catch yourself substituting um?==
+- ==Where does your own er usually sit?==
 
 ## Source
 

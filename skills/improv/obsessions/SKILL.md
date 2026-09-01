@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Actors indicate feelings ('worried', 'scared') instead of being possessed by them. Choose an obsession (Instant Death is the default teaching version) and sustain its sounds the WHOLE scene: gasps, pants, screams jerk the body about, attention leaps especially to the space BEHIND where worst terrors or delights lurk just outside peripheral vision.
+==Actors indicate feelings ('worried', 'scared') instead of being possessed by them.== Choose an obsession (Instant Death is the default teaching version) and sustain its sounds the WHOLE scene: gasps, pants, screams jerk the body about, attention leaps especially to the space BEHIND where worst terrors or delights lurk just outside peripheral vision.
 
 ## The move
 
@@ -48,9 +48,9 @@ Thinking instead of reading, which kills the game: planning ahead, repeating hal
 
 ## Reflection prompts
 
-- What was in the room behind you just now?
-- What did the sustained sound do that imagining couldn't?
-- How did the straight partner's normality feed your obsession?
+- ==What was in the room behind you just now?==
+- ==What did the sustained sound do that imagining couldn't?==
+- ==How did the straight partner's normality feed your obsession?==
 
 ## Source
 

@@ -36,19 +36,19 @@ Rescues fire instantly and invisibly (ghosted players get eye contact within mom
 
 ## Probe before & after
 
-Before: frame it kindly ('It's really a friendship game') and make participation optional: panic is the material, coercion isn't.
+Before: frame it kindly ('It's really a friendship game') and make participation optional: ==panic is the material, coercion isn't.==
 
 After: were you rejected? If not, name the links you built and the moment you rescued somebody. If yes, what did the group say about why?
 
 ## Failure mode this prevents
 
-The secret caution that isolates actors and makes movies look unreal: talking in generals, bossing, crossing legs away, folding arms, clutching furniture and yourself, all the small withdrawals that keep a group imaginary.
+The secret caution that isolates actors and makes movies look unreal: talking in generals, bossing, crossing legs away, folding arms, clutching furniture and yourself, ==all the small withdrawals that keep a group imaginary.==
 
 ## Reflection prompts
 
-- Which rescue did you fire without deciding to?
-- What did being ghosted feel like in your body?
-- What changed in the room once nobody was pretending?
+- ==Which rescue did you fire without deciding to?==
+- ==What did being ghosted feel like in your body?==
+- ==What changed in the room once nobody was pretending?==
 
 ## Source
 

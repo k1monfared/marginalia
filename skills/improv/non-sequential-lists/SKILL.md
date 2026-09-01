@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your students' lists run cat, dog, kennel, house, table, chair, sofa, each item chained to the last by habit. Demand disconnected objects instead, house, waterfall, mandrake-root, Grinling Gibbons, Wellington Boot, and let them sweat and mentally skid over what Margarine has to do with Shirley Temple. The inability to censor such lists is precisely what makes the coming games feel enticingly risky.
+==Your students' lists run cat, dog, kennel, house, table, chair, sofa, each item chained to the last by habit.== ==Demand disconnected objects instead, house, waterfall, mandrake-root, Grinling Gibbons, Wellington Boot, and let them sweat and mentally skid over what Margarine has to do with Shirley Temple.== The inability to censor such lists is precisely what makes the coming games feel enticingly risky.
 
 ## The move
 
@@ -32,13 +32,13 @@ Your students' lists run cat, dog, kennel, house, table, chair, sofa, each item 
 
 ## Signal it landed
 
-Real skids appear: laughter, sweating, protests about Margarine and Shirley Temple, followed by longer runs of genuinely unconnected items. Listers start noticing their own chains and rejecting them mid-list.
+Real skids appear: laughter, sweating, protests about Margarine and Shirley Temple, ==followed by longer runs of genuinely unconnected items.== ==Listers start noticing their own chains and rejecting them mid-list.==
 
 ## Probe before & after
 
-Before: ask "say ten objects aloud right now and count how many are chained."
+==Before: ask "say ten objects aloud right now and count how many are chained."==
 
-After: ask "which word did you most want to swap for something safer?" That swap is the censor at work.
+==After: ask "which word did you most want to swap for something safer?"== ==That swap is the censor at work.==
 
 ## Failure mode this prevents
 
@@ -46,9 +46,9 @@ Automatic chaining and the censorship behind it: the mind's demand that everythi
 
 ## Reflection prompts
 
-- Where does your thinking refuse disconnection?
-- What did the urge to censor feel like?
-- What survived once the chains were banned?
+- ==Where does your thinking refuse disconnection?==
+- ==What did the urge to censor feel like?==
+- ==What survived once the chains were banned?==
 
 ## Source
 

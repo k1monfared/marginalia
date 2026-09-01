@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players tolerate direction badly: the moment someone controls them they wall themselves off. He Said/She Said forces the transaction into the open, you tell your partner what to do and then add a line of dialogue, and being controlled becomes the game rather than the threat. Introduce it when students are in a good mood, warn them it is easy for small children but difficult for adults, and expect about forty minutes to master it.
+==Your players tolerate direction badly: the moment someone controls them they wall themselves off.== ==He Said/She Said forces the transaction into the open,== you tell your partner what to do and then add a line of dialogue, ==and being controlled becomes the game rather than the threat==. Introduce it when students are in a good mood, warn them it is easy for small children but difficult for adults, and expect about forty minutes to master it.
 
 ## The move
 
@@ -33,13 +33,13 @@ Your players tolerate direction badly: the moment someone controls them they wal
 
 ## Signal it landed
 
-Instructions and dialogue interleave cleanly, first the line of dialogue, then the direction, and players work closely together instead of controlling from a distance. Confusion gets spelled out rather than resented ("So the confusion lies in us, not in the instructions"), the scenes turn bold and comical, thrown to the floor, knelt upon, dragged to the sink, and the pair discovers the comfort underneath the coercion: your partner can't really control you against your will.
+==Instructions and dialogue interleave cleanly,== first the line of dialogue, then the direction, and players work closely together instead of controlling from a distance. Confusion gets spelled out rather than resented ("So the confusion lies in us, not in the instructions"), the scenes turn bold and comical, thrown to the floor, knelt upon, dragged to the sink, ==and the pair discovers the comfort underneath the coercion:== your partner can't really control you against your will.
 
 ## Probe before & after
 
 Before: ask "will I add my own line of dialogue after each instruction, and accept the directions coming back at me?" The order matters: dialogue first, then the stage direction.
 
-After: ask "where did we minimize interaction?" The named defences are describing what the partner already does, giving yourself the stage directions, and paragraphing so the partner cannot control you, and catching them out loud is the game's real curriculum.
+After: ask "where did we minimize interaction?" The named defences are describing what the partner already does, giving yourself the stage directions, and paragraphing so the partner cannot control you, ==and catching them out loud is the game's real curriculum==.
 
 ## Failure mode this prevents
 
@@ -47,9 +47,9 @@ Erecting walls against intrusion: controlling from a distance ("She said, climbi
 
 ## Reflection prompts
 
-- Which defence did you reach for when the control got uncomfortable?
-- What changed when you let yourself be handled onstage?
-- Why does the line of dialogue come before the instruction, and what breaks if the order flips?
+- ==Which defence did you reach for when the control got uncomfortable?==
+- ==What changed when you let yourself be handled onstage?==
+- ==Why does the line of dialogue come before the instruction, and what breaks if the order flips?==
 
 ## Source
 

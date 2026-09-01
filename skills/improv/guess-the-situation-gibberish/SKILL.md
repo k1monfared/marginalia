@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Lingering gibberish anxiety survives in players who have learned the mechanics but still brace when the words stop. Send a guesser out, agree a situation, and have him improvise aloud in English among gibberish speakers he treats as fully understood. Failing is public but so entertaining that even beginners don't mind, and blunder after blunder sweeps the qualms away through sheer need to communicate.
+Lingering gibberish anxiety ==survives in players who have learned the mechanics but still brace when the words stop.== Send a guesser out, agree a situation, and have him improvise aloud in English among gibberish speakers he treats as fully understood. Failing is public but so entertaining that even beginners don't mind, and blunder after blunder sweeps the qualms away through sheer need to communicate.
 
 ## The move
 
@@ -44,13 +44,13 @@ After: take the guesser's full report, then ask the players whether they communi
 
 ## Failure mode this prevents
 
-Leaking the secret verbally or playing politely instead of urgently: both starve the guesser of signals and turn the game into charades with no stakes.
+Leaking the secret verbally or playing politely instead of urgently: ==both starve the guesser of signals and turn the game into charades with no stakes.==
 
 ## Reflection prompts
 
-- Which behavior of yours landed hardest on the guesser?
-- What was it like to misunderstand everything with total confidence?
-- Did failing publicly cost you anything?
+- ==Which behavior of yours landed hardest on the guesser?==
+- ==What was it like to misunderstand everything with total confidence?==
+- ==Did failing publicly cost you anything?==
 
 ## Source
 

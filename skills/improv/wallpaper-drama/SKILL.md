@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your two-handers stall in one register, usually mild grievance, and marking time reads as dead air. Wallpaper Drama cycles the relationship through positive, neutral, and negative with all three states given equal value, the birthday egg-whisk loved, shrugged at, fought over, then reconciled over egg-nog. It was spun off from transition work and built for improvised soap operas, where interest must survive scenes that are technically about nothing.
+
+==Your two-handers stall in one register, usually mild grievance, and marking time reads as dead air.== ==Wallpaper Drama cycles the relationship through positive, neutral, and negative with all three states given equal value, the birthday egg-whisk loved, shrugged at, fought over, then reconciled over egg-nog.== ==It was spun off from transition work and built for improvised soap operas, where interest must survive scenes that are technically about nothing.==
+
 
 ## The move
 
@@ -31,23 +33,31 @@ Your two-handers stall in one register, usually mild grievance, and marking time
 
 ## Signal it landed
 
-The cycle turns without jumps: gratitude cools through politeness into grievance, grievance confesses its way back through neutral ('I took the egg-whisk out of the kitchen drawer') towards warmth, and no single mood dominates because all three get full value. Interest survives scenes of pure marking time, which is the whole trick, and the coach's prods drop into an engine already turning.
+
+==The cycle turns without jumps: gratitude cools through politeness into grievance, grievance confesses its way back through neutral ('I took the egg-whisk out of the kitchen drawer') towards warmth, and no single mood dominates because all three get full value.== ==Interest survives scenes of pure marking time, which is the whole trick, and the coach's prods drop into an engine already turning.==
+
 
 ## Probe before & after
 
-Before: ask "can I give positive, neutral, and negative the same weight?" Left to themselves beginners slide between negative and neutral and avoid being positive, so the warmth needs policing.
 
-After: ask "did we travel through all three states, or park in two?" A drama that never returns to positive has stopped morphing and stalled in grievance.
+==Before: ask "can I give positive, neutral, and negative the same weight?" Left to themselves beginners slide between negative and neutral and avoid being positive, so the warmth needs policing.==
+
+==After: ask "did we travel through all three states, or park in two?" A drama that never returns to positive has stopped morphing and stalled in grievance.==
+
 
 ## Failure mode this prevents
 
-Avoiding the positive: the beginner drift that flattens the cycle into chronic complaint. The other failure is jumping between states without passing through neutral, transitions that teleport instead of travel.
+
+==Avoiding the positive: the beginner drift that flattens the cycle into chronic complaint.== ==The other failure is jumping between states without passing through neutral, transitions that teleport instead of travel.==
+
 
 ## Reflection prompts
 
-- Which state did you resist entering, and what did it cost the cycle?
-- What carried you through neutral without a jump?
-- Where do you refuse the return to positive?
+
+- ==Which state did you resist entering, and what did it cost the cycle?==
+- ==What carried you through neutral without a jump?==
+- ==Where do you refuse the return to positive?==
+
 
 ## Source
 

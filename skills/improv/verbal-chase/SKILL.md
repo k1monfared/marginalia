@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players wilt when dialogue leaps arbitrarily, demanding sensible setups before they will answer anything. Fire unrelated questions, umbrella in the living room, egg whisk, where were you at ten minutes after midnight, and require the answerer to connect every leap. Speed matters: questions slightly too fast for normal thought, and ignore content entirely however embarrassing, just keep jerking answers out. The more insane the questions, the better.
+==Your players wilt when dialogue leaps arbitrarily, demanding sensible setups before they will answer anything.== ==Fire unrelated questions, umbrella in the living room, egg whisk, where were you at ten minutes after midnight, and require the answerer to connect every leap.== Speed matters: questions slightly too fast for normal thought, and ignore content entirely however embarrassing, just keep jerking answers out. The more insane the questions, the better.
 
 ## The move
 
@@ -38,9 +38,9 @@ Answers arrive connected and instant, insane questions draw sane justifications,
 
 ## Probe before & after
 
-Before: ask "can you ask faster than your partner can think, without cruelty?"
+==Before: ask "can you ask faster than your partner can think, without cruelty?"==
 
-After: ask "who worked harder, asker or answerer?" If the asker did all the work, swap roles and rerun.
+==After: ask "who worked harder, asker or answerer?"== ==If the asker did all the work, swap roles and rerun.==
 
 ## Failure mode this prevents
 
@@ -48,9 +48,9 @@ Refusal to justify leaps, plus its twin, the lazy questioner supplying closed st
 
 ## Reflection prompts
 
-- Which question forced your best invention?
-- What did you suppress to keep answering?
-- Why is asking well harder than answering?
+- ==Which question forced your best invention?==
+- ==What did you suppress to keep answering?==
+- ==Why is asking well harder than answering?==
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You are teaching status through the body and want students to feel its extremes before refining individual signals. Demonstrate the crouch that guards the jugular and underbelly, then the cherub posture that offers neck and chest to the room. Learners find both shapes startling to hold, and feeling why is the introduction to status as mammal behaviour rather than mannerism.
+==You are teaching status through the body and want students to feel its extremes before refining individual signals.== Demonstrate the crouch that guards the jugular and underbelly, then the cherub posture that offers neck and chest to the room. Learners find both shapes startling to hold, ==and feeling why is the introduction to status as mammal behaviour rather than mannerism.==
 
 ## The move
 
@@ -30,23 +30,23 @@ You are teaching status through the body and want students to feel its extremes 
 
 ## Signal it landed
 
-Onlookers react immediately and involuntarily to each shape: the crouch reads as feeble, the cherub as disarmingly open. Under challenge, you can watch the body choose between straightening and sliding into crouch without a word being spoken.
+==Onlookers react immediately and involuntarily to each shape: the crouch reads as feeble, the cherub as disarmingly open.== Under challenge, you can watch the body choose between straightening and sliding into crouch without a word being spoken.
 
 ## Probe before & after
 
-Before: ask whether the class understands these are protective and yielding patterns, not character impressions, and whether players are willing to hold an uncomfortable shape while others watch.
+Before: ==ask whether the class understands these are protective and yielding patterns, not character impressions, and whether players are willing to hold an uncomfortable shape while others watch.==
 
-After: ask which posture your own body resisted and where it leaked when challenged. Run the drill variations: attack a player in crouch and watch the slide deepen, attack one in cherub and coach the straightening that refuses to fold.
+After: ==ask which posture your own body resisted and where it leaked when challenged. Run the drill variations: attack a player in crouch and watch the slide deepen, attack one in cherub and coach the straightening that refuses to fold.==
 
 ## Failure mode this prevents
 
-Playing status with the face while the torso tells the truth. Full-body signatures make leakage impossible to hide, and the challenge drills expose anyone whose high status crumbles the moment pressure arrives.
+==Playing status with the face while the torso tells the truth. Full-body signatures make leakage impossible to hide, and the challenge drills expose anyone whose high status crumbles the moment pressure arrives.==
 
 ## Reflection prompts
 
-- Which shape was harder to hold, and how long before it slipped?
-- What happened in your chest when you were attacked in cherub?
-- Which posture does your habitual stance already resemble?
+- ==Which shape was harder to hold, and how long before it slipped?==
+- ==What happened in your chest when you were attacked in cherub?==
+- ==Which posture does your habitual stance already resemble?==
 
 ## Source
 

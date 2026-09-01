@@ -15,7 +15,7 @@ related:
 
 ## When to reach for this
 
-Your performer holds an activity but drifts inside it, sighing while failing to open the egg, running for a first-aid box mid-emergency. This follow-on drill from Staying with It trains the trainer to catch those excursions and blow one up into a whole new activity on command. Use it when scenes need momentum that comes from the action itself rather than from plot.
+==Your performer holds an activity but drifts inside it, sighing while failing to open the egg, running for a first-aid box mid-emergency.== This follow-on drill from Staying with It trains the trainer to catch those excursions and blow one up into a whole new activity on command. ==Use it when scenes need momentum that comes from the action itself rather than from plot.==
 
 ## The move
 
@@ -31,23 +31,23 @@ Your performer holds an activity but drifts inside it, sighing while failing to 
 
 ## Signal it landed
 
-An 'Advance!' catches real drift and the performer answers 'What are you doing?' with the new action, not the old one: she has moved from the egg to sighing, then makes sighing interesting before the next command finds her again. The chain runs without a planned destination.
+An 'Advance!' catches real drift and the performer answers 'What are you doing?' with the new action, not the old one: she has moved from the egg to sighing, then makes sighing interesting before the next command finds her again. ==The chain runs without a planned destination.==
 
 ## Probe before & after
 
-Before: ask the trainer to watch silently until a genuine excursion appears, since commanding an advance on nothing teaches evasion.
+Before: ask the trainer to watch silently ==until a genuine excursion appears, since commanding an advance on nothing teaches evasion.==
 
-After: ask 'What are you doing now?' If the answer names the newest action and it is already more interesting than the last, the advance landed.
+After: ask 'What are you doing now?' ==If the answer names the newest action and it is already more interesting than the last, the advance landed.==
 
 ## Failure mode this prevents
 
-Excursions left unexpanded: the sigh stays a sigh and the scene idles. Worse is the planned advance, jumping to a prepared idea instead of enlarging what the body is already doing.
+==Excursions left unexpanded: the sigh stays a sigh and the scene idles.== ==Worse is the planned advance, jumping to a prepared idea instead of enlarging what the body is already doing.==
 
 ## Reflection prompts
 
-- What was the excursion you had drifted into without noticing?
-- Which advance most surprised you?
-- How long could the chain have gone on?
+- ==What was the excursion you had drifted into without noticing?==
+- ==Which advance most surprised you?==
+- ==How long could the chain have gone on?==
 
 ## Source
 

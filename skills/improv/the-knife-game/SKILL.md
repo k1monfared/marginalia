@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-A scene needs the concealed self made literal, sex made monstrous, or aliens born onstage. Handle the mimed knife as very sharp, ram it into the forehead, drag the blade down at right angles to the flesh, rip the slit open with birthy gasping, and ease the new distorted face out feature by grotesque feature. Seldom used: save it for special occasions.
+
+==A scene needs the concealed self made literal, sex made monstrous, or aliens born onstage.== Handle the mimed knife as very sharp, ram it into the forehead, drag the blade down at right angles to the flesh, rip the slit open with birthy gasping, and ease the new distorted face out feature by grotesque feature. Seldom used: save it for special occasions.
+
 
 ## The move
 
@@ -34,23 +36,33 @@ A scene needs the concealed self made literal, sex made monstrous, or aliens bor
 
 ## Signal it landed
 
-The sounds carry it: birthy gasping and howling release emotion in onlookers, the peel completes on excited pleasurable sounds, and the newborn body adores itself (stroked in mirrors, leaping with enormous energy) or goes reptilian and slits the partner open.
+
+==The sounds carry it: birthy gasping and howling release emotion in onlookers, the peel completes on excited pleasurable sounds, and the newborn body adores itself (stroked in mirrors, leaping with enormous energy) or goes reptilian and slits the partner open.==
+
 
 ## Probe before & after
 
-Before: agree the frame (babysitter, honeymoon motel, room-mate alien) and who skins whom, since the game needs its occasion chosen deliberately.
 
-After: did the sounds do the work? Was the new body adored, feared, or both?
+==Before: agree the frame (babysitter, honeymoon motel, room-mate alien) and who skins whom, since the game needs its occasion chosen deliberately.==
+
+==After: did the sounds do the work?==
+
+==Was the new body adored, feared, or both?==
+
 
 ## Failure mode this prevents
 
-Casual deployment and thin sounds: seldom used means SAVE IT FOR SPECIAL OCCASIONS, and under-sounded skins turn astounding violence into mime-class calisthenics.
+
+==Casual deployment and thin sounds: seldom used means SAVE IT FOR SPECIAL OCCASIONS, and under-sounded skins turn astounding violence into mime-class calisthenics.==
+
 
 ## Reflection prompts
 
-- What emerged in the new body that the old one had hidden?
-- What did the sounds release that movement alone couldn't?
-- Why does this game need scarcity to work?
+
+- ==What emerged in the new body that the old one had hidden?==
+- ==What did the sounds release that movement alone couldn't?==
+- ==Why does this game need scarcity to work?==
+
 
 ## Source
 

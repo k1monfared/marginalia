@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-You need volume generation on demand: titles, synopses, twists, sequels. The executive keeps pointing until a title lands, then mines the winning movie for anything: back-of-box copy, casting, reviews, a played-out scene.
+==You need volume generation on demand:== titles, synopses, twists, sequels. The executive keeps pointing until a title lands, then mines the winning movie for anything: back-of-box copy, casting, reviews, a played-out scene.
 
 ## The move
 
@@ -27,23 +27,23 @@ You need volume generation on demand: titles, synopses, twists, sequels. The exe
 
 ## Signal it landed
 
-Weak titles get skipped by continued pointing and a landing title triggers instant expansion; players generate material about an object nobody invented until seconds before.
+Weak titles get skipped by continued pointing and a landing title triggers instant expansion; ==players generate material about an object nobody invented until seconds before.==
 
 ## Probe before & after
 
-Before: take the genre from the audience so nobody pitches from a private stockpile.
+Before: take the genre from the audience ==so nobody pitches from a private stockpile.==
 
-After: did the executive keep pointing past dead titles without stalling the room?
+After: ==did the executive keep pointing past dead titles without stalling the room?==
 
 ## Failure mode this prevents
 
-Freezing on a mediocre title and trying to rescue it. The form's engine is abundance: another pointer, another pitch, until something lands.
+==Freezing on a mediocre title and trying to rescue it. The form's engine is abundance: another pointer, another pitch, until something lands.==
 
 ## Reflection prompts
 
-- What made a title land versus get pointed past?
-- How did you expand a movie you had thought of one second earlier?
-- Where else does rapid-then-deep serve you?
+- ==What made a title land versus get pointed past?==
+- ==How did you expand a movie you had thought of one second earlier?==
+- ==Where else does rapid-then-deep serve you?==
 
 ## Source
 

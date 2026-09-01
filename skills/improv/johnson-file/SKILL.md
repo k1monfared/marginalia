@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Players wait for good offers and blame bad ones for dead scenes. Hand someone an invisible file: there are no bad offers, only poor follow-ups, and importance declared specifically enough heightens anything.
+==Players wait for good offers and blame bad ones for dead scenes.== Hand someone an invisible file: there are no bad offers, only poor follow-ups, and importance declared specifically enough heightens anything.
 
 ## The move
 
@@ -35,19 +35,19 @@ Every file becomes vital ('the last piece of evidence that will clear my name'),
 
 ## Probe before & after
 
-Before: be specific about WHY the file matters to you; vagueness is the poor follow-up this drill targets.
+Before: be specific about WHY the file matters to you; ==vagueness is the poor follow-up this drill targets.==
 
-After: did you keep heightening after the first idea ran dry? That is where the lesson lives.
+After: ==did you keep heightening after the first idea ran dry? That is where the lesson lives.==
 
 ## Failure mode this prevents
 
-Treating the offer as too small to bother with. Any offer heightened specifically beats any offer judged from the outside.
+Treating the offer as too small to bother with. ==Any offer heightened specifically beats any offer judged from the outside.==
 
 ## Reflection prompts
 
-- At what point did the invisible file become real to you?
-- What was your third heightening, after the obvious one?
-- Which current 'bad offer' in your work might just lack heightening?
+- ==At what point did the invisible file become real to you?==
+- ==What was your third heightening, after the obvious one?==
+- ==Which current 'bad offer' in your work might just lack heightening?==
 
 ## Source
 

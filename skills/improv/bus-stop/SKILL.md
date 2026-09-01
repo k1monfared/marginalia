@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players can make characters but cannot sustain them next to someone else's. The bench rotation forces each new arrival to hold a distinct character while the seated player slowly absorbs their characteristics until they can exit as them.
+==Your players can make characters but cannot sustain them next to someone else's.== The bench rotation forces each new arrival to hold a distinct character while the seated player slowly absorbs their characteristics until they can exit as them.
 
 ## The move
 
@@ -40,17 +40,17 @@ Each takeover completes: player 1 exits having genuinely adopted player 2's trai
 
 Before: commit to a character nobody has played yet tonight, however aggressive or odd.
 
-After: could the audience see the moment your characteristics began transferring? Even aggressive characters kept listening to everyone on stage.
+After: ==could the audience see the moment your characteristics began transferring?== Even aggressive characters kept listening to everyone on stage.
 
 ## Failure mode this prevents
 
-Reusing a character or tactic, and playing AT the bench instead of listening to it. The absorption only works if the entering character is legible and alive.
+Reusing a character or tactic, and playing AT the bench instead of listening to it. ==The absorption only works if the entering character is legible and alive.==
 
 ## Reflection prompts
 
-- Whose characteristics were hardest to adopt, and what resisted?
-- How did staying seated change what you noticed?
-- Where is your repertoire quietly repeating itself?
+- ==Whose characteristics were hardest to adopt, and what resisted?==
+- ==How did staying seated change what you noticed?==
+- ==Where is your repertoire quietly repeating itself?==
 
 ## Source
 

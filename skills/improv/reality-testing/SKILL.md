@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Classroom gibberish stays safe and hollow because nothing real hangs on being believed. Send students out pretending to speak no English, or clutching a dirty paper with a fake address: strangers who send them off in some definite direction supply stakes no classroom can manufacture. Desperation not to be rumbled generates the most authentic gibberish there is.
+==Classroom gibberish stays safe and hollow because nothing real hangs on being believed.== Send students out pretending to speak no English, or clutching a dirty paper with a fake address: strangers who send them off in some definite direction ==supply stakes no classroom can manufacture.== Desperation not to be rumbled generates the most authentic gibberish there is.
 
 ## The move
 
@@ -29,23 +29,23 @@ Classroom gibberish stays safe and hollow because nothing real hangs on being be
 
 ## Signal it landed
 
-The gibberish turns authentic under pressure: the student commits completely, and passers-by respond with definite directions rather than confusion, proof that the sounds carried intention.
+The gibberish turns authentic under pressure: ==the student commits completely==, and passers-by respond with definite directions ==rather than confusion, proof that the sounds carried intention.==
 
 ## Probe before & after
 
-Before: ask yourself whether you can stay committed when a stranger stares, since the paper must matter to you or the test proves nothing.
+Before: ==ask yourself whether you can stay committed when a stranger stares, since the paper must matter to you or the test proves nothing.==
 
-After: were you ever close to dropping the act, and what pulled you through? Did a stranger actually send you somewhere?
+After: ==were you ever close to dropping the act, and what pulled you through?== Did a stranger actually send you somewhere?
 
 ## Failure mode this prevents
 
-Retreating into English or apology at the first pressure, which confirms the gibberish was performance all along. Authenticity here comes only from needing not to be found out.
+==Retreating into English or apology at the first pressure, which confirms the gibberish was performance all along.== Authenticity here comes only from needing not to be found out.
 
 ## Reflection prompts
 
-- At what moment did the stakes turn real?
-- What did your gibberish gain from desperation?
-- How much of your fluency survives without fear?
+- ==At what moment did the stakes turn real?==
+- ==What did your gibberish gain from desperation?==
+- ==How much of your fluency survives without fear?==
 
 ## Source
 

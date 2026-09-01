@@ -45,3 +45,12 @@ These exercises deliver their content only in repeated physical practice with ot
 ## How this entry differs from the prose books
 
 No single author, no chapter saturation process. Extraction was conversion from an already-distilled compendium plus a merge pass (variant families folded into canonical skills, see `_process/merge-map.log`) and a graph pass (typed edges with verbatim evidence, see `_process/graph-candidates.log`). Sections written from source coaching notes are marked by their fidelity to the compendium's own wording rather than chapter-and-line of a book.
+
+## Provenance convention (== markers)
+
+The library's section schema (When to reach for this / Signal it landed / Probe before & after / Failure mode this prevents / Reflection prompts) is the library's, not the compendium's. Within improv skills:
+
+- **Unmarked text is the book's**, verbatim or reframed: it traces to the exercise's Goal, Setup, Rules, Notes, Coaching, or Pitfalls wording in the compendium.
+- **`==text==` is ours**: sentences or clauses the library invented, inferred, or added as facilitator framing that the source does not state. Rendered with a subtle background tint in the skills viewer.
+- "The move", "Source", "Related skills", and "Worked micro-example" are never marked; they are the source's mechanics and words throughout. Quoted fragments inside marked sentences are still the book's; the tint marks the sentence's framing as ours.
+- No content is removed by this marking; it only says whose words did the work.

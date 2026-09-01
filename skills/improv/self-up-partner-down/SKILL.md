@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Left alone, students prefer working on their own status or on the partner's, and stick to one pole until the talk goes monochrome. Prescribe deliberate alternation: a Self Up/Partner Down run ('Look at my essay! You'd swear it was printed professionally'), then its mirror ('You've got such a wonderful memory. I'm boring you, aren't I?'). Alternation adds transitions and makes you seem more creative.
+Left alone, students prefer working on their own status or on the partner's, ==and stick to one pole until the talk goes monochrome.== Prescribe deliberate alternation: a Self Up/Partner Down run ('Look at my essay! You'd swear it was printed professionally'), then its mirror ('You've got such a wonderful memory. I'm boring you, aren't I?'). Alternation adds transitions and makes you seem more creative.
 
 ## The move
 
@@ -26,23 +26,23 @@ Left alone, students prefer working on their own status or on the partner's, and
 
 ## Signal it landed
 
-The conversation develops pivots: each reversal of direction produces a visible transition, and the exchange reads as a relationship changing gear rather than one long brag or one long apology.
+==The conversation develops pivots==: each reversal of direction produces a visible transition, ==and the exchange reads as a relationship changing gear rather than one long brag or one long apology.==
 
 ## Probe before & after
 
-Before: ask each player which pole they hide in when left alone, since knowing your default makes the alternation deliberate.
+Before: ==ask each player which pole they hide in when left alone==, since knowing your default makes the alternation deliberate.
 
-After: count your reversals. Did each flip change the temperature of the exchange?
+After: ==count your reversals. Did each flip change the temperature of the exchange?==
 
 ## Failure mode this prevents
 
-Camping on one strategy: all Self Up becomes a speech, all Partner Up becomes flattery. Monochrome status work is what makes players feel uncreative when they are only stuck.
+==Camping on one strategy: all Self Up becomes a speech, all Partner Up becomes flattery.== ==Monochrome status work is what makes players feel uncreative when they are only stuck.==
 
 ## Reflection prompts
 
-- Which direction was harder to reverse out of?
-- What did the pivot do to your partner's next line?
-- Where does your real conversation habitually sit?
+- ==Which direction was harder to reverse out of?==
+- ==What did the pivot do to your partner's next line?==
+- ==Where does your real conversation habitually sit?==
 
 ## Source
 

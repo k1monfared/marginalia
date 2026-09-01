@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes open vague: no place, no persons, just two voices. Thirty seconds, two players, and one requirement: establish a clear Where and a clear Who. No problem, no resolution, just a platform.
+==Your scenes open vague: no place, no persons, just two voices.== Thirty seconds, two players, and one requirement: establish a clear Where and a clear Who. No problem, no resolution, just a platform.
 
 ## The move
 
@@ -35,17 +35,17 @@ Every scene start gives the audience a specific place and specific people within
 
 Before: accept that being funny is not the goal of this drill.
 
-After: could an observer say where we are and who these people are? Clarity beats funny; humour then emerges from specific characters interacting in a specific place.
+After: ==could an observer say where we are and who these people are?== Clarity beats funny; humour then emerges from specific characters interacting in a specific place.
 
 ## Failure mode this prevents
 
-Hunting for a joke before establishing the platform, which leaves scenes generic. Jump into position even without an idea, per the source.
+Hunting for a joke before establishing the platform, ==which leaves scenes generic.== Jump into position even without an idea, per the source.
 
 ## Reflection prompts
 
-- What did you sacrifice when you committed to specificity early?
-- Which came first for you naturally, Where or Who?
-- How much of the later scene was handed to you by a strong opening choice?
+- ==What did you sacrifice when you committed to specificity early?==
+- ==Which came first for you naturally, Where or Who?==
+- ==How much of the later scene was handed to you by a strong opening choice?==
 
 ## Source
 

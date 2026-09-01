@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-You are teaching people who believe stories must be plotted in advance. Let them build a stable routine first (washing up, mountaineering, taking goodies to Grandma), then interrupt it as stupidly as they like. It doesn't matter how stupidly you interrupt a routine, you will be automatically creating a narrative, and people will listen.
+
+==You are teaching people who believe stories must be plotted in advance.== Let them build a stable routine first (washing up, mountaineering, taking goodies to Grandma), then interrupt it as stupidly as they like. It doesn't matter how stupidly you interrupt a routine, you will be automatically creating a narrative, and people will listen.
+
 
 ## The move
 
@@ -27,23 +29,35 @@ You are teaching people who believe stories must be plotted in advance. Let them
 
 ## Signal it landed
 
-The interruption produces story instead of chaos: crashed planes, snowed-up cannibalism, growing feathers, all instantly consequential because the routine established stakes first. Audiences lean in at exactly the moment of interruption.
+
+==The interruption produces story instead of chaos: crashed planes, snowed-up cannibalism, growing feathers, all instantly consequential because the routine established stakes first.== ==Audiences lean in at exactly the moment of interruption.==
+
 
 ## Probe before & after
 
-Before: ask whether the pair can build a genuinely boring, stable routine first, since interrupting nothing produces nothing.
 
-After: ask whether the surprise was incorporated or cancelled. Update stale fairy-tale interruptions when they turn predictable: the princess should become a frog herself, the knight should kill the virgin and deflower the dragon. The clown crawling under the sheet beside Caliban is Shakespeare's proof that the very last sensible move is therefore the best.
+==Before: ask whether the pair can build a genuinely boring, stable routine first, since interrupting nothing produces nothing.==
+
+==After: ask whether the surprise was incorporated or cancelled.==
+
+==Update stale fairy-tale interruptions when they turn predictable: the princess should become a frog herself, the knight should kill the virgin and deflower the dragon.==
+
+==The clown crawling under the sheet beside Caliban is Shakespeare's proof that the very last sensible move is therefore the best.==
+
 
 ## Failure mode this prevents
 
-Cancelling: introducing material and then neutralising it before it can mean anything. The revenge-row rewrite shows the difference between an empty scene and one where the interruption is allowed to be real.
+
+==Cancelling: introducing material and then neutralising it before it can mean anything.== ==The revenge-row rewrite shows the difference between an empty scene and one where the interruption is allowed to be real.==
+
 
 ## Reflection prompts
 
-- What did your interruption cost the routine, and was the price paid?
-- Did anything get cancelled that deserved to develop?
-- How stupid were you willing to be, and what happened?
+
+- ==What did your interruption cost the routine, and was the price paid?==
+- ==Did anything get cancelled that deserved to develop?==
+- ==How stupid were you willing to be, and what happened?==
+
 
 ## Source
 

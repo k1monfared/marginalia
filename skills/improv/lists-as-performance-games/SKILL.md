@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Lists work in class but die in front of an audience because spectators can't anticipate what's coming. Announce each instruction loudly in a detached way BEFORE obeying it, so items like 'invade his space' create audible anticipation, or enlist volunteers to read instructions while steering toward some sort of story. Johnstone notes lists are not really suited to public performance, but these two versions manage it.
+==Lists work in class but die in front of an audience because spectators can't anticipate what's coming.== Announce each instruction loudly in a detached way BEFORE obeying it, so items like 'invade his space' create audible anticipation, or enlist volunteers to read instructions while steering toward some sort of story. Johnstone notes lists are not really suited to public performance, ==but these two versions manage it.==
 
 ## The move
 
@@ -30,23 +30,23 @@ Lists work in class but die in front of an audience because spectators can't ant
 
 ## Signal it landed
 
-The audience laughs ahead of the action as well as at it: announced items build visible anticipation, obedience lands as pay-off, and volunteers reading instructions start steering with the confidence of co-authors.
+The audience laughs ahead of the action as well as at it: announced items build visible anticipation, ==obedience lands as pay-off, and volunteers reading instructions start steering with the confidence of co-authors.==
 
 ## Probe before & after
 
-Before: rehearse the detached announcement tone, since selling the item spoils the control-by-outside-force effect.
+Before: rehearse the detached announcement tone, ==since selling the item spoils the control-by-outside-force effect.==
 
-After: did laughter precede actions or only follow them? Anticipation arriving first means the engine is running.
+After: ==did laughter precede actions or only follow them?== ==Anticipation arriving first means the engine is running.==
 
 ## Failure mode this prevents
 
-Obeying silently, which hides the mechanism and wastes the anticipation: an audience that can't see the instruction coming has nothing to look forward to.
+==Obeying silently, which hides the mechanism and wastes the anticipation: an audience that can't see the instruction coming has nothing to look forward to.==
 
 ## Reflection prompts
 
-- What did you feel obeying an order announced to the room?
-- How did the volunteers' steering change your playing?
-- What other games hide their engines from the audience?
+- ==What did you feel obeying an order announced to the room?==
+- ==How did the volunteers' steering change your playing?==
+- ==What other games hide their engines from the audience?==
 
 ## Source
 

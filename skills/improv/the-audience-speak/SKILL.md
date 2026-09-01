@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want the whole theatre improvising, not just the brave few. After a short One Voice demonstration, ask the audience can you speak in one voice and accept either answer as an admission that they can. Build simple scenes where the crowd plays one role, a blind date behind the fourth wall, God interviewing new arrivals in heaven, a traffic cop issuing the whole audience a speeding ticket.
+
+==You want the whole theatre improvising, not just the brave few.== After a short One Voice demonstration, ask the audience can you speak in one voice and accept either answer as an admission that they can. Build simple scenes where the crowd plays one role, a blind date behind the fourth wall, God interviewing new arrivals in heaven, a traffic cop issuing the whole audience a speeding ticket.
+
 
 ## The move
 
@@ -30,17 +32,23 @@ You want the whole theatre improvising, not just the brave few. After a short On
 
 ## Signal it landed
 
-Hundreds of stretched vowels arrive together, the crowd laughs thirty seconds at its own cleverness, and no leader emerges from the mass. In a room too small, intellectuals insist on saying clever things and the unison dies, which is why critical mass decides everything.
+
+==Hundreds of stretched vowels arrive together, the crowd laughs thirty seconds at its own cleverness, and no leader emerges from the mass.== ==In a room too small, intellectuals insist on saying clever things and the unison dies, which is why critical mass decides everything.==
+
 
 ## Probe before & after
 
-Before: ask "is this crowd big enough that the mass drowns individual wit?" It worked on the main stage and died in the smaller space.
 
-After: ask "who tried to be clever, and did the crowd drown them?"
+==Before: ask "is this crowd big enough that the mass drowns individual wit?" It worked on the main stage and died in the smaller space.==
+
+==After: ask "who tried to be clever, and did the crowd drown them?"==
+
 
 ## Failure mode this prevents
 
-Cleverness in bulk: individuals hijacking the unison with witty answers, possible only where the crowd is too small to absorb them.
+
+==Cleverness in bulk: individuals hijacking the unison with witty answers, possible only where the crowd is too small to absorb them.==
+
 
 ## Worked micro-example
 
@@ -48,9 +56,11 @@ Cleverness in bulk: individuals hijacking the unison with witty answers, possibl
 
 ## Reflection prompts
 
-- What did speaking with hundreds feel like in your chest?
-- When did the unison surprise itself?
-- What made saying something stupid safe?
+
+- ==What did speaking with hundreds feel like in your chest?==
+- ==When did the unison surprise itself?==
+- ==What made saying something stupid safe?==
+
 
 ## Source
 

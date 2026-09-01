@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-Your threes rows leave half the class waiting while your keenest servants are ready for more. Extend to fives: master in the middle, servants flanking, under-servants at the ends making faces at the servants, with firing cascading down the ladder and promotions flowing up it. More players work at once, and the second layer doubles the transgression in the room.
+
+==Your threes rows leave half the class waiting while your keenest servants are ready for more.== Extend to fives: master in the middle, servants flanking, under-servants at the ends making faces at the servants, with firing cascading down the ladder and promotions flowing up it. ==More players work at once, and the second layer doubles the transgression in the room.==
+
 
 ## The move
 
@@ -35,23 +37,31 @@ Your threes rows leave half the class waiting while your keenest servants are re
 
 ## Signal it landed
 
-Both layers run simultaneously: masters fire servants, servants fire under-servants, replacements enter at the U positions, and misbehaviour gets reported up the chain rather than ignored. The tempo is that of threes, doubled.
+
+==Both layers run simultaneously: masters fire servants, servants fire under-servants, replacements enter at the U positions, and misbehaviour gets reported up the chain rather than ignored.== ==The tempo is that of threes, doubled.==
+
 
 ## Probe before & after
 
-Before: ask "has everyone mastered the threes layout?" Coaching is the same as threes, so fluency there is assumed here.
 
-After: ask "did the under-servants actually play, or coast unnoticed in the outer seats?"
+==Before: ask "has everyone mastered the threes layout?" Coaching is the same as threes, so fluency there is assumed here.==
+
+==After: ask "did the under-servants actually play, or coast unnoticed in the outer seats?"==
+
 
 ## Failure mode this prevents
 
-Coasting in the outer seats: under-servants treating the second layer as spectatorship, the same hiding that passive ensemble members do anywhere.
+
+==Coasting in the outer seats: under-servants treating the second layer as spectatorship, the same hiding that passive ensemble members do anywhere.==
+
 
 ## Reflection prompts
 
-- Which layer demanded more nerve, and why?
-- How did promotion change your playing?
-- What did reporting misbehaviour feel like?
+
+- ==Which layer demanded more nerve, and why?==
+- ==How did promotion change your playing?==
+- ==What did reporting misbehaviour feel like?==
+
 
 ## Source
 

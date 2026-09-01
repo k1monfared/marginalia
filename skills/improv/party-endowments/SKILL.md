@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your party scenes are polite chat with nothing pressing underneath. Secret endowments (stupid, smelly, attractive) plus the obligation to be courteous force discretion: you may never announce what someone is, only treat them so. Side-coaching ('Remember the present you left in the car!', 'Have a heart-attack!') then converts chat into purposes.
+==Your party scenes are polite chat with nothing pressing underneath.== Secret endowments (stupid, smelly, attractive) plus the obligation to be courteous force discretion: you may never announce what someone is, only treat them so. Side-coaching ('Remember the present you left in the car!', 'Have a heart-attack!') then converts chat into purposes.
 
 ## The move
 
@@ -50,9 +50,9 @@ Demonstrating attitudes (the host recoiling and gasping for air at the smelly gu
 
 ## Reflection prompts
 
-- Which endowment directed at you was hardest to absorb?
-- What civil solution did you invent for an uncivil problem?
-- What could the audience not fathom that made you more interesting?
+- ==Which endowment directed at you was hardest to absorb?==
+- ==What civil solution did you invent for an uncivil problem?==
+- ==What could the audience not fathom that made you more interesting?==
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-A confident improviser refuses the typist chair out of fear of blanking, one needed about a year before daring it, having seen it performed without ever learning its escape hatches. Give them the structure first: stable environment, purpose or tragic flaw, interaction with suffering and chaos, ending by reincorporation, then the ten hatches from entering the scene yourself to pretending to delete the last few sentences. Fear turns this into an ordeal only when the hatches are unknown.
+A confident improviser refuses the typist chair out of fear of blanking, one needed about a year before daring it, having seen it performed without ever learning its escape hatches. ==Give them the structure first: stable environment, purpose or tragic flaw, interaction with suffering and chaos, ending by reincorporation, then the ten hatches from entering the scene yourself to pretending to delete the last few sentences.== ==Fear turns this into an ordeal only when the hatches are unknown.==
 
 ## The move
 
@@ -43,19 +43,19 @@ Typists relax as attention shifts from keyboard to action, implicit promises get
 
 ## Probe before & after
 
-Before: ask "do you know your escape hatches by heart?" Without them the chair terrifies.
+==Before: ask "do you know your escape hatches by heart?"== Without them the chair terrifies.
 
-After: ask "what promise did the story make first, and was it kept?"
+==After: ask "what promise did the story make first, and was it kept?"==
 
 ## Failure mode this prevents
 
-Cancelling and bridging under fear of blanking: stove left on, bus missed, appointments remembered, all flight responses from a narrator who doesn't yet trust the structure to carry him.
+Cancelling and bridging under fear of blanking: stove left on, bus missed, appointments remembered, ==all flight responses from a narrator who doesn't yet trust the structure to carry him.==
 
 ## Reflection prompts
 
-- Which hatch saved you, or would have?
-- What promise did you plant and nearly forget?
-- How did typing change your narration?
+- ==Which hatch saved you, or would have?==
+- ==What promise did you plant and nearly forget?==
+- ==How did typing change your narration?==
 
 ## Source
 

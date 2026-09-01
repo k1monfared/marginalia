@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your class competes when it should cooperate, and politeness hides it. Mime picking up a rope and tug while the teacher stares out of the window so nobody can scan for approval, then stop after thirty seconds and ask why nobody has lost and some ropes have gotten longer. Replay it as do whatever you think will please your partners, and finish with the smallish student jerking the rope against the whole class into a giggling heap.
+==Your class competes when it should cooperate, and politeness hides it.== ==Mime picking up a rope and tug while the teacher stares out of the window so nobody can scan for approval, then stop after thirty seconds and ask why nobody has lost and some ropes have gotten longer.== ==Replay it as do whatever you think will please your partners, and finish with the smallish student jerking the rope against the whole class into a giggling heap.==
 
 ## The move
 
@@ -38,7 +38,7 @@ Straining and gasping fill the room without a real winner, partners start giving
 
 ## Probe before & after
 
-Before: ask "if I handed you a real rope right now, would you want to win?"
+==Before: ask "if I handed you a real rope right now, would you want to win?"==
 
 After: ask "did you give your partner the outcome they wanted?" Watch also for the Stuttgart warning tale, students trying to win at losing by charging forward and smashing bald heads together.
 
@@ -48,9 +48,9 @@ Inappropriate competitiveness: needing to win even at mimed cooperation, and its
 
 ## Reflection prompts
 
-- What did your rope want, and who decided?
-- How did it feel to be pulled over willingly?
-- Where do you compete inside cooperative work?
+- ==What did your rope want, and who decided?==
+- ==How did it feel to be pulled over willingly?==
+- ==Where do you compete inside cooperative work?==
 
 ## Source
 

@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
+
 You are teaching story construction to people who freeze when told "make up a story", because the instruction presents an unbounded problem. Give them actors instead of paper: the playwright dictates every word and action live. "Describe a routine and then interrupt it" presents no problem, and the teacher can watch exactly where each would-be writer's blocking begins.
+
 
 ## The move
 
@@ -27,23 +29,33 @@ You are teaching story construction to people who freeze when told "make up a st
 
 ## Signal it landed
 
-The playwright stops narrating events elsewhere and keeps action advancing between the actors onstage: water splashing under the chair instead of an illness cured offstage. Audiences stay interested only while action advances between the actors, otherwise theatre decays into literature.
+
+==The playwright stops narrating events elsewhere and keeps action advancing between the actors onstage: water splashing under the chair instead of an illness cured offstage.== Audiences stay interested only while action advances between the actors, otherwise theatre decays into literature.
+
 
 ## Probe before & after
 
-Before: ask whether the playwright understands the three rules, especially that cancelling (introduce trouble, cure it immediately) is forbidden, and agree the "prompt" escape hatch.
 
-After: ask which rule broke first, cancellation, diversion, or unroutine'd stalling, and correct it live as the source does: get the action back, break the routine, make the water run through him. As a story proceeds it establishes new routines which must in turn be broken.
+==Before: ask whether the playwright understands the three rules, especially that cancelling (introduce trouble, cure it immediately) is forbidden, and agree the "prompt" escape hatch.==
+
+==After: ask which rule broke first, cancellation, diversion, or unroutine'd stalling, and correct it live as the source does: get the action back, break the routine, make the water run through him.==
+
+==As a story proceeds it establishes new routines which must in turn be broken.==
+
 
 ## Failure mode this prevents
 
-Cancelling and diverting: introducing trouble then erasing it, or drifting into gossip about absent people. The dictation format makes both failures visible within seconds and fixable by instruction.
+
+==Cancelling and diverting: introducing trouble then erasing it, or drifting into gossip about absent people.== ==The dictation format makes both failures visible within seconds and fixable by instruction.==
+
 
 ## Reflection prompts
 
-- Where did your story cancel its own trouble?
-- What did breaking the routine on purpose release?
-- How did it feel to compose out loud instead of on paper?
+
+- ==Where did your story cancel its own trouble?==
+- ==What did breaking the routine on purpose release?==
+- ==How did it feel to compose out loud instead of on paper?==
+
 
 ## Source
 

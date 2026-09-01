@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You have a group that flinches at balloons and fighters who jab with the arm alone. Balloon fights hand everyone a sword that cannot hurt anyone, then slow everything down until balance, breath, and the receiving of blows become visible, trainable skills. Start with mass elimination battles, move to slow-motion scenes with slow dialogue, and only then allow speed and falls on mats.
+You have a group that flinches at balloons and fighters who jab with the arm alone. Balloon fights hand everyone a sword that cannot hurt anyone, then slow everything down until balance, breath, and the receiving of blows become ==visible, trainable skills==. Start with mass elimination battles, move to slow-motion scenes with slow dialogue, and only then allow speed and falls on mats.
 
 ## The move
 
@@ -36,23 +36,23 @@ You have a group that flinches at balloons and fighters who jab with the arm alo
 
 ## Signal it landed
 
-The taps disappear: balloons are pressed into bodies with the whole centre kept in motion, the slain crash to the floor without a sound and bounce, never speeding up, and servants stand within three feet instead of hovering just beyond range, grimacing with rising horror as the balloon approaches. Blows arrive where they can be received, legs buckling, shoulders spinning, heads clutched, and the room fills with the released laughter of people who were afraid of balloons an hour ago.
+The taps disappear: balloons are pressed into bodies with the whole centre kept in motion, the slain crash to the floor without a sound and bounce, never speeding up, and servants stand within three feet instead of hovering just beyond range, grimacing with rising horror as the balloon approaches. Blows arrive where they can be received, legs buckling, shoulders spinning, heads clutched, ==and the room fills with the released laughter of people who were afraid of balloons an hour ago.==
 
 ## Probe before & after
 
-Before: ask "will you keep your centre in motion rather than striking with the arm alone, and can you stay inside hitting distance?" A railway-signal arm and a servant standing out of range both mean the fight is not on yet.
+Before: ask "will you keep your centre in motion rather than striking with the arm alone, and can you stay inside hitting distance?" ==A railway-signal arm and a servant standing out of range both mean the fight is not on yet.==
 
-After: ask "did the floor stay silent when bodies landed, and did every blow arrive somewhere it could be received?" Speeding up to evade, strikes to knees from in front, or anything near the side of the head mean the slow-motion lesson has not taken.
+After: ask "did the floor stay silent when bodies landed, and did every blow arrive somewhere it could be received?" Speeding up to evade, strikes to knees from in front, or anything near the side of the head ==mean the slow-motion lesson has not taken==.
 
 ## Failure mode this prevents
 
-Beginners' hitting: arm-only jabs that tap the surface, servants who avoid blows by increasing the distance, and falls that rush to get the frightening part over with. Slow-motion exposes all three, which is why balance, control, and receiving are drilled long before speed is permitted.
+Beginners' hitting: arm-only jabs that tap the surface, servants who avoid blows by increasing the distance, and falls that rush to get the frightening part over with. ==Slow-motion exposes all three, which is why balance, control, and receiving are drilled long before speed is permitted.==
 
 ## Reflection prompts
 
-- Where did you catch yourself speeding up to get the blow over with?
-- What changed when you stood close instead of just outside range?
-- What did slow dialogue do to your breathing that normal dialogue does not?
+- ==Where did you catch yourself speeding up to get the blow over with?==
+- ==What changed when you stood close instead of just outside range?==
+- ==What did slow dialogue do to your breathing that normal dialogue does not?==
 
 ## Source
 

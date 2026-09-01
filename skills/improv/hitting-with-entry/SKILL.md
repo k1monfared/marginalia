@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players tap. Human beings instinctively strike at the surface of other people as a way to assert status without doing serious damage, so balloons get wagged against partners and scenes stay weak. Entry is the fix: aim to smash the balloon right through the person, trusting that it is the balloon that will shatter. Start on your own forearms so the harmlessness is undeniable before a partner is anywhere near.
+==Your players tap.== Human beings instinctively strike at the surface of other people as a way to assert status without doing serious damage, so balloons get wagged against partners ==and scenes stay weak==. ==Entry is the fix:== aim to smash the balloon right through the person, trusting that it is the balloon that will shatter. Start on your own forearms so the harmlessness is undeniable before a partner is anywhere near.
 
 ## The move
 
@@ -35,19 +35,19 @@ Balloons burst or nearly burst under committed blows, grips stay firm instead of
 
 ## Probe before & after
 
-Before: ask "can I genuinely intend to burst the balloon against my own forearm?" If you cannot commit there, you will tap your partner.
+Before: ask "can I genuinely intend to burst the balloon against my own forearm?" ==If you cannot commit there, you will tap your partner.==
 
-After: ask "did each blow go through the target or stop at the skin?" Surface strikes and loose grips are the tells that entry never arrived.
+After: ask "did each blow go through the target or stop at the skin?" Surface strikes and loose grips ==are the tells that entry never arrived==.
 
 ## Failure mode this prevents
 
-Tapping instead of hitting through: the instinctive surface strike that asserts status while dodging commitment. Its stage consequence is the mediocre master whose violence looks like fussing and whose scenes never ignite.
+Tapping instead of hitting through: the instinctive surface strike that asserts status ==while dodging commitment==. ==Its stage consequence is the mediocre master whose violence looks like fussing and whose scenes never ignite.==
 
 ## Reflection prompts
 
-- What did committing to the burst change in your grip, breath, and nerve?
-- Where in your work do you strike at surfaces to avoid consequences?
-- What did your partner's blows with entry do to the scene's temperature?
+- ==What did committing to the burst change in your grip, breath, and nerve?==
+- ==Where in your work do you strike at surfaces to avoid consequences?==
+- ==What did your partner's blows with entry do to the scene's temperature?==
 
 ## Source
 

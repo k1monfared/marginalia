@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You have a student who insists he cannot practice without a partner, or who goes blank alone onstage. Give him the bench and the pigeons. Playing status to objects builds the habit of treating the whole environment as a transaction partner, which is exactly what keeps actors alive when the other players go quiet.
+==You have a student who insists he cannot practice without a partner, or who goes blank alone onstage. Give him the bench and the pigeons.== Playing status to objects builds the habit of treating the whole environment as a transaction partner, ==which is exactly what keeps actors alive when the other players go quiet.==
 
 ## The move
 
@@ -30,23 +30,23 @@ You have a student who insists he cannot practice without a partner, or who goes
 
 ## Signal it landed
 
-The environment starts answering: pigeons arrive, land, misbehave, and get dealt with in character. The actor who claimed he had not started is now running a full relationship with a park bench.
+The environment starts answering: pigeons arrive, land, misbehave, and get dealt with in character. ==The actor who claimed he had not started is now running a full relationship with a park bench.==
 
 ## Probe before & after
 
-Before: ask whether the player will commit to the object as a partner with moods, rather than decorating emptiness around himself.
+Before: ==ask whether the player will commit to the object as a partner with moods, rather than decorating emptiness around himself.==
 
-After: ask what the bench was like today and what the pigeon wanted. If he says he just mimed, replay until the objects push back and he responds surreptitiously, wiping the mess off so nobody notices.
+After: ==ask what the bench was like today and what the pigeon wanted. If he says he just mimed, replay until the objects push back and he responds surreptitiously, wiping the mess off so nobody notices.==
 
 ## Failure mode this prevents
 
-Needing a scene partner before any behaviour begins. Solo object work proves the environment is always available, always watching, and always rankable.
+==Needing a scene partner before any behaviour begins. Solo object work proves the environment is always available, always watching, and always rankable.==
 
 ## Reflection prompts
 
-- What status did you give the bench, and why that one?
-- How did the pigeon change your standing in the park?
-- What would playing HIGH to the same bench look like?
+- ==What status did you give the bench, and why that one?==
+- ==How did the pigeon change your standing in the park?==
+- ==What would playing HIGH to the same bench look like?==
 
 ## Source
 

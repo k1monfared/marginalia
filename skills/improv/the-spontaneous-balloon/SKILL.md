@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want comic deflation aimed squarely at the tyrant. Rig the balloon's knot, insert the mouth only about a third of the way into the loop, or barely a millimetre for maximum treachery, arrange it at the striking end, and wait: the blow lands, the balloon whooshes away, and the master is left flapping a little strip of rubber impotently in the air while the audience takes great pleasure in it.
+
+==You want comic deflation aimed squarely at the tyrant.== Rig the balloon's knot, insert the mouth only about a third of the way into the loop, or barely a millimetre for maximum treachery, arrange it at the striking end, and wait: the blow lands, the balloon whooshes away, and the master is left flapping a little strip of rubber impotently in the air while the audience takes great pleasure in it.
+
 
 ## The move
 
@@ -29,23 +31,31 @@ You want comic deflation aimed squarely at the tyrant. Rig the balloon's knot, i
 
 ## Signal it landed
 
-The deflation arrives with the blow and the status inversion completes itself: the instrument of violence discharges harmlessly with a whoosh, and the audience delights in watching the master reduced to flapping limp rubber. Nobody knows exactly when it will go, including the master, which keeps every raised arm charged.
+
+==The deflation arrives with the blow and the status inversion completes itself: the instrument of violence discharges harmlessly with a whoosh, and the audience delights in watching the master reduced to flapping limp rubber.== ==Nobody knows exactly when it will go, including the master, which keeps every raised arm charged.==
+
 
 ## Probe before & after
 
-Before: ask "how treacherous should the knot be, reusable third-inset or any-moment millimetre?" The difference is between a scheduled gag and a loaded one.
 
-After: ask "did the master play the aftermath, or rush to restock?" Waving the limp strip is the punchline, and swapping balloons briskly throws it away.
+==Before: ask "how treacherous should the knot be, reusable third-inset or any-moment millimetre?" The difference is between a scheduled gag and a loaded one.==
+
+==After: ask "did the master play the aftermath, or rush to restock?" Waving the limp strip is the punchline, and swapping balloons briskly throws it away.==
+
 
 ## Failure mode this prevents
 
-A knot tied too well: insert the mouth fully and the balloon never discharges, so the anticipated deflation never arrives. The other failure is wasting the discharge when it comes, since the whoosh is only comic because of what it reduces the master to.
+
+==A knot tied too well: insert the mouth fully and the balloon never discharges, so the anticipated deflation never arrives.== ==The other failure is wasting the discharge when it comes, since the whoosh is only comic because of what it reduces the master to.==
+
 
 ## Reflection prompts
 
-- What did the whoosh do to the master that a broken prop could not?
-- How did the audience's pleasure differ from laughter at the servant's beats?
-- Where else does power announce itself through equipment?
+
+- ==What did the whoosh do to the master that a broken prop could not?==
+- ==How did the audience's pleasure differ from laughter at the servant's beats?==
+- ==Where else does power announce itself through equipment?==
+
 
 ## Source
 

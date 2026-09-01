@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes have a problem but no reason to solve it. The circle builds stakes collectively: a location, two characters, one problem, then everyone compounds why resolving it matters until the situation has weight.
+==Your scenes have a problem but no reason to solve it.== The circle builds stakes collectively: a location, two characters, one problem, then everyone compounds why resolving it matters until the situation has weight.
 
 ## The move
 
@@ -39,17 +39,17 @@ The single problem accumulates pressure from many directions (job review, romanc
 
 Before: agree to hold ONE problem; every stake attaches to it rather than replacing it.
 
-After: did the stakes multiply without multiplying problems, and did anyone add a positive stake?
+After: ==did the stakes multiply without multiplying problems, and did anyone add a positive stake?==
 
 ## Failure mode this prevents
 
-Piling on new problems instead of deepening why the existing one matters. Stakes answer 'why care', not 'what else'.
+Piling on new problems instead of deepening why the existing one matters. ==Stakes answer 'why care', not 'what else'.==
 
 ## Reflection prompts
 
-- Which stake made you actually want the characters to succeed?
-- Was it harder to find positive stakes than threats? Why?
-- Where did the circle run out of steam, and was that exhaustion or completion?
+- ==Which stake made you actually want the characters to succeed?==
+- ==Was it harder to find positive stakes than threats? Why?==
+- ==Where did the circle run out of steam, and was that exhaustion or completion?==
 
 ## Source
 

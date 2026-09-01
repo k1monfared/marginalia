@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-You are asked to teach status before any game can use it, and players don't know what they would actually do with their eyes, hands or feet. Demonstrate the vocabulary directly: eye contact held dominates while breaking it and glancing back submits, hands near the head lower you, space and relaxation raise you. Try-it gags ('Make my day' while wagging your head) prove signals beat intention.
+==You are asked to teach status before any game can use it, and players don't know what they would actually do with their eyes, hands or feet.== Demonstrate the vocabulary directly: eye contact held dominates while breaking it and glancing back submits, hands near the head lower you, space and relaxation raise you. Try-it gags ('Make my day' while wagging your head) ==prove signals beat intention.==
 
 ## The move
 
@@ -31,23 +31,23 @@ You are asked to teach status before any game can use it, and players don't know
 
 ## Signal it landed
 
-Players can raise or drop their own status at will with one named signal and the class can name which signal did it: standing toes together with heels out drops you instantly, touching your mouth reads as hesitancy to everyone watching. The signals work even when contradicted by the words.
+Players can raise or drop their own status at will with one named signal and the class can name which signal did it: standing toes together with heels out drops you instantly, touching your mouth reads as hesitancy to everyone watching. ==The signals work even when contradicted by the words.==
 
 ## Probe before & after
 
-Before: ask each player to demonstrate one signal and let the class verify it lands before moving to the next.
+Before: ==ask each player to demonstrate one signal and let the class verify it lands before moving to the next.==
 
-After: ask which signal you used and whether perception matched intent. Did 'Make my day' survive the head-wag?
+After: ==ask which signal you used and whether perception matched intent. Did 'Make my day' survive the head-wag?==
 
 ## Failure mode this prevents
 
-Playing "high status" as a general mood rather than specific behaviors: folded arms and a stiff symmetrical body read as eager to be high yet lose against someone sprawled fearlessly across a sofa using the most space.
+==Playing "high status" as a general mood rather than specific behaviors==: folded arms and a stiff symmetrical body read as eager to be high yet lose against someone sprawled fearlessly across a sofa using the most space.
 
 ## Reflection prompts
 
-- Are you better at high or low, and what does each defend against?
-- Which signal did you catch yourself using today outside the exercise?
-- What would it cost you to play your weaker pole?
+- ==Are you better at high or low, and what does each defend against?==
+- ==Which signal did you catch yourself using today outside the exercise?==
+- ==What would it cost you to play your weaker pole?==
 
 ## Source
 

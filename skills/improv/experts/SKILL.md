@@ -17,7 +17,9 @@ related:
 
 ## When to reach for this
 
+
 You are training performers who hedge and waffle their way out of commitment ("the Government has assembled a large number of these hippopotamuses..."). The interview format makes evasion impossible to hide: the expert has agreed to answer as part of the game, so the interviewer's only job is to hold him to the problem until he stops evading. Audiences hedge in life and deeply respect a performer who answers anything.
+
 
 ## The move
 
@@ -28,23 +30,35 @@ You are training performers who hedge and waffle their way out of commitment ("t
 
 ## Signal it landed
 
-The expert commits to invented facts with total authority: demonstrated stitches, sharpened telegraph poles, clothing knitted by the Kilimanjaro Hippo Co-operative. Hedging disappears from the answers, and the audience relaxes into delight at certainty about nonsense.
+
+The expert commits to invented facts with total authority: demonstrated stitches, sharpened telegraph poles, clothing knitted by the Kilimanjaro Hippo Co-operative. ==Hedging disappears from the answers, and the audience relaxes into delight at certainty about nonsense.==
+
 
 ## Probe before & after
 
-Before: ask whether the interviewer can begin sentences without knowing the ending and refuse to rescue the expert, and whether the expert accepts being trapped as part of the game. Play Verbal Chase first if the group is new to holding under pressure.
 
-After: ask where the waffling stopped and what replaced it. If hedging crept back ("a large number of these hippopotamuses"), the interviewer let the expert off, so rerun until he holds him to the problem.
+==Before: ask whether the interviewer can begin sentences without knowing the ending and refuse to rescue the expert, and whether the expert accepts being trapped as part of the game.==
+
+==Play Verbal Chase first if the group is new to holding under pressure.==
+
+==After: ask where the waffling stopped and what replaced it.==
+
+==If hedging crept back ("a large number of these hippopotamuses"), the interviewer let the expert off, so rerun until he holds him to the problem.==
+
 
 ## Failure mode this prevents
 
-Hedging and waffling: protecting yourself with vagueness instead of committing to the fact you just invented. Persistent interviewing converts the failure into its opposite, an expert who can answer anything.
+
+==Hedging and waffling: protecting yourself with vagueness instead of committing to the fact you just invented.== ==Persistent interviewing converts the failure into its opposite, an expert who can answer anything.==
+
 
 ## Reflection prompts
 
-- At what point did you stop trying to sound plausible?
-- Which question nearly broke you, and what answer saved you?
-- What did the audience enjoy more, your inventions or your certainty?
+
+- ==At what point did you stop trying to sound plausible?==
+- ==Which question nearly broke you, and what answer saved you?==
+- ==What did the audience enjoy more, your inventions or your certainty?==
+
 
 ## Source
 

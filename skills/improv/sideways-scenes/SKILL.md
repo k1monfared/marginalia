@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-You want an illusion piece that resets the room's physics. Sideways Scenes treats the rear of the stage as the floor and the fourth wall as the ceiling: bosses row themselves along walls to sideways desks, Perkins wriggles up through trap-doors holding Velcroed mugs, Dennis Cahill buzzes about as a fly on the 'ceiling' and crashes in terminal agony when sprayed. It can be hysterically funny, and it is excellent for very occasional use.
+==You want an illusion piece that resets the room's physics.== Sideways Scenes treats the rear of the stage as the floor and the fourth wall as the ceiling: bosses row themselves along walls to sideways desks, Perkins wriggles up through trap-doors holding Velcroed mugs, Dennis Cahill buzzes about as a fly on the 'ceiling' and crashes in terminal agony when sprayed. It can be hysterically funny, and it is excellent for very occasional use.
 
 ## The move
 
@@ -34,23 +34,23 @@ You want an illusion piece that resets the room's physics. Sideways Scenes treat
 
 ## Signal it landed
 
-The audience reads the rotated gravity instantly and stays with it: coats hung five feet from the 'floor', walking done along the back wall, sitting done on sideways seats, death played crooked against the rear wall while police tape the outline. Handlers rushing from the audience to hold lovers on a vertical sofa register as part of the spectacle rather than a breakdown.
+==The audience reads the rotated gravity instantly and stays with it:== coats hung five feet from the 'floor', walking done along the back wall, sitting done on sideways seats, death played crooked against the rear wall while police tape the outline. Handlers rushing from the audience to hold lovers on a vertical sofa ==register as part of the spectacle rather than a breakdown==.
 
 ## Probe before & after
 
-Before: ask "is the floor clean, and do I have handlers ready for held positions?" Anything less risks the Bowery problem, where anything touching the floor was soiled by an oily black paste.
+Before: ask "is the floor clean, and do I have handlers ready for held positions?" ==Anything less risks the Bowery problem==, where anything touching the floor was soiled by an oily black paste.
 
-After: ask "did the gravity illusion hold for whole scenes, or leak whenever someone reverted to normal balance?" The moment a performer unconsciously compensates, the office becomes a stage again.
+After: ask =="did the gravity illusion hold for whole scenes, or leak whenever someone reverted to normal balance?"== ==The moment a performer unconsciously compensates, the office becomes a stage again.==
 
 ## Failure mode this prevents
 
-Leaking the illusion: reverting to earth-gravity habits mid-scene, or reaching for sideways scenes so often the novelty dies. The form works because the audience consents to one impossible premise and the performers never blink at it.
+==Leaking the illusion: reverting to earth-gravity habits mid-scene, or reaching for sideways scenes so often the novelty dies.== ==The form works because the audience consents to one impossible premise and the performers never blink at it.==
 
 ## Reflection prompts
 
-- Which balance habit betrayed you first when gravity rotated?
-- What everyday business, coats, coffee, doors, sold the illusion best?
-- What other invisible constant could a scene redirect?
+- ==Which balance habit betrayed you first when gravity rotated?==
+- ==What everyday business, coats, coffee, doors, sold the illusion best?==
+- ==What other invisible constant could a scene redirect?==
 
 ## Source
 

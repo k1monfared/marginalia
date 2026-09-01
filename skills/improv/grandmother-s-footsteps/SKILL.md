@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-You want to play the Making Faces family, but the class cannot yet commit to movement and stop dead on a glance. Grandmother's Footsteps rehearses exactly that reflex inside a game everyone knows from childhood, so the freeze arrives without self-consciousness before any face-making enters the picture. Use it as the warm-up it was designed to be.
+
+==You want to play the Making Faces family, but the class cannot yet commit to movement and stop dead on a glance.== ==Grandmother's Footsteps rehearses exactly that reflex inside a game everyone knows from childhood, so the freeze arrives without self-consciousness before any face-making enters the picture.== ==Use it as the warm-up it was designed to be.==
+
 
 ## The move
 
@@ -31,23 +33,31 @@ You want to play the Making Faces family, but the class cannot yet commit to mov
 
 ## Signal it landed
 
-The class creeps boldly between looks and freezes genuinely motionless, laughing at near-misses instead of tiptoeing defensively. Movement is large and committed, not cautious shuffling, and someone reaches Alan to end the game rather than nobody ever arriving.
+
+==The class creeps boldly between looks and freezes genuinely motionless, laughing at near-misses instead of tiptoeing defensively.== ==Movement is large and committed, not cautious shuffling, and someone reaches Alan to end the game rather than nobody ever arriving.==
+
 
 ## Probe before & after
 
-Before: ask "who played this as a child, and were you bold or careful then?"
 
-After: ask "did you freeze completely or leave yourself a little life?" A partial freeze predicts partial faces later.
+==Before: ask "who played this as a child, and were you bold or careful then?"
+
+After: ask "did you freeze completely or leave yourself a little life?" A partial freeze predicts partial faces later.==
+
 
 ## Failure mode this prevents
 
-Hedging: creeping in increments so small you never risk getting caught, the same protective economy that makes beginners play dead scenes.
+
+==Hedging: creeping in increments so small you never risk getting caught, the same protective economy that makes beginners play dead scenes.==
+
 
 ## Reflection prompts
 
-- What happened in your body the instant the grandmother turned?
-- Did you creep to arrive or to stay safe?
-- How close did you get before freezing?
+
+- ==What happened in your body the instant the grandmother turned?==
+- ==Did you creep to arrive or to stay safe?==
+- ==How close did you get before freezing?==
+
 
 ## Source
 

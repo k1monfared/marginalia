@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Doors at seven, audience cold, and you need them loud and invested before the first real game. The Die Game points players into a shared story and lets spectators shout 'Die!' at hesitation, ungrammatical slips, or any error, suicides performed with relish until one survivor remains. Any game that gets an audience yelling loudly is useful, which is exactly why this must stay a warm-up and never become a closer.
+
+==Doors at seven, audience cold, and you need them loud and invested before the first real game.== ==The Die Game points players into a shared story and lets spectators shout 'Die!' at hesitation, ungrammatical slips, or any error, suicides performed with relish until one survivor remains.== ==Any game that gets an audience yelling loudly is useful, which is exactly why this must stay a warm-up and never become a closer.==
+
 
 ## The move
 
@@ -34,23 +36,31 @@ Doors at seven, audience cold, and you need them loud and invested before the fi
 
 ## Signal it landed
 
-The room is loud by rehearsal and louder by death: spectators yell with relish when a romance player dithers 'Er... er...', conductors linger wickedly on anyone about to crack up, and dying becomes performance art, implement named, suicide committed, laughter at the stupidity. Survivors speak in complete, unhesitating clauses because the price of failure is instant and theatrical.
+
+==The room is loud by rehearsal and louder by death: spectators yell with relish when a romance player dithers 'Er... er...', conductors linger wickedly on anyone about to crack up, and dying becomes performance art, implement named, suicide committed, laughter at the stupidity.== ==Survivors speak in complete, unhesitating clauses because the price of failure is instant and theatrical.==
+
 
 ## Probe before & after
 
-Before: ask "have we rehearsed the 'Die!' until it is genuinely loud?" Shouting makes them more responsive, and a polite audience kills the game's energy.
 
-After: ask "did the audience stay hot once the game ended?" If they peaked here, you used a closer where a warmer belonged.
+==Before: ask "have we rehearsed the 'Die!' until it is genuinely loud?" Shouting makes them more responsive, and a polite audience kills the game's energy.==
+
+==After: ask "did the audience stay hot once the game ended?" If they peaked here, you used a closer where a warmer belonged.==
+
 
 ## Failure mode this prevents
 
-Hesitation under pointer-pressure, plus the programming error: running the Die Game show after show until the loudest weapon in the arsenal stops startling anyone. Genre-switching players must also keep one story coherent across sci-fi monks and Western soma-chewers, which is where the errors breed.
+
+==Hesitation under pointer-pressure, plus the programming error: running the Die Game show after show until the loudest weapon in the arsenal stops startling anyone.== ==Genre-switching players must also keep one story coherent across sci-fi monks and Western soma-chewers, which is where the errors breed.==
+
 
 ## Reflection prompts
 
-- What did being pointed at do to your syntax?
-- How did dying well differ from dying grudgingly?
-- What did a loud room do to the players still alive?
+
+- ==What did being pointed at do to your syntax?==
+- ==How did dying well differ from dying grudgingly?==
+- ==What did a loud room do to the players still alive?==
+
 
 ## Source
 

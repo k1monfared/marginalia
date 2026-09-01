@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your master-servant scenes collapse after thirty seconds because each actor waits for the other to generate material. Split one player into voice and body: the speaker runs both parts, the mouther acts the servant's physical life and forces the master's next line by what he does. Sounds difficult, actually easier to sustain than normal two-voice scenes.
+
+==Your master-servant scenes collapse after thirty seconds because each actor waits for the other to generate material.== ==Split one player into voice and body: the speaker runs both parts, the mouther acts the servant's physical life and forces the master's next line by what he does.== Sounds difficult, actually easier to sustain than normal two-voice scenes.
+
 
 ## The move
 
@@ -29,23 +31,33 @@ Your master-servant scenes collapse after thirty seconds because each actor wait
 
 ## Signal it landed
 
-Action drives dialogue instead of the reverse: a raised chair produces the master's pleading line automatically, and long scenes run without stalling. The mouthing player discovers his body can write lines he never thinks of.
+
+==Action drives dialogue instead of the reverse: a raised chair produces the master's pleading line automatically, and long scenes run without stalling.== ==The mouthing player discovers his body can write lines he never thinks of.==
+
 
 ## Probe before & after
 
-Before: ask whether the voice actor will accept whatever the body does as the script, and whether the mouther knows his job is to act until speech becomes necessary.
 
-After: ask who generated each escalation, and replay a stretch where the body stayed passive. If the voice ran out of material, the body stopped feeding it actions.
+==Before: ask whether the voice actor will accept whatever the body does as the script, and whether the mouther knows his job is to act until speech becomes necessary.==
+
+==After: ask who generated each escalation, and replay a stretch where the body stayed passive.==
+
+==If the voice ran out of material, the body stopped feeding it actions.==
+
 
 ## Failure mode this prevents
 
-Waiting for your partner to move first: two actors each holding back until the scene starves. The split assigns content to one channel and action to the other, so neither can wait.
+
+==Waiting for your partner to move first: two actors each holding back until the scene starves.== ==The split assigns content to one channel and action to the other, so neither can wait.==
+
 
 ## Reflection prompts
 
-- Which of your lines did the other player's body write?
-- What did it feel like to speak words you did not choose?
-- When did the body take over the thinking?
+
+- ==Which of your lines did the other player's body write?==
+- ==What did it feel like to speak words you did not choose?==
+- ==When did the body take over the thinking?==
+
 
 ## Source
 

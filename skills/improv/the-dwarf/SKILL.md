@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want a two-person illusion that reads instantly from the back row. The Dwarf bolts together A's booted hands, B's arms, and a concealing cloth into a misshapen creature about three feet tall standing just behind a table or sofa, then gives it a life: clambering back up after falling off the edge, dancing, doing the splits, flapping its arms to rise into the air, twisting its foot three hundred and sixty degrees.
+
+==You want a two-person illusion that reads instantly from the back row.== The Dwarf bolts together A's booted hands, B's arms, and a concealing cloth into a misshapen creature about three feet tall standing just behind a table or sofa, then gives it a life: clambering back up after falling off the edge, dancing, doing the splits, flapping its arms to rise into the air, twisting its foot three hundred and sixty degrees.
+
 
 ## The move
 
@@ -29,23 +31,31 @@ You want a two-person illusion that reads instantly from the back row. The Dwarf
 
 ## Signal it landed
 
-The join disappears: the audience sees one small creature walking the table-back, sitting down with a bump, resting on one elbow, and the physical logic of the illusion survives falls, dances, and arm-flaps. The dwarf reads as a character rather than two people working hard, which is why temperament matters as much as construction.
+
+==The join disappears: the audience sees one small creature walking the table-back, sitting down with a bump, resting on one elbow, and the physical logic of the illusion survives falls, dances, and arm-flaps.== ==The dwarf reads as a character rather than two people working hard, which is why temperament matters as much as construction.==
+
 
 ## Probe before & after
 
-Before: ask "is the costume built, and does this dwarf have a personality beyond the trick?" Dwarves work when they're cheeky extroverts, a shy dwarf is just anatomy.
 
-After: ask "did the creature behave as one body with moods, or did the audience start spotting the seam?" Seam-spotting begins wherever coordination or character drops.
+==Before: ask "is the costume built, and does this dwarf have a personality beyond the trick?" Dwarves work when they're cheeky extroverts, a shy dwarf is just anatomy.==
+
+==After: ask "did the creature behave as one body with moods, or did the audience start spotting the seam?" Seam-spotting begins wherever coordination or character drops.==
+
 
 ## Failure mode this prevents
 
-Mechanical assembly: two performers executing positions without giving the creature temperament, so the audience admires the trick and never meets the dwarf. The illusion earns laughter only when the impossible body acts like somebody.
+
+==Mechanical assembly: two performers executing positions without giving the creature temperament, so the audience admires the trick and never meets the dwarf.== ==The illusion earns laughter only when the impossible body acts like somebody.==
+
 
 ## Reflection prompts
 
-- Whose impulses were the dwarf's moods made of?
-- Which movement broke the illusion, and what would have saved it?
-- What does this creature want that its body cannot politely get?
+
+- ==Whose impulses were the dwarf's moods made of?==
+- ==Which movement broke the illusion, and what would have saved it?==
+- ==What does this creature want that its body cannot politely get?==
+
 
 ## Source
 

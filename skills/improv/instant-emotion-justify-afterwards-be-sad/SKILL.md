@@ -16,7 +16,9 @@ related: []
 
 ## When to reach for this
 
-Your actor freezes waiting to feel motivated before he will move a muscle. Reverse the order: command the behaviour first, intensify it past the comfortable point, then ask for the reason. The reason arrives by itself ("My child has died." "Did you think that up?" "I just knew."), which proves motivation was never the bottleneck.
+
+==Your actor freezes waiting to feel motivated before he will move a muscle.== ==Reverse the order: command the behaviour first, intensify it past the comfortable point, then ask for the reason.== The reason arrives by itself ("My child has died." "Did you think that up?" "I just knew."), which proves motivation was never the bottleneck.
+
 
 ## The move
 
@@ -28,23 +30,37 @@ Your actor freezes waiting to feel motivated before he will move a muscle. Rever
 
 ## Signal it landed
 
-Reasons surface unbidden and specific: the milk, Sir, the refrigerator, milking a giraffe. Asked whether the reason was thought up, the student says no, he just knew it, and the emotion reads as real because the behaviour came first.
+
+==Reasons surface unbidden and specific: the milk, Sir, the refrigerator, milking a giraffe.== ==Asked whether the reason was thought up, the student says no, he just knew it, and the emotion reads as real because the behaviour came first.==
+
 
 ## Probe before & after
 
-Before: ask whether the student will take the first idea his mind gives without choosing among candidates, and whether you will intensify ("More. More.") before asking the reason question.
 
-After: ask whether the reason felt discovered rather than constructed, and rerun with an action instead of an emotion to confirm the mechanism. If the student stalls mid-scene, feed him "Oh my God! What's that?" and watch images jerk into his partner.
+==Before: ask whether the student will take the first idea his mind gives without choosing among candidates, and whether you will intensify ("More.==
+
+==More.") before asking the reason question.==
+
+==After: ask whether the reason felt discovered rather than constructed, and rerun with an action instead of an emotion to confirm the mechanism.==
+
+==If the student stalls mid-scene, feed him "Oh my God!==
+
+==What's that?" and watch images jerk into his partner.==
+
 
 ## Failure mode this prevents
 
-Motivation-first paralysis: waiting for an inner reason before permitting any behaviour. Don't choose anything, trust your mind, take the first idea it gives you, because justification arrives automatically once the body commits.
+
+==Motivation-first paralysis: waiting for an inner reason before permitting any behaviour.== Don't choose anything, trust your mind, take the first idea it gives you, because justification arrives automatically once the body commits.
+
 
 ## Reflection prompts
 
-- Did the reason arrive before or after the behaviour?
-- What did it feel like to be told any reason was right?
-- Where else do you demand a reason before you will act?
+
+- ==Did the reason arrive before or after the behaviour?==
+- ==What did it feel like to be told any reason was right?==
+- ==Where else do you demand a reason before you will act?==
+
 
 ## Source
 

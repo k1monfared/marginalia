@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-Your actors negotiate with every premise, quietly reshaping partners' offers until scenes go limp. Give them a partner that cannot be negotiated with: a tape recorder. Whatever the tape announces (an ant demanding to be picked up, Willy climbing into your ear) is now true, and the pauses are yours to fill on its terms only.
+
+==Your actors negotiate with every premise, quietly reshaping partners' offers until scenes go limp.== ==Give them a partner that cannot be negotiated with: a tape recorder.== ==Whatever the tape announces (an ant demanding to be picked up, Willy climbing into your ear) is now true, and the pauses are yours to fill on its terms only.==
+
 
 ## The move
 
@@ -25,23 +27,33 @@ Your actors negotiate with every premise, quietly reshaping partners' offers unt
 
 ## Signal it landed
 
-The actor builds inside the tape's reality without softening any of it: terms dictated to ants, paper bags endured, orders obeyed. You accept the tape or fail totally, and the audience can hear which happened within seconds.
+
+==The actor builds inside the tape's reality without softening any of it: terms dictated to ants, paper bags endured, orders obeyed.== You accept the tape or fail totally, and the audience can hear which happened within seconds.
+
 
 ## Probe before & after
 
-Before: ask whether the actor understands there is no renegotiating a recording, and record a monologue with clean pauses long enough for full replies.
 
-After: ask which tape line the actor most wanted to change, and replay that stretch to hear what happened instead. Every failure here is audible, which makes the game its own feedback loop.
+==Before: ask whether the actor understands there is no renegotiating a recording, and record a monologue with clean pauses long enough for full replies.==
+
+==After: ask which tape line the actor most wanted to change, and replay that stretch to hear what happened instead.==
+
+==Every failure here is audible, which makes the game its own feedback loop.==
+
 
 ## Failure mode this prevents
 
-Partial acceptance: the habit of absorbing offers while quietly shrinking them. Against a tape, shrinking shows immediately as mismatched timing and dead air.
+
+==Partial acceptance: the habit of absorbing offers while quietly shrinking them.== ==Against a tape, shrinking shows immediately as mismatched timing and dead air.==
+
 
 ## Reflection prompts
 
-- Which offer did you try to bend, and what did it cost?
-- What did obeying a machine teach you about obeying partners?
-- Where do you negotiate with human partners without noticing?
+
+- ==Which offer did you try to bend, and what did it cost?==
+- ==What did obeying a machine teach you about obeying partners?==
+- ==Where do you negotiate with human partners without noticing?==
+
 
 ## Source
 

@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-You want the smallest possible stage for a status transaction: one monarch with absolute power, one courtier who needs something, one approach. Deference and reward become visible and playable, and the signal vocabulary (lowered eye line, slowed approach, rising inflection against stillness, direct gaze, brevity) is discovered in play rather than lectured.
+==You want the smallest possible stage for a status transaction:== one monarch with absolute power, one courtier who needs something, one approach. Deference and reward become visible and playable, and the signal vocabulary (lowered eye line, slowed approach, rising inflection against stillness, direct gaze, brevity) is discovered in play rather than lectured.
 
 ## The move
 
@@ -36,19 +36,19 @@ Courtiers adjust their approach in real time to how the monarch responds, reward
 
 ## Probe before & after
 
-Before: give your courtier something concrete to need; check your monarch is willing to engage rather than stonewall.
+Before: ==give your courtier something concrete to need; check your monarch is willing to engage rather than stonewall.==
 
-After: was the response to your status behavior rather than the content of your request, and can you name which signals you used?
+After: ==was the response to your status behavior rather than the content of your request, and can you name which signals you used?==
 
 ## Failure mode this prevents
 
-A monarch who refuses engagement shuts the exercise down. The facilitator rewards interesting risk-taking so the transaction keeps flowing.
+A monarch who refuses engagement shuts the exercise down. The facilitator rewards interesting risk-taking ==so the transaction keeps flowing.==
 
 ## Reflection prompts
 
-- What did banishment feel like the moment before it came?
-- Which signal did you discover by watching another petitioner succeed or fail?
-- How small a signal could you get away with?
+- ==What did banishment feel like the moment before it came?==
+- ==Which signal did you discover by watching another petitioner succeed or fail?==
+- ==How small a signal could you get away with?==
 
 ## Source
 

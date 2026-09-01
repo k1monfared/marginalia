@@ -32,23 +32,23 @@ Students want to imitate people but solo imitation gives offence and almost nobo
 
 ## Signal it landed
 
-The finished machine spreads the subject across the stage like a cubist painting, components enter singly and hold their loops, and the subject recognizes themselves with laughter rather than injury. Observation study continues past the session because the group supplies the encouragement.
+The finished machine spreads the subject across the stage like a cubist painting, components enter singly and hold their loops, ==and the subject recognizes themselves with laughter rather than injury.== Observation study continues past the session because the group supplies the encouragement.
 
 ## Probe before & after
 
-Before: study the subject together on videotape or from shared knowledge, collecting gestures before anyone performs.
+Before: study the subject together on videotape ==or from shared knowledge, collecting gestures before anyone performs.==
 
-After: which component captured the person best? Would the subject feel seen rather than mocked?
+After: ==which component captured the person best? Would the subject feel seen rather than mocked?==
 
 ## Failure mode this prevents
 
-Players volunteering each other: one imitator gives offence even when a whole group would not. Sequencing protects people, celebrities first, volunteers only by invitation.
+Players volunteering each other: one imitator gives offence even when a whole group would not. ==Sequencing protects people==, celebrities first, volunteers only by invitation.
 
 ## Reflection prompts
 
-- What did you notice about the subject that you'd never seen?
-- Which gesture was hardest to reduce to a loop?
-- What did studying a person closely do to your way of watching people?
+- ==What did you notice about the subject that you'd never seen?==
+- ==Which gesture was hardest to reduce to a loop?==
+- ==What did studying a person closely do to your way of watching people?==
 
 ## Source
 

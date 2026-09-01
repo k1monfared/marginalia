@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes feel formulaic because everyone plays the expected status for their role: muggers menacing, victims cowering, surgeons commanding. Reverse the pairing and play the opposite status instead. The low-status mugger ('Give me your money! Er . . . hand it over!') against the high-status victim writes better comedy than any plot twist, and exposes how automatic our casting assumptions are.
+==Your scenes feel formulaic because everyone plays the expected status for their role: muggers menacing, victims cowering, surgeons commanding.== Reverse the pairing and play the opposite status instead. ==The low-status mugger ('Give me your money! Er . . . hand it over!') against the high-status victim writes better comedy than any plot twist, and exposes how automatic our casting assumptions are.==
 
 ## The move
 
@@ -29,23 +29,23 @@ Your scenes feel formulaic because everyone plays the expected status for their 
 
 ## Signal it landed
 
-Every line deepens the mismatch while the underlying relationship stays legible: the victim diagnoses the mugger's dislocated arm, the pilot explains the flag-popping gun, and neither player slides back toward the conventional pairing.
+==Every line deepens the mismatch while the underlying relationship stays legible==: the victim diagnoses the mugger's dislocated arm, the pilot explains the flag-popping gun, ==and neither player slides back toward the conventional pairing.==
 
 ## Probe before & after
 
-Before: ask both players to name the conventional status of their roles aloud, then commit to its opposite without hedging.
+Before: ask both players to name the conventional status of their roles aloud, then commit to its opposite ==without hedging.==
 
-After: did the audience always know who was who despite the inversion? Where did you nearly revert to type?
+After: ==did the audience always know who was who despite the inversion? Where did you nearly revert to type?==
 
 ## Failure mode this prevents
 
-Defaulting to expected statuses under pressure: the scene heats up and the mugger becomes menacing again, throwing away both the comedy and the insight into automatic casting.
+==Defaulting to expected statuses under pressure: the scene heats up and the mugger becomes menacing again, throwing away both the comedy and the insight into automatic casting.==
 
 ## Reflection prompts
 
-- Which role's expected status did you feel pulling at you hardest?
-- What made the inverted version funny rather than merely odd?
-- What other castings in your repertoire deserve reversal?
+- ==Which role's expected status did you feel pulling at you hardest?==
+- ==What made the inverted version funny rather than merely odd?==
+- ==What other castings in your repertoire deserve reversal?==
 
 ## Source
 

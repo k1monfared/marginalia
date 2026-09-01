@@ -16,7 +16,7 @@ related:
 
 ## When to reach for this
 
-Your Boris sessions peak early with gymnastics and never build narratives. Restore the formal rules: start politely, reserve the howling for later in the scene, recapitulate at unpredictable intervals to make sense of the rigmarole, and present objects, a handkerchief, a shoe, even an audience member, that the victim recognizes with appalled guilt and weaves into her story. Emphasis must stay on story or the game has little sustaining power.
+==Your Boris sessions peak early with gymnastics and never build narratives.== ==Restore the formal rules: start politely, reserve the howling for later in the scene, recapitulate at unpredictable intervals to make sense of the rigmarole, and present objects, a handkerchief, a shoe, even an audience member, that the victim recognizes with appalled guilt and weaves into her story.== Emphasis must stay on story or the game has little sustaining power.
 
 ## The move
 
@@ -40,19 +40,19 @@ A coherent absurd tale emerges from the pressure, forged invitations, yodelling 
 
 ## Probe before & after
 
-Before: ask "can your victim sustain narrative pressure without fleeing into acrobatics?"
+==Before: ask "can your victim sustain narrative pressure without fleeing into acrobatics?"==
 
-After: ask "did the recapitulation add information, or just repeat?" And where did gymnastics creep back ahead of story?
+==After: ask "did the recapitulation add information, or just repeat?"== ==And where did gymnastics creep back ahead of story?==
 
 ## Failure mode this prevents
 
-Gymnastics over story: physical spectacle substituting for narrative, thrilling for a minute and empty when the tale refuses to build.
+Gymnastics over story: physical spectacle substituting for narrative, ==thrilling for a minute and empty when the tale refuses to build.==
 
 ## Reflection prompts
 
-- What did the object-recognition moment unlock?
-- Where did you choose spectacle over sense?
-- Which escape hatch did you refuse, and why?
+- ==What did the object-recognition moment unlock?==
+- ==Where did you choose spectacle over sense?==
+- ==Which escape hatch did you refuse, and why?==
 
 ## Source
 

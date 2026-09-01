@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Your players prejudge their own sounds into 'Oggy Boggy Soggy Doggie Yoggy' monotony because they decide meaning before speaking. Cards serve as scripts so no one can be wrong, which instantly frees students who suffered agonies of embarrassment, while the partner decides what was heard: compliment, insult, or proposal of marriage. Over-fluent players get the opposite prescription.
+==Your players prejudge their own sounds into 'Oggy Boggy Soggy Doggie Yoggy' monotony because they decide meaning before speaking.== Cards serve as scripts so no one can be wrong, which instantly frees students who suffered agonies of embarrassment, while the partner decides what was heard: compliment, insult, or proposal of marriage. Over-fluent players get the opposite prescription.
 
 ## The move
 
@@ -37,17 +37,17 @@ Watchers can say what they heard, speakers deliver a full vowel and consonant ra
 
 Before: ask speakers to read without performing and watchers to commit to receiving a meaning they didn't choose.
 
-After: ask the watcher what they heard. If they can name it, meaning was established where this exercise wants it, in the recipient.
+After: ask the watcher what they heard. If they can name it, meaning was established ==where this exercise wants it, in the recipient.==
 
 ## Failure mode this prevents
 
-Deciding meaning in advance and broadcasting it, the Strasberg problem of making gibberish understood. The correction here is watching the partner, plus the over-fluency faults of auctioneer pace and tongues-of-fire delivery that leave no room for anyone else.
+Deciding meaning in advance and broadcasting it, the Strasberg problem of making gibberish understood. The correction here is watching the partner, plus the over-fluency faults of auctioneer pace and tongues-of-fire delivery ==that leave no room for anyone else.==
 
 ## Reflection prompts
 
-- What did you hear that you're sure wasn't intended?
-- How did your partner's face change your next sentence?
-- Where did you catch yourself performing instead of speaking?
+- ==What did you hear that you're sure wasn't intended?==
+- ==How did your partner's face change your next sentence?==
+- ==Where did you catch yourself performing instead of speaking?==
 
 ## Source
 

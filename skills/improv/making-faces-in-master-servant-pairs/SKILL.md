@@ -16,7 +16,9 @@ related:
 
 ## When to reach for this
 
-You are running the Making Faces family in pairs and the game dies on one specific failure: the master will not look away. Masters stare at their servants nonstop because they refuse to be the straight man, and with no blind spot there is no game. You need a way to keep the scene alive despite the master's reluctance.
+
+==You are running the Making Faces family in pairs and the game dies on one specific failure: the master will not look away.== ==Masters stare at their servants nonstop because they refuse to be the straight man, and with no blind spot there is no game.== You need a way to keep the scene alive despite the master's reluctance.
+
 
 ## The move
 
@@ -32,17 +34,23 @@ You are running the Making Faces family in pairs and the game dies on one specif
 
 ## Signal it landed
 
-The master looks away on his own, at least once every ten seconds, without your prompting. The servant gets caught mid-face and the game survives absurd escalations, even death. The master has stopped guarding the servant and started playing the scene.
+
+==The master looks away on his own, at least once every ten seconds, without your prompting.== ==The servant gets caught mid-face and the game survives absurd escalations, even death.== ==The master has stopped guarding the servant and started playing the scene.==
+
 
 ## Probe before & after
 
-Before: ask "is the master willing to be the straight man yet?" If he is still protecting himself by staring, expect to drive every look-away yourself.
 
-After: ask "when was the master's last unforced look-away?" If you cannot find one inside ten seconds, keep drilling.
+==Before: ask "is the master willing to be the straight man yet?" If he is still protecting himself by staring, expect to drive every look-away yourself.==
+
+==After: ask "when was the master's last unforced look-away?" If you cannot find one inside ten seconds, keep drilling.==
+
 
 ## Failure mode this prevents
 
-Refusal to play the low-attention position: the master who blocks the game by never becoming vulnerable, and the symmetrical fake where both players make faces at each other, which is joining rather than transgression.
+
+==Refusal to play the low-attention position: the master who blocks the game by never becoming vulnerable, and the symmetrical fake where both players make faces at each other, which is joining rather than transgression.==
+
 
 ## Worked micro-example
 
@@ -50,9 +58,11 @@ Pushed to total insanity: the master kills the servant and looks away, and the c
 
 ## Reflection prompts
 
-- How long did the master go between unforced look-aways?
-- Did the pair drift into the symmetrical both-making-faces version?
-- What did the master do with the straight-man role once he accepted it?
+
+- ==How long did the master go between unforced look-aways?==
+- ==Did the pair drift into the symmetrical both-making-faces version?==
+- ==What did the master do with the straight-man role once he accepted it?==
+
 
 ## Source
 

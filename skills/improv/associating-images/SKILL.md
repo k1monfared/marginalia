@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You are coaching storytellers who freeze at "invent something", or who polish every image until it dies. This drill asks for no narrative at all: one player throws out an image suddenly, the partner answers with whatever image it triggers. It is the cheapest way to show a group that unconscious material surfaces the moment they stop trying to compose.
+
+==You are coaching storytellers who freeze at "invent something", or who polish every image until it dies.== This drill asks for no narrative at all: one player throws out an image suddenly, the partner answers with whatever image it triggers. ==It is the cheapest way to show a group that unconscious material surfaces the moment they stop trying to compose.==
+
 
 ## The move
 
@@ -25,23 +27,33 @@ You are coaching storytellers who freeze at "invent something", or who polish ev
 
 ## Signal it landed
 
-The pairings surprise both partners, images that seem chosen yet were not. Afterwards the content reads itself as meaningful (a lobster with a flower as a symbol of insensitivity) although it was unconscious at the moment of pairing.
+
+==The pairings surprise both partners, images that seem chosen yet were not.== Afterwards the content reads itself as meaningful (a lobster with a flower as a symbol of insensitivity) although it was unconscious at the moment of pairing.
+
 
 ## Probe before & after
 
-Before: ask whether you can answer with an image rather than an explanation, and whether you can leave the pairing unjudged while it happens.
 
-After: ask which triggered image startled you most, and look back over the exchange to see what it now appears to have been about. If every answer arrived pre-approved and tidy, you substituted rather than triggered.
+==Before: ask whether you can answer with an image rather than an explanation, and whether you can leave the pairing unjudged while it happens.==
+
+==After: ask which triggered image startled you most, and look back over the exchange to see what it now appears to have been about.==
+
+==If every answer arrived pre-approved and tidy, you substituted rather than triggered.==
+
 
 ## Failure mode this prevents
 
-Substituting a safer, cleverer second image for the first one that flashed up. The drill catches the editing habit by making the exchange too fast for revision.
+
+==Substituting a safer, cleverer second image for the first one that flashed up.== ==The drill catches the editing habit by making the exchange too fast for revision.==
+
 
 ## Reflection prompts
 
-- Which of your answers felt like it came from somewhere else?
-- Did any pairing seem meaningless at first and turn out to carry sense?
-- What did it cost you to answer before deciding?
+
+- ==Which of your answers felt like it came from somewhere else?==
+- ==Did any pairing seem meaningless at first and turn out to carry sense?==
+- ==What did it cost you to answer before deciding?==
+
 
 ## Source
 

@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your players conflate social rank with behavioral status: the boss is simply high and the intern simply low. Secret numbers in a social gathering force rank to live entirely in behavior, separating the two variables the way nothing verbal can.
+==Your players conflate social rank with behavioral status: the boss is simply high and the intern simply low.== Secret numbers in a social gathering force rank to live entirely in behavior, separating the two variables the way nothing verbal can.
 
 ## The move
 
@@ -36,23 +36,23 @@ Your players conflate social rank with behavioral status: the boss is simply hig
 
 ## Signal it landed
 
-Observers' rankings track the numbers rather than job titles or personalities, and adjacent-number progressions (5 vs 6) still read. The key concept lands: a beggar behaving regally plays high, a duchess apologizing plays low.
+==Observers' rankings track the numbers rather than job titles or personalities, and adjacent-number progressions (5 vs 6) still read.== The key concept lands: a beggar behaving regally plays high, a duchess apologizing plays low.
 
 ## Probe before & after
 
 Before: commit to expressing your number only through behavior: space, assurance, eye contact, pauses, never discussion of status.
 
-After: did observers place you correctly, and could you separate how high you felt from what you played? Mismatched assignments test exactly that split.
+After: ==did observers place you correctly, and could you separate how high you felt from what you played? Mismatched assignments test exactly that split.==
 
 ## Failure mode this prevents
 
-Playing your personality instead of your number, which erases the distinction the exercise teaches: social status and behavioral status are separate, and only the second is under your control in the moment.
+==Playing your personality instead of your number, which erases the distinction the exercise teaches: social status and behavioral status are separate, and only the second is under your control in the moment.==
 
 ## Reflection prompts
 
-- Which coaching line held up in your body: high takes up space, low shrinks?
-- What did being treated as a 2 feel like compared with being treated as a 9?
-- When did your real social instincts fight your assigned number?
+- ==Which coaching line held up in your body: high takes up space, low shrinks?==
+- ==What did being treated as a 2 feel like compared with being treated as a 9?==
+- ==When did your real social instincts fight your assigned number?==
 
 ## Source
 

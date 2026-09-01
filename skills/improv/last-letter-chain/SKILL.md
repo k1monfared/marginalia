@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Your group's listening is actually waiting to speak. Last-Letter Chain makes attention mechanical: your first word is dictated by the last letter of what was just said, so you cannot pre-plan a line and still play.
+==Your group's listening is actually waiting to speak. Last-Letter Chain makes attention mechanical: your first word is dictated by the last letter of what was just said, so you cannot pre-plan a line and still play.==
 
 ## The move
 
@@ -30,23 +30,23 @@ Your group's listening is actually waiting to speak. Last-Letter Chain makes att
 
 ## Signal it landed
 
-Responses visibly riff on what was actually said (mathematics lands, then Really arrives off that final s), and the group discovers it is much harder than it looks on paper, which is precisely the lesson.
+Responses visibly riff on what was actually said (mathematics lands, then Really arrives off that final s), and the group discovers it is much harder than it looks on paper, ==which is precisely the lesson.==
 
 ## Probe before & after
 
-Before: can you tolerate the half-second of silence while you catch the letter, instead of jumping in with something ready?
+Before: ==can you tolerate the half-second of silence while you catch the letter, instead of jumping in with something ready?==
 
-After: did your opening word come out of their sentence, or out of your rehearsal?
+After: ==did your opening word come out of their sentence, or out of your rehearsal?==
 
 ## Failure mode this prevents
 
-Waiting to speak: pre-loading your response so the other person's actual words never land. The chain constraint makes that habit impossible to sustain.
+==Waiting to speak: pre-loading your response so the other person's actual words never land. The chain constraint makes that habit impossible to sustain.==
 
 ## Reflection prompts
 
-- How often did you already know what you were going to say before they finished?
-- Which letter forced you somewhere you would never have gone?
-- What did full attention feel like compared with a normal conversation?
+- ==How often did you already know what you were going to say before they finished?==
+- ==Which letter forced you somewhere you would never have gone?==
+- ==What did full attention feel like compared with a normal conversation?==
 
 ## Source
 

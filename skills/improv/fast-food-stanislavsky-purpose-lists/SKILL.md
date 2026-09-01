@@ -39,19 +39,19 @@ Items land truthful inside resistance ('do not stride in and tickle the dying ma
 
 ## Probe before & after
 
-Before: salt safe lists with bold items (hit, tickle, find a zit and panic, tie to bed) so no list stays polite.
+Before: salt safe lists with bold items (hit, tickle, find a zit and panic, tie to bed) ==so no list stays polite.==
 
 After: which item transformed the scene? Did knowing the purpose matter at all next to finding the HOW?
 
 ## Failure mode this prevents
 
-Three named problems: scanners hunting the best item get six-item lists, laugh-getters choosing incongruous items must accept only what they can make truthful, one-item stayers have outsiders shout their list at them. Beneath all three: trying to SHOW the feeling instead of pursuing the purpose.
+Three named problems: scanners hunting the best item get six-item lists, laugh-getters choosing incongruous items must accept only what they can make truthful, one-item stayers have outsiders shout their list at them. ==Beneath all three: trying to SHOW the feeling instead of pursuing the purpose.==
 
 ## Reflection prompts
 
-- Which list item did you resist until you couldn't?
-- What made an item truthful that looked absurd on paper?
-- Where else would you have planned ahead if the list hadn't stopped you?
+- ==Which list item did you resist until you couldn't?==
+- ==What made an item truthful that looked absurd on paper?==
+- ==Where else would you have planned ahead if the list hadn't stopped you?==
 
 ## Source
 

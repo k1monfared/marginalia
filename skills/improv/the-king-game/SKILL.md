@@ -34,13 +34,13 @@ Servants grovel or freeze and forgiving masters kill nothing, so nobody learns a
 
 ## Signal it landed
 
-Servants enter with purposes, stay physically and vocally discreet, never out-stare the master, and survive by involving him in drama (reporting an assassination plot, playing confidant) rather than offering foot-massages: masters kill on impulse and the survival times lengthen round by round.
+Servants enter with purposes, stay physically and vocally discreet, never out-stare the master, and survive by involving him in drama (reporting an assassination plot, playing confidant) rather than offering foot-massages: masters kill on impulse ==and the survival times lengthen round by round.==
 
 ## Probe before & after
 
 Before: appoint the timekeeper and set the stakes aloud, since severity needs a license before masters will use it.
 
-After: ask the dead servant why they died, then ask the master: the mismatch between the two answers is the lesson.
+After: ask the dead servant why they died, then ask the master: ==the mismatch between the two answers is the lesson.==
 
 ## Failure mode this prevents
 
@@ -48,9 +48,9 @@ Servility mistaken for service: cringing, out-staring, forcing decisions ('Is th
 
 ## Reflection prompts
 
-- Why did you die, in your own words?
-- What was your master feeling that you missed?
-- What purpose kept you alive longest?
+- ==Why did you die, in your own words?==
+- ==What was your master feeling that you missed?==
+- ==What purpose kept you alive longest?==
 
 ## Source
 

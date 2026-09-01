@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-A capable performer freezes at open-ended freedom, censoring every impulse before it shows. Hand the responsibility away: invent a bossy, parental, contemptuous voice, very officious and objectionable, ask it what comes next, and obey whatever it orders. It seems psychotic and works anyway: wholehearted players report reduced self-censorship afterwards, the voice having taken responsibility for what they do.
+==A capable performer freezes at open-ended freedom, censoring every impulse before it shows.== ==Hand the responsibility away: invent a bossy, parental, contemptuous voice, very officious and objectionable, ask it what comes next, and obey whatever it orders.== It seems psychotic and works anyway: wholehearted players report reduced self-censorship afterwards, the voice having taken responsibility for what they do.
 
 ## The move
 
@@ -36,19 +36,19 @@ The player obeys without editing: toast gets made under abuse, kisses get admini
 
 ## Probe before & after
 
-Before: ask "can you make the voice objectionable enough?" Half-hearted voices produce half-hearted obedience.
+Before: ask "can you make the voice objectionable enough?" ==Half-hearted voices produce half-hearted obedience.==
 
-After: ask "whose standards ran that scene, yours or the voice's?"
+==After: ask "whose standards ran that scene, yours or the voice's?"==
 
 ## Failure mode this prevents
 
-Self-censorship rooted in owning every choice: the performer who must approve each impulse before acting, and therefore acts late, small, and safe.
+==Self-censorship rooted in owning every choice: the performer who must approve each impulse before acting, and therefore acts late, small, and safe.==
 
 ## Reflection prompts
 
-- What did your committee voice sound like?
-- Which order did you most want to disobey?
-- What became possible once obedience was the rule?
+- ==What did your committee voice sound like?==
+- ==Which order did you most want to disobey?==
+- ==What became possible once obedience was the rule?==
 
 ## Source
 

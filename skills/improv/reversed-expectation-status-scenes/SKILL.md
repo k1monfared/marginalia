@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-You want an easy way to generate comic scenes with students who believe comedy requires invention. Take any pair whose roles imply fixed status and play both inverted. It is almost foolproof: maximum-gap transactions are the basis of absurd drama, and the role supplies all the material.
+
+==You want an easy way to generate comic scenes with students who believe comedy requires invention.== ==Take any pair whose roles imply fixed status and play both inverted.== It is almost foolproof: maximum-gap transactions are the basis of absurd drama, and the role supplies all the material.
+
 
 ## The move
 
@@ -31,23 +33,33 @@ You want an easy way to generate comic scenes with students who believe comedy r
 
 ## Signal it landed
 
-Scenes generate themselves and audiences laugh without any gags being written: the executioner asks for an autograph, the cashier refers the stick-up to Mr Carbuncle. Students discover comedy was hiding in the gap between role and behaviour.
+
+==Scenes generate themselves and audiences laugh without any gags being written: the executioner asks for an autograph, the cashier refers the stick-up to Mr Carbuncle.== ==Students discover comedy was hiding in the gap between role and behaviour.==
+
 
 ## Probe before & after
 
-Before: ask whether the chosen roles carry genuinely fixed expectations, since weak hierarchies produce weak inversions.
 
-After: ask which inversion carried the scene, and whether pushing the gap wider still played. If the scene went earnest, the players abandoned the mismatch halfway through.
+==Before: ask whether the chosen roles carry genuinely fixed expectations, since weak hierarchies produce weak inversions.==
+
+==After: ask which inversion carried the scene, and whether pushing the gap wider still played.==
+
+==If the scene went earnest, the players abandoned the mismatch halfway through.==
+
 
 ## Failure mode this prevents
 
-Trying to be original: inventing comedy instead of exploiting structure. The inversion rule hands students scenes they could not have planned and did not have to.
+
+==Trying to be original: inventing comedy instead of exploiting structure.== ==The inversion rule hands students scenes they could not have planned and did not have to.==
+
 
 ## Reflection prompts
 
-- Which moment got the biggest laugh, and what built it?
-- How far could you push your half of the gap?
-- What does this teach you about where comedy actually lives?
+
+- ==Which moment got the biggest laugh, and what built it?==
+- ==How far could you push your half of the gap?==
+- ==What does this teach you about where comedy actually lives?==
+
 
 ## Source
 

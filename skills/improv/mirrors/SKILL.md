@@ -15,7 +15,9 @@ related: []
 
 ## When to reach for this
 
-A pair needs to connect before they can play: face each other and mirror movement simultaneously, switching leader on command without resetting. The drill builds communication through movement and shared impulses.
+
+==A pair needs to connect before they can play: face each other and mirror movement simultaneously, switching leader on command without resetting.== ==The drill builds communication through movement and shared impulses.==
+
 
 ## The move
 
@@ -34,23 +36,33 @@ A pair needs to connect before they can play: face each other and mirror movemen
 
 ## Signal it landed
 
+
 Motion becomes genuinely simultaneous rather than echoed: followers stay a fraction of a step ahead, leaders use the whole body at varied levels and speeds, and in Follow the Follower unconscious movements amplify into chain reactions neither player authored.
+
 
 ## Probe before & after
 
-Before: slow down; simultaneity is impossible at speed until it exists in slowness.
 
-After: during Follow the Follower, could either of you say who was leading? That undecidability is the target state.
+==Before: slow down; simultaneity is impossible at speed until it exists in slowness.==
+
+==After: during Follow the Follower, could either of you say who was leading?==
+
+==That undecidability is the target state.==
+
 
 ## Failure mode this prevents
 
-Echoing a half-second late, which keeps leadership one-way and the connection imaginary.
+
+==Echoing a half-second late, which keeps leadership one-way and the connection imaginary.==
+
 
 ## Reflection prompts
 
-- When did you stop deciding and start responding?
-- What did anticipating feel like in your body?
-- Who was leading during Follow the Follower, honestly?
+
+- ==When did you stop deciding and start responding?==
+- ==What did anticipating feel like in your body?==
+- ==Who was leading during Follow the Follower, honestly?==
+
 
 ## Source
 

@@ -16,7 +16,7 @@ related: []
 
 ## When to reach for this
 
-Players freeze when handed an undefined offer, or pre-plan transformations that don't fit what actually arrives. The travelling circle object teaches receiving under observation: lick the ice cream you're given, then change it into an envelope before passing. Blank on receipt? Handle it: stretch, rotate, weigh, and stretching may become peeling off a surgical glove.
+==Players freeze when handed an undefined offer, or pre-plan transformations that don't fit what actually arrives.== The travelling circle object teaches receiving under observation: lick the ice cream you're given, then change it into an envelope before passing. Blank on receipt? Handle it: stretch, rotate, weigh, and stretching may become peeling off a surgical glove.
 
 ## The move
 
@@ -43,7 +43,7 @@ Objects alter of their own accord under handling (fishing rod to lasso, barbell 
 
 ## Probe before & after
 
-Before: agree aloud that passing it on unchanged counts as full play, since the anxiety needs its floor removed before anyone risks anything.
+Before: agree aloud that passing it on unchanged counts as full play, ==since the anxiety needs its floor removed before anyone risks anything.==
 
 After: chart the anxiety curve together: where was your peak, what dissolved it? Did anything change in your hands that you never decided?
 
@@ -53,9 +53,9 @@ Pre-planning the transformation ('intend mouse, receive mouse') and forcing obje
 
 ## Reflection prompts
 
-- What did the object become in your hands uninvited?
-- How close did your dread get before it collapsed?
-- What did passing "as is" feel like compared with changing it?
+- ==What did the object become in your hands uninvited?==
+- ==How close did your dread get before it collapsed?==
+- ==What did passing "as is" feel like compared with changing it?==
 
 ## Source
 

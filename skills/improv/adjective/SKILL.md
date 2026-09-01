@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your scenes come out grey: everyone plays neutral, no shared quality colours the behaviour, and the scene could belong to anyone. You want to see how one applied quality, the slow-family or the suspicious-family, colours everything on stage. The catch is that the adjective has to be justified in play rather than announced, otherwise it stays a label.
+==Your scenes come out grey: everyone plays neutral, no shared quality colours the behaviour, and the scene could belong to anyone.== You want to see how one applied quality, the slow-family or the suspicious-family, colours everything on stage. ==The catch is that== the adjective has to be justified ==in play rather than announced, otherwise it stays a label.==
 
 ## The move
 
@@ -28,23 +28,23 @@ Your scenes come out grey: everyone plays neutral, no shared quality colours the
 
 ## Signal it landed
 
-If the audience were asked to describe the scene in one word, they would name your adjective, but no one on stage has said it. The quality shows up everywhere through justified behaviour: the slow-family is slow in how it enters, listens, and reacts, not in a declared label. Swapping the adjective visibly changes the same scene.
+==If the audience were asked to describe the scene in one word, they would name your adjective, but no one on stage has said it.== ==The quality shows up everywhere through justified behaviour: the slow-family is slow in how it enters, listens, and reacts, not in a declared label.== ==Swapping the adjective visibly changes the same scene.==
 
 ## Probe before & after
 
-Before: ask "can we hold one quality in mind and let it inform every offer without anyone announcing it?" If players start negotiating what the adjective 'should' look like, they are already justifying out loud instead of in behaviour.
+Before: ask =="can we hold one quality in mind and let it inform every offer without anyone announcing it?"== ==If players start negotiating what the adjective 'should' look like, they are already justifying out loud instead of in behaviour.==
 
-After: ask "did the audience name our adjective from behaviour alone, and could they see it was earned?" If the quality only existed when mentioned, it was played, not justified.
+After: ask =="did the audience name our adjective from behaviour alone, and could they see it was earned?"== ==If the quality only existed when mentioned, it was played, not justified.==
 
 ## Failure mode this prevents
 
-Playing adjectives raw: pinning a label onto otherwise neutral behaviour, or announcing the quality instead of living it. This is what Stanislavsky's warning is about, and it is the difference between a coloured scene and a tagged one.
+==Playing adjectives raw: pinning a label onto otherwise neutral behaviour, or announcing the quality instead of living it.== ==This is what Stanislavsky's warning is about, and it is the difference between a coloured scene and a tagged one.==
 
 ## Reflection prompts
 
-- Where did the adjective want to become visible as a label, and how did you justify it instead?
-- What did the quality do to the status transactions inside the scene?
-- Which single swap of adjective would most change the scene you just played?
+- ==Where did the adjective want to become visible as a label, and how did you justify it instead?==
+- ==What did the quality do to the status transactions inside the scene?==
+- ==Which single swap of adjective would most change the scene you just played?==
 
 ## Source
 

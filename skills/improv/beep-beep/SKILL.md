@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your gaze slides off faces: you look at people without their ever feeling seen, and the room cools. The Beep-Beep game makes the failure audible, hands descend and beep whenever the eye contact is not genuine, so you learn to deliver the recognition signals a rock star flashes into a dark arena. Trainers who teach impro to managers of oil companies call it one of the quickest ways to turn corporate 'zombies' into human beings, with a few minutes' training giving permanent results.
+Your gaze slides off faces: you look at people without their ever feeling seen, ==and the room cools==. The Beep-Beep game ==makes the failure audible==, hands descend and beep whenever the eye contact is not genuine, so you learn to deliver the recognition signals a rock star flashes into a dark arena. Trainers who teach impro to managers of oil companies call it one of the quickest ways to turn corporate 'zombies' into human beings, with a few minutes' training giving permanent results.
 
 ## The move
 
@@ -38,11 +38,11 @@ Hands return to the top and stay high: each person has the experience of being s
 
 Before: ask "am I prepared to let people know they have been seen, rather than just aiming my eyes at them?" Looking into their eyes is not enough on its own.
 
-After: ask "whose hands kept sinking despite my eye contact, and what did I change when the beeping started?" If the answer is nothing, the gaze was still sliding.
+After: ask "whose hands kept sinking despite my eye contact, ==and what did I change when the beeping started?"== ==If the answer is nothing, the gaze was still sliding.==
 
 ## Failure mode this prevents
 
-The eye-slide: freezing the gaze so it slides off a person, avoiding the status transaction of acknowledging them, its public form being the 'dead' speaker stare that leaves every listener unseen and the speaker unlikable.
+The eye-slide: freezing the gaze so it slides off a person, avoiding the status transaction of acknowledging them, ==its public form being the 'dead' speaker stare that leaves every listener unseen and the speaker unlikable.==
 
 ## Worked micro-example
 
@@ -50,9 +50,9 @@ A hand sinks towards a thigh and starts beeping; the speaker finds its owner's e
 
 ## Reflection prompts
 
-- What did your face do differently when a hand was sinking?
-- Who was hardest to see, and what made them hard?
-- Where else do you slide your eyes to dodge the transaction of being seen seeing someone?
+- ==What did your face do differently when a hand was sinking?==
+- ==Who was hardest to see, and what made them hard?==
+- ==Where else do you slide your eyes to dodge the transaction of being seen seeing someone?==
 
 ## Source
 

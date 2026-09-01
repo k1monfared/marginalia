@@ -33,3 +33,9 @@
     - Rewrites When to reach for this, Signal it landed, Probe before & after, Failure mode this prevents, Worked micro-example, Reflection prompts
     - Assigns canonical tags from skills/CANONICAL_TAGS.md
     - Removes all TODO-A markers; The move keeps all source mechanics
+
+- Provenance Marking Pass (2026-08-26)
+    - Convention: ==text== marks library-authored sentences (invented or inferred); unmarked interpretive text traces to the source exercise's Goal/Setup/Rules/Notes/Coaching/Pitfalls, verbatim or reframed
+    - Rendering: docs/build.py converts ==text== to span.inferred; tint defined in docs/shared/skills-viewer.css
+    - Rule: never mark The move, Source, Related skills, Worked micro-example; never delete or reword content while marking
+    - Verified against the source compendium at /home/k1/public/improv/exercises.log, using each skill's compendium line reference

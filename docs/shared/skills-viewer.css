@@ -680,3 +680,18 @@
     padding: 0 12px 14px;
   }
 }
+
+/* Provenance marker: ==text== in SKILL.md becomes span.inferred.
+   Marks sentences the library added (invented or inferred) rather than
+   took from the source book, verbatim or reframed. Subtle tint, both themes. */
+.inferred {
+  background: rgba(127, 140, 160, 0.14);
+  border-radius: 3px;
+  padding: 0 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+:root[data-theme="light"] .inferred {
+  background: rgba(90, 105, 130, 0.10);
+}

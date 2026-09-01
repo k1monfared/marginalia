@@ -14,7 +14,7 @@ related: []
 
 ## When to reach for this
 
-Acceptance needs a fast, funny proving ground. Two players approach, each carrying one crisis and one unrelated object, and each must instantly solve the partner's crisis with their own object: bouncy ball distracts a car thief, teddy bear consoles the exam crammer.
+==Acceptance needs a fast, funny proving ground.== Two players approach, each carrying one crisis and one unrelated object, and each must instantly solve the partner's crisis with their own object: bouncy ball distracts a car thief, teddy bear consoles the exam crammer.
 
 ## The move
 
@@ -34,19 +34,19 @@ Crises get solved instantly and absurdly, and the source blesses exactly this: s
 
 ## Probe before & after
 
-Before: prepare one crisis and one unrelated object; do not coordinate with your partner.
+Before: prepare one crisis and one unrelated object; ==do not coordinate with your partner.==
 
-After: did you use THEIR crisis as stated and YOUR object as held, or did you quietly edit either?
+After: ==did you use THEIR crisis as stated and YOUR object as held, or did you quietly edit either?==
 
 ## Failure mode this prevents
 
-Negotiating the premise ('but a teddy bear wouldn't...'). The drill trains impulse: accept, justify, move on.
+==Negotiating the premise ('but a teddy bear wouldn't...').== The drill trains impulse: accept, justify, move on.
 
 ## Reflection prompts
 
-- How fast did the solution arrive once you stopped screening ideas?
-- Which was easier to accept, their crisis or your own object's uselessness?
-- What did instant justification feel like compared with finding the RIGHT answer?
+- ==How fast did the solution arrive once you stopped screening ideas?==
+- ==Which was easier to accept, their crisis or your own object's uselessness?==
+- ==What did instant justification feel like compared with finding the RIGHT answer?==
 
 ## Source
 

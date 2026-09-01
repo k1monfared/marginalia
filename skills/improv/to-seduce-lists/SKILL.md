@@ -14,7 +14,9 @@ related: []
 
 ## When to reach for this
 
-Seduction scenes collapse into smoothness because nobody establishes stakes. Huddles at opposite sides of the room write their lists (smile, be vulnerable, move sensually, candlelit dinner versus make her laugh, be athletic, be rich, lock door, offer money), then each side's champion plays the list at a partner, but only after STRONG resistance is established or you will need buckets of water.
+
+==Seduction scenes collapse into smoothness because nobody establishes stakes.== Huddles at opposite sides of the room write their lists (smile, be vulnerable, move sensually, candlelit dinner versus make her laugh, be athletic, be rich, lock door, offer money), then each side's champion plays the list at a partner, but only after STRONG resistance is established or you will need buckets of water.
+
 
 ## The move
 
@@ -30,23 +32,33 @@ Seduction scenes collapse into smoothness because nobody establishes stakes. Hud
 
 ## Signal it landed
 
-Laughter erupts during the writing itself, champions pursue even joky items (lock door, offer money) with commitment, and strong comic situations arise anyway because resistance holds against every tactic.
+
+==Laughter erupts during the writing itself, champions pursue even joky items (lock door, offer money) with commitment, and strong comic situations arise anyway because resistance holds against every tactic.==
+
 
 ## Probe before & after
 
-Before: establish resistance before the first item fires, since without it the list is a cabaret rather than a seduction.
 
-After: did any item land that its writer meant as a joke? Who held resistance longer, champion or partner?
+==Before: establish resistance before the first item fires, since without it the list is a cabaret rather than a seduction.==
+
+==After: did any item land that its writer meant as a joke?==
+
+==Who held resistance longer, champion or partner?==
+
 
 ## Failure mode this prevents
 
-Weak resistance: without the fear of being thought a whore or of putting her off, tactics cost nothing, nothing is risked, and no situation can build.
+
+==Weak resistance: without the fear of being thought a whore or of putting her off, tactics cost nothing, nothing is risked, and no situation can build.==
+
 
 ## Reflection prompts
 
-- Which item surprised you by working?
-- What did playing against real resistance demand?
-- How did the two lists' assumptions about seduction differ?
+
+- ==Which item surprised you by working?==
+- ==What did playing against real resistance demand?==
+- ==How did the two lists' assumptions about seduction differ?==
+
 
 ## Source
 

@@ -31,13 +31,13 @@ A player states a clear aim then plays politely toward it and stalls on bridging
 
 ## Signal it landed
 
-Incident piles up without hesitation: the player executes blackmail, begging and flattery within seconds of each shout, and afterwards admits they would never have authorized those choices themselves.
+Incident piles up without hesitation: the player executes blackmail, begging and flattery within seconds of each shout, ==and afterwards admits they would never have authorized those choices themselves.==
 
 ## Probe before & after
 
-Before: check the aim is concrete enough to bite ('get money'), since vague purposes give tactics nothing to attach to.
+Before: ==check the aim is concrete enough to bite ('get money'), since vague purposes give tactics nothing to attach to.==
 
-After: which shouted tactic shocked you most? Did doing it feel like talent arriving or like being let off a leash?
+After: ==which shouted tactic shocked you most? Did doing it feel like talent arriving or like being let off a leash?==
 
 ## Failure mode this prevents
 
@@ -45,9 +45,9 @@ Purpose played as polite intention: bridging behavior that respects everyone's c
 
 ## Reflection prompts
 
-- Which tactic would you never have permitted yourself?
-- What does it tell you that you could do it on command?
-- Where do you still wait for permission nobody is coming to give?
+- ==Which tactic would you never have permitted yourself?==
+- ==What does it tell you that you could do it on command?==
+- ==Where do you still wait for permission nobody is coming to give?==
 
 ## Source
 

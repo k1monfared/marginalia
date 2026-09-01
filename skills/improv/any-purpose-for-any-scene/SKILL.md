@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your actors analyze a scene to find its one right interpretation and play it solemnly. Prove the opposite: murdering the professor is the text, what happens, while the purpose could be anything, even To Be Thought Clean and Tidy. Take a random list and pursue its items INSIDE the required events, and each fresh pairing transforms both actors.
+==Your actors analyze a scene to find its one right interpretation and play it solemnly.== Prove the opposite: murdering the professor is the text, what happens, while the purpose could be anything, even To Be Thought Clean and Tidy. Take a random list and pursue its items INSIDE the required events, and each fresh pairing transforms both actors.
 
 ## The move
 
@@ -35,7 +35,7 @@ The required events still happen while the purpose colors every action: the tidy
 
 ## Probe before & after
 
-Before: ask what the text requires regardless of mood, since separating events from purpose is the whole preliminary.
+Before: ==ask what the text requires regardless of mood==, since separating events from purpose is the whole preliminary.
 
 After: replay with a second random pairing. Did both actors transform again? Could anyone still argue there was a best purpose to be found?
 
@@ -45,9 +45,9 @@ Analyzing the text to deduce the correct purpose, which produces cliché playing
 
 ## Reflection prompts
 
-- Which absurd pairing produced the most truthful playing?
-- What did you have to drop from the list to respect the text?
-- How did the same events become a different scene?
+- ==Which absurd pairing produced the most truthful playing?==
+- ==What did you have to drop from the list to respect the text?==
+- ==How did the same events become a different scene?==
 
 ## Source
 

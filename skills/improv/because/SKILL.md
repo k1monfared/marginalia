@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your group shelves offers: each new idea erases the last one instead of building on it. Because makes causality audible: every line repeats the previous offer and adds its consequence, so vertical advance becomes the only legal move.
+==Your group shelves offers: each new idea erases the last one instead of building on it.== Because makes causality audible: every line repeats the previous offer and adds its consequence, so vertical advance becomes the only legal move.
 
 ## The move
 
@@ -32,23 +32,23 @@ Your group shelves offers: each new idea erases the last one instead of building
 
 ## Signal it landed
 
-A chain of consequences assembles where every link is load-bearing, and players catch themselves when they drop earlier material; the source insists on using ALL prior offers, not just the newest.
+==A chain of consequences assembles where every link is load-bearing, and players catch themselves when they drop earlier material; the source insists on using ALL prior offers, not just the newest.==
 
 ## Probe before & after
 
 Before: commit to repeating the full previous line before adding yours.
 
-After: did anything get shelved? If an early fact vanished from the chain, restart and carry it forward.
+After: ==did anything get shelved? If an early fact vanished from the chain, restart and carry it forward.==
 
 ## Failure mode this prevents
 
-Horizontal offers that derail instead of vertical ones that advance: new facts that ignore consequence, leaving a pile of unrelated ideas rather than a story.
+Horizontal offers that derail instead of vertical ones that advance: ==new facts that ignore consequence, leaving a pile of unrelated ideas rather than a story.==
 
 ## Reflection prompts
 
-- At what point did the chain start generating consequences nobody planned?
-- Which offer were you tempted to shelve, and what happened when you kept it?
-- What does this exercise teach about receiving any offer?
+- ==At what point did the chain start generating consequences nobody planned?==
+- ==Which offer were you tempted to shelve, and what happened when you kept it?==
+- ==What does this exercise teach about receiving any offer?==
 
 ## Source
 

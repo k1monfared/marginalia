@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your party scenes go dull because players relate neutrally to the sofa, the view, the biscuits. Replay a Party Endowments scene with attitudes added to whatever else you touch, and insist on contrasts: old but comfy sofa, squalid area with magnificent view. Every switch of attention then produces a transition and the scene stays alive.
+==Your party scenes go dull because players relate neutrally to the sofa, the view, the biscuits.== Replay a Party Endowments scene with attitudes added to whatever else you touch, and insist on contrasts: old but comfy sofa, squalid area with magnificent view. Every switch of attention then produces a transition and the scene stays alive.
 
 ## The move
 
@@ -32,23 +32,23 @@ Your party scenes go dull because players relate neutrally to the sofa, the view
 
 ## Signal it landed
 
-Every change of attention flips something visible: expression, posture, tempo. Contrasts stack instead of blending into one mood, and side-coached topics ('Change expression when ice-hockey is mentioned!') get an instant answer.
+Every change of attention flips something visible: ==expression, posture, tempo.== ==Contrasts stack instead of blending into one mood==, and side-coached topics ('Change expression when ice-hockey is mentioned!') ==get an instant answer.==
 
 ## Probe before & after
 
 Before: ask players to pick contrasting attitudes on purpose, not one general opinion of the room.
 
-After: count the transitions: did each shift of attention move your face or body? Which object earned the biggest change?
+After: count the transitions: ==did each shift of attention move your face or body? Which object earned the biggest change?==
 
 ## Failure mode this prevents
 
-The dull route: one flat attitude spread over everything (dirty sofa, holes in the carpet, depressing view, stale biscuits), which paints the whole scene a single gray and removes all transitions.
+The dull route: one flat attitude spread over everything (dirty sofa, holes in the carpet, depressing view, stale biscuits), ==which paints the whole scene a single gray and removes all transitions.==
 
 ## Reflection prompts
 
-- Which attitude surprised you most once you committed?
-- How fast could you find an attitude under side-coaching?
-- What did contrasting attitudes do to the scene's rhythm?
+- ==Which attitude surprised you most once you committed?==
+- ==How fast could you find an attitude under side-coaching?==
+- ==What did contrasting attitudes do to the scene's rhythm?==
 
 ## Source
 

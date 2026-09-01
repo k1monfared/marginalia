@@ -15,7 +15,7 @@ related: []
 
 ## When to reach for this
 
-Your troupe has mastered Moving Bodies and plays it the same way every time. Explore the Possibilities starts from real events, six people once ran out of the audience to help fly a student around the auditorium, and pushes into invented scenarios: a puppet tormented by questions of free will, a puppet aware of its puppeteers and diagnosed as insane. This is a devising session, not a repair job for a failing form.
+==Your troupe has mastered Moving Bodies and plays it the same way every time.== Explore the Possibilities starts from real events, six people once ran out of the audience to help fly a student around the auditorium, and pushes into invented scenarios: a puppet tormented by questions of free will, a puppet aware of its puppeteers and diagnosed as insane. ==This is a devising session, not a repair job for a failing form.==
 
 ## The move
 
@@ -28,23 +28,23 @@ Your troupe has mastered Moving Bodies and plays it the same way every time. Exp
 
 ## Signal it landed
 
-New scenarios arrive with their logic intact: the flying lesson recruits six helpers, the self-aware puppet's awareness generates its own diagnosis. Trained players stay the puppets and isolate the moved body parts cleanly, and the audience watches invention rather than being pulled onstage into a job few volunteers can do.
+==New scenarios arrive with their logic intact:== the flying lesson recruits six helpers, the self-aware puppet's awareness generates its own diagnosis. Trained players stay the puppets and isolate the moved body parts cleanly, and the audience watches invention rather than being pulled onstage into a job few volunteers can do.
 
 ## Probe before & after
 
-Before: ask "does this scenario grow from something that actually happened on stage, and can our trained players carry it?" Scenarios invented from nothing tend to be thin, and volunteer puppets sink the illusion.
+Before: ask "does this scenario grow from something that actually happened on stage, and can our trained players carry it?" ==Scenarios invented from nothing tend to be thin, and volunteer puppets sink the illusion.==
 
-After: ask "did the new version reveal anything Moving Bodies could not say before?" A variant that plays exactly like the original added nothing.
+After: ask =="did the new version reveal anything Moving Bodies could not say before?"== ==A variant that plays exactly like the original added nothing.==
 
 ## Failure mode this prevents
 
-Cowardice dressed as inclusion: casting audience volunteers as the puppets, which is not what the audience wants to see and few volunteers can isolate the body part being moved. The deeper habit is repeating a successful form until it ossifies.
+==Cowardice dressed as inclusion:== casting audience volunteers as the puppets, which is not what the audience wants to see and few volunteers can isolate the body part being moved. ==The deeper habit is repeating a successful form until it ossifies.==
 
 ## Reflection prompts
 
-- Which real stage accident deserves to become a scenario?
-- What does the free-will puppet want that the ordinary puppet does not?
-- Where are you casting volunteers because you doubt your own players?
+- ==Which real stage accident deserves to become a scenario?==
+- ==What does the free-will puppet want that the ordinary puppet does not?==
+- ==Where are you casting volunteers because you doubt your own players?==
 
 ## Source
 
